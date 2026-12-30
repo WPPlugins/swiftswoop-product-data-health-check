@@ -1,0 +1,1507 @@
+# Chinese (China) translation of SwiftSwoop Product Data Health Check for WooCommerce.
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: SwiftSwoop Product Data Health Check for WooCommerce 1.0.3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27T21:58:05+00:00\n"
+"PO-Revision-Date: 2026-12-23 08:21+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (China)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: swiftswoop-product-data-health-check\n"
+
+#. Plugin Name of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "SwiftSwoop Product Data Health Check for WooCommerce"
+msgstr "SwiftSwoop Product Data Health Check for WooCommerce"
+
+#. Description of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "Scans your WooCommerce catalogue for missing images, thin descriptions, missing prices, weights, SKUs and GTINs, and broken variations. Gives every product a score and a fix list, and shows which products are ready for AI shopping assistants and llms.txt."
+msgstr "检查您的 WooCommerce 产品目录，找出缺失的图片、过于单薄的描述、缺失的价格、重量、SKU 和 GTIN，以及有问题的变体。为每个产品打分并给出修复清单，并显示哪些产品已适合 AI 购物助手和 llms.txt。"
+
+#. Author of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "SwiftSwoop"
+msgstr "SwiftSwoop"
+
+#. Author URI of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "https://swiftswoop.net/"
+msgstr "https://swiftswoop.net/"
+
+#: swiftswoop-product-data-health-check.php:28
+msgid "Two copies of Product Data Health Check are active. Please deactivate the older one on the Plugins screen. Your scan results and settings are kept."
+msgstr "有两个 Product Data Health Check 副本处于启用状态。请在“插件”页面停用较旧的那个。您的扫描结果和设置会保留。"
+
+#: swiftswoop-product-data-health-check.php:95
+msgid "Product Data Health Check needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "Product Data Health Check 需要 WooCommerce。请先安装并启用 WooCommerce。"
+
+#: includes/admin/class-actions.php:43
+#: includes/admin/class-admin.php:190
+#: includes/admin/class-help-page.php:119
+msgid "Sorry, you are not allowed to do that."
+msgstr "抱歉，您无权执行此操作。"
+
+#: includes/admin/class-actions.php:183
+msgid "Count again"
+msgstr "重新计入"
+
+#: includes/admin/class-actions.php:183
+msgid "Ignore"
+msgstr "忽略"
+
+#: includes/admin/class-admin.php:47
+#: includes/admin/class-admin.php:149
+#: includes/admin/class-exports.php:248
+msgid "Product health check"
+msgstr "产品数据体检"
+
+#: includes/admin/class-admin.php:47
+msgid "Health check"
+msgstr "数据体检"
+
+#: includes/admin/class-admin.php:95
+msgid "Overview"
+msgstr "概览"
+
+#: includes/admin/class-admin.php:99
+#: includes/admin/class-exports.php:250
+msgid "Fix list"
+msgstr "修复清单"
+
+#: includes/admin/class-admin.php:104
+msgid "Settings"
+msgstr "设置"
+
+#: includes/admin/class-admin.php:119
+msgid "Help & FAQ"
+msgstr "帮助和常见问题"
+
+#: includes/admin/class-admin.php:152
+msgid "Health check sections"
+msgstr "数据体检的各部分"
+
+#: includes/admin/class-admin.php:201
+msgid "The scan is finished."
+msgstr "扫描已完成。"
+
+#: includes/admin/class-admin.php:202
+msgid "This check is ignored for the product now. You find it under “Ignored” in the Fix list."
+msgstr "此产品现在忽略这个检查项。您可以在修复清单的“已忽略”中找到它。"
+
+#: includes/admin/class-admin.php:203
+msgid "The check counts for this product again."
+msgstr "这个检查项重新计入此产品。"
+
+#: includes/admin/class-admin.php:204
+msgid "The product was checked again."
+msgstr "已重新检查该产品。"
+
+#: includes/admin/class-admin.php:205
+msgid "All results were deleted. Start a new scan to check your products again."
+msgstr "所有结果已删除。请开始新的扫描，重新检查您的产品。"
+
+#: includes/admin/class-admin.php:233
+msgid "You changed the settings. Scan again so that every product is checked with them."
+msgstr "设置已更改。请重新扫描，让每个产品都按新设置检查。"
+
+#: includes/admin/class-admin.php:235
+msgid "The checks changed since the last scan, for example because the Pro add-on was switched on or off. Scan again so that every product is checked with them."
+msgstr "自上次扫描以来检查项已更改，例如启用或停用了 Pro 扩展。请重新扫描，让每个产品都按当前检查项检查。"
+
+#: includes/admin/class-admin.php:244
+msgid "Scan now"
+msgstr "立即扫描"
+
+#. translators: 1: products checked so far, 2: all products.
+#: includes/admin/class-admin.php:274
+#, php-format
+msgid "Checked %1$s of %2$s products …"
+msgstr "已检查 %1$s / %2$s 个产品 …"
+
+#: includes/admin/class-admin.php:275
+msgid "Starting the scan …"
+msgstr "正在开始扫描 …"
+
+#: includes/admin/class-admin.php:276
+msgid "Almost done: looking for copied descriptions …"
+msgstr "快完成了：正在查找复制的描述 …"
+
+#: includes/admin/class-admin.php:277
+msgid "The scan stopped because of an error. Click “Continue” to go on where it stopped."
+msgstr "扫描因出错而停止。点击“继续”从停下的地方接着进行。"
+
+#: includes/admin/class-admin.php:278
+msgid "Delete all results and scan every product from the start?"
+msgstr "删除所有结果，并从头检查每个产品？"
+
+#: includes/admin/class-admin.php:291
+msgctxt "link to open the plugin"
+msgid "Open"
+msgstr "打开"
+
+#: includes/admin/class-admin.php:340
+msgid "Good"
+msgstr "良好"
+
+#: includes/admin/class-admin.php:341
+msgid "Needs some work"
+msgstr "需要小修"
+
+#: includes/admin/class-admin.php:342
+msgid "Needs work"
+msgstr "需要修整"
+
+#: includes/admin/class-exports.php:38
+#: includes/admin/class-exports.php:413
+msgid "Print"
+msgstr "打印"
+
+#: includes/admin/class-exports.php:39
+msgid "Download CSV"
+msgstr "下载 CSV"
+
+#: includes/admin/class-exports.php:40
+msgid "Download PDF"
+msgstr "下载 PDF"
+
+#: includes/admin/class-exports.php:41
+msgid "Download Word (.doc)"
+msgstr "下载 Word (.doc)"
+
+#. translators: %s: date and time.
+#: includes/admin/class-exports.php:111
+#, php-format
+msgid "Printed %s"
+msgstr "打印于 %s"
+
+#: includes/admin/class-exports.php:133
+#: includes/admin/class-products-page.php:213
+msgid "Yes"
+msgstr "是"
+
+#: includes/admin/class-exports.php:134
+#: includes/admin/class-products-page.php:213
+msgid "No"
+msgstr "否"
+
+#. translators: Part of a file name: lowercase, no spaces, ideally plain letters.
+#: includes/admin/class-exports.php:136
+msgid "product-health"
+msgstr "product-health"
+
+#: includes/admin/class-exports.php:143
+msgid "ID"
+msgstr "ID"
+
+#: includes/admin/class-exports.php:144
+#: includes/admin/class-exports.php:192
+#: includes/admin/class-products-page.php:181
+msgid "Product"
+msgstr "产品"
+
+#: includes/admin/class-exports.php:145
+#: includes/admin/class-exports.php:197
+msgid "SKU"
+msgstr "SKU"
+
+#: includes/admin/class-exports.php:146
+msgid "Type"
+msgstr "类型"
+
+#: includes/admin/class-exports.php:147
+#: includes/admin/class-exports.php:202
+#: includes/admin/class-products-page.php:182
+msgid "Score"
+msgstr "得分"
+
+#: includes/admin/class-exports.php:148
+#: includes/admin/class-exports.php:207
+#: includes/admin/class-products-page.php:183
+msgid "AI ready"
+msgstr "适合 AI"
+
+#: includes/admin/class-exports.php:149
+msgid "Problems"
+msgstr "问题"
+
+#: includes/admin/class-exports.php:150
+msgid "Warnings"
+msgstr "警告"
+
+#: includes/admin/class-exports.php:151
+msgid "Tips"
+msgstr "提示"
+
+#: includes/admin/class-exports.php:152
+msgid "Edit link"
+msgstr "编辑链接"
+
+#: includes/admin/class-exports.php:212
+#: includes/admin/class-products-page.php:184
+msgid "What to fix"
+msgstr "需要修复的内容"
+
+#: includes/admin/class-exports.php:234
+#: includes/admin/class-product-box.php:96
+#: includes/admin/class-products-page.php:231
+msgid "Nothing to fix."
+msgstr "没有需要修复的内容。"
+
+#. translators: %s: number of products.
+#: includes/admin/class-exports.php:240
+#: includes/admin/class-products-page.php:161
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s 个产品"
+
+#. translators: %s: date and time.
+#. translators: %s: date and time of the last scan.
+#: includes/admin/class-exports.php:245
+#: includes/admin/class-overview-page.php:84
+#, php-format
+msgid "Last scan: %s"
+msgstr "上次扫描：%s"
+
+#: includes/admin/class-exports.php:255
+#: includes/admin/class-products-page.php:170
+msgid "No products match these filters."
+msgstr "没有产品符合这些筛选条件。"
+
+#: includes/admin/class-help-page.php:62
+msgid "Scan your products."
+msgstr "扫描您的产品。"
+
+#: includes/admin/class-help-page.php:63
+msgid "On the Overview, click “Start the scan”. It reads every published product and variation and changes nothing."
+msgstr "在概览中点击“开始扫描”。它会读取每个已发布的产品和变体，不做任何更改。"
+
+#: includes/admin/class-help-page.php:66
+msgid "Work through the Fix list."
+msgstr "逐项处理修复清单。"
+
+#: includes/admin/class-help-page.php:67
+msgid "Problems first: products that cannot be bought or look broken. Open a product, fix it, save it: it is checked again right away."
+msgstr "先处理问题：无法购买或看起来有问题的产品。打开产品，修复，保存：它会立即被重新检查。"
+
+#: includes/admin/class-help-page.php:70
+msgid "Switch off what does not apply."
+msgstr "关闭不适用的检查项。"
+
+#: includes/admin/class-help-page.php:71
+msgid "In Settings, turn off checks your shop does not need (for example GTINs for handmade goods), or ignore a check for a single product."
+msgstr "在设置中关闭您的店铺不需要的检查项（例如手工制品的 GTIN），或对单个产品忽略某个检查项。"
+
+#: includes/admin/class-help-page.php:149
+msgid "Close this box"
+msgstr "关闭此框"
+
+#: includes/admin/class-help-page.php:151
+msgid "How to use the product health check"
+msgstr "如何使用产品数据体检"
+
+#: includes/admin/class-help-page.php:152
+msgid "Missing pictures, thin descriptions, prices of 0, missing weights and broken variations cost sales, and they keep your products out of Google Shopping and AI answers. This check finds them all in one list."
+msgstr "缺失图片、单薄的描述、价格为 0、缺失重量和有问题的变体会让您损失销量，也会让产品无法出现在 Google 购物和 AI 回答中。这个体检把它们全部找出来，放在一个清单里。"
+
+#: includes/admin/class-help-page.php:161
+msgid "More help, screenshots and examples: Help & FAQ"
+msgstr "更多帮助、截图和示例：帮助和常见问题"
+
+#: includes/admin/class-help-page.php:178
+msgid "The idea in one minute"
+msgstr "一分钟了解原理"
+
+#: includes/admin/class-help-page.php:180
+msgid "Shops grow product by product: imported from a supplier list, copied from an older product, added in a hurry before a market. Over the years, gaps pile up: a product without a picture, a description of one line, a variation without a price, a weight nobody entered. Each gap is small, but together they cost sales, break shipping rates and keep products out of Google Shopping, price comparison sites and AI shopping assistants."
+msgstr "店铺是一个产品一个产品地成长起来的：从供应商清单导入，从旧产品复制，赶在集市前匆忙添加。多年下来，缺漏越积越多：没有图片的产品、只有一行的描述、没有价格的变体、没人填写的重量。每个缺漏都很小，但加在一起会损失销量、算错运费，并让产品无法进入 Google 购物、比价网站和 AI 购物助手。"
+
+#: includes/admin/class-help-page.php:181
+msgid "The health check reads every product and variation, runs 34 checks and gives each product a score from 0 to 100. The Fix list shows the products with the lowest score first, with exactly what is missing."
+msgstr "体检会读取每个产品和变体，运行 34 个检查项，并给每个产品打 0 到 100 分。修复清单先显示得分最低的产品，并准确列出缺少什么。"
+
+#: includes/admin/class-help-page.php:184
+msgid "Example: a shop with 240 products"
+msgstr "示例：一家有 240 个产品的店铺"
+
+#: includes/admin/class-help-page.php:186
+msgid "The first scan takes under a minute. Catalogue score: 71."
+msgstr "第一次扫描不到一分钟。目录得分：71。"
+
+#: includes/admin/class-help-page.php:187
+msgid "9 products have problems: 3 without a picture, 2 variable products whose variations were all switched off, 4 variations without a price."
+msgstr "9 个产品有问题：3 个没有图片，2 个可变产品的变体全部被关闭，4 个变体没有价格。"
+
+#: includes/admin/class-help-page.php:188
+msgid "58 products have no weight, so the shipping rates by weight charge too little for them."
+msgstr "58 个产品没有重量，所以按重量计算的运费对它们收得太少。"
+
+#: includes/admin/class-help-page.php:189
+msgid "After an afternoon with the Fix list, the score is 88 and 210 products are ready for AI shopping."
+msgstr "用修复清单处理了一个下午后，得分达到 88，210 个产品已适合 AI 购物。"
+
+#: includes/admin/class-help-page.php:194
+msgid "The Overview with the catalogue score, number cards and the checks that fail most"
+msgstr "概览：目录得分、数字卡片以及最常不通过的检查项"
+
+#: includes/admin/class-help-page.php:195
+msgid "Overview: the score of the whole catalogue and what to fix first."
+msgstr "概览：整个目录的得分，以及最先要修复的内容。"
+
+#: includes/admin/class-help-page.php:200
+msgid "Step 1: Scan"
+msgstr "第 1 步：扫描"
+
+#: includes/admin/class-help-page.php:202
+msgid "Click “Start the scan” on the Overview. The scan runs in small steps while the page is open, so even shops with tens of thousands of products never hit a time limit. If you close the page, the scan waits; click “Continue” to go on."
+msgstr "在概览中点击“开始扫描”。只要页面开着，扫描就会分成小步进行，因此即使有数万个产品的店铺也不会碰到时间限制。关闭页面后扫描会暂停；点击“继续”即可接着进行。"
+
+#: includes/admin/class-help-page.php:203
+msgid "After the first scan you rarely need to scan again: every product you save is checked again right away, and so are the products that share its SKU, GTIN or title. Scan again after a big import, a bulk edit, or a change in Settings."
+msgstr "第一次扫描之后，很少需要再次扫描：您保存的每个产品都会立即重新检查，与它 SKU、GTIN 或标题相同的产品也会一起重新检查。大批导入、批量编辑或更改设置后，请重新扫描。"
+
+#: includes/admin/class-help-page.php:208
+msgid "Step 2: Work through the Fix list"
+msgstr "第 2 步：处理修复清单"
+
+#: includes/admin/class-help-page.php:210
+msgid "The Fix list starts with the lowest scores. Each line names the check, the detail (which variation, how many words, which other product has the same SKU) and, when you point at it, how to fix it. Filter by problems, by one check, by category or by product type, and print or download the list for whoever does the work."
+msgstr "修复清单从最低分开始。每一行列出检查项、详情（哪个变体、多少个词、哪个其他产品有相同的 SKU），鼠标指向时还会显示修复方法。可按问题、单个检查项、分类或产品类型筛选，并为负责处理的人打印或下载清单。"
+
+#: includes/admin/class-help-page.php:211
+msgid "Open a product with its name, fix it and save it. The Product health box on the right of the product screen shows the same findings, so you do not need to switch pages."
+msgstr "通过产品名称打开产品，修复并保存。产品页面右侧的“产品健康”框会显示相同的发现，所以无需切换页面。"
+
+#: includes/admin/class-help-page.php:214
+msgid "How the score works"
+msgstr "得分如何计算"
+
+#: includes/admin/class-help-page.php:216
+msgid "Every product starts at 100. A problem takes off 25 points, a warning 10 and a tip 3."
+msgstr "每个产品从 100 分开始。一个问题扣 25 分，一个警告扣 10 分，一个提示扣 3 分。"
+
+#: includes/admin/class-help-page.php:217
+msgid "A check counts once per product, however many variations fail it."
+msgstr "一个检查项对每个产品只计一次，不论有多少个变体未通过。"
+
+#: includes/admin/class-help-page.php:218
+msgid "From 90 a product is in good shape; below 60 it needs work. The catalogue score is the average of all products."
+msgstr "90 分及以上的产品状态良好；低于 60 分则需要修整。目录得分是所有产品的平均分。"
+
+#: includes/admin/class-help-page.php:223
+msgid "The Fix list with scores and findings per product"
+msgstr "修复清单：每个产品的得分和发现"
+
+#: includes/admin/class-help-page.php:224
+msgid "Fix list: the products with the lowest score first, with what to fix."
+msgstr "修复清单：得分最低的产品排在最前，并列出需要修复的内容。"
+
+#: includes/admin/class-help-page.php:229
+msgid "What the checks look at"
+msgstr "检查项看什么"
+
+#: includes/admin/class-help-page.php:231
+msgid "Images: a main picture, pictures whose file was deleted, small pictures, alt text, a gallery. Title and description: a description at all, a real length, a short description, placeholder text such as “Lorem ipsum”, titles in capitals or too long, titles and descriptions copied from another product."
+msgstr "图片：主图、文件已被删除的图片、过小的图片、替代文本、相册。标题和描述：是否有描述、实际长度、简短描述、“Lorem ipsum”之类的占位文字、全大写或过长的标题、从其他产品复制的标题和描述。"
+
+#: includes/admin/class-help-page.php:232
+msgid "Price and stock: no price, a price of 0, a sale price that is not lower, a sale that ended, stock below zero, stock tracking without a number. Weight and size: weight and dimensions of everything that is shipped (virtual products are skipped). SKU and GTIN: missing, used twice, and GTINs with a wrong length or check digit (services and downloads are not asked for a GTIN)."
+msgstr "价格和库存：没有价格、价格为 0、促销价格不低于常规价格、促销已结束、库存低于零、开启库存管理却没有数量。重量和尺寸：所有需要发货的商品的重量和尺寸（虚拟产品会跳过）。SKU 和 GTIN：缺失、重复使用，以及长度或校验位错误的 GTIN（服务和下载产品不要求 GTIN）。"
+
+#: includes/admin/class-help-page.php:233
+msgid "Variations: variable products without variations or with all variations switched off, variations set to “Any”, variations using a value the product no longer has, two variations with the same options, and variations without their own picture while others have one. Categories and brand: products only in “Uncategorized”, and products without a brand when your shop uses brands."
+msgstr "变体：没有变体或变体全部关闭的可变产品、设为“任何”的变体、使用产品已不再有的值的变体、选项完全相同的两个变体，以及其他变体有自己的图片而它没有的变体。分类和品牌：只在“未分类”中的产品，以及店铺使用品牌时没有品牌的产品。"
+
+#: includes/admin/class-help-page.php:238
+#: includes/admin/class-overview-page.php:225
+msgid "Ready for AI shopping and llms.txt"
+msgstr "适合 AI 购物和 llms.txt"
+
+#: includes/admin/class-help-page.php:240
+msgid "More and more shoppers ask an AI assistant such as ChatGPT, Gemini, Perplexity or Copilot what to buy. These assistants read your product pages, your product feed and files such as llms.txt, a plain list of your most important pages and products for AI tools. They can only recommend what they understand."
+msgstr "越来越多的顾客会问 ChatGPT、Gemini、Perplexity 或 Copilot 等 AI 助手该买什么。这些助手会读取您的产品页面、产品数据源以及 llms.txt 之类的文件（一份为 AI 工具准备的最重要页面和产品的简单清单）。它们只能推荐自己看得懂的东西。"
+
+#: includes/admin/class-help-page.php:241
+msgid "A product counts as ready when it has a picture that exists, a description of at least the minimum length without placeholder text, a price, a real category and, for variable products, working variations. The Overview shows how many of your products are ready; the Fix list filters the others."
+msgstr "当产品有一张存在的图片、一段达到最短长度且不含占位文字的描述、一个价格、一个真正的分类，并且可变产品的变体能正常使用时，就算作适合。概览显示有多少产品已适合；修复清单可以筛选出其余的。"
+
+#: includes/admin/class-help-page.php:242
+msgid "Other plugins can ask for this: an llms.txt generator, for example, can leave out products that are not ready (functions sws_pdh_product_health() and sws_pdh_ai_ready_ids())."
+msgstr "其他插件可以查询这些信息：例如 llms.txt 生成器可以排除尚不适合的产品（函数 sws_pdh_product_health() 和 sws_pdh_ai_ready_ids()）。"
+
+#: includes/admin/class-help-page.php:247
+msgid "Fit the checks to your shop"
+msgstr "让检查项适合您的店铺"
+
+#: includes/admin/class-help-page.php:249
+msgid "Not every check fits every shop. Products you make yourself have no GTIN; a shop of digital downloads needs no weights (virtual products are skipped anyway); some shops never use the short description. Switch such checks off in Settings, and set the limits for description length, image size and title length."
+msgstr "并非每个检查项都适合每家店铺。自己制作的产品没有 GTIN；数字下载店铺不需要重量（虚拟产品本来就会跳过）；有些店铺从不使用简短描述。请在设置中关闭这些检查项，并设定描述长度、图片尺寸和标题长度的界限。"
+
+#: includes/admin/class-help-page.php:250
+msgid "If a check is right in general but not for one product, click “Ignore” next to it in the Fix list or the product box. The product no longer loses points for it, and you find it again under “With ignored checks”."
+msgstr "如果某个检查项总体上没错，但不适用于某个产品，请在修复清单或产品框中点击它旁边的“忽略”。该产品不再因此扣分，您可以在“有已忽略的检查项”中再次找到它。"
+
+#: includes/admin/class-help-page.php:255
+msgid "What the plugin changes and stores"
+msgstr "插件会更改和保存什么"
+
+#: includes/admin/class-help-page.php:257
+msgid "The free plugin does not change your product data. It keeps its results in two tables of its own (one row per product, one row per finding) and remembers the checks you ignored in a hidden field of the product (_sws_pdh_ignored). Nothing is sent anywhere."
+msgstr "免费插件不会更改您的产品数据。它把结果保存在两个自己的数据表中（每个产品一行，每个发现一行），并把已忽略的检查项记在产品的一个隐藏字段中（_sws_pdh_ignored）。不会向任何地方发送任何内容。"
+
+#: includes/admin/class-help-page.php:278
+msgid "Does the scan slow down my shop?"
+msgstr "扫描会让我的店铺变慢吗？"
+
+#: includes/admin/class-help-page.php:279
+msgid "No. It runs only in your admin, in small steps of a few seconds, and only while you have the page open. Customers never wait for it. Checking a product after saving it takes a fraction of a second."
+msgstr "不会。它只在您的后台运行，每次几秒钟的小步，而且只在页面打开时运行。顾客永远不会因此等待。保存产品后检查它只需要不到一秒。"
+
+#: includes/admin/class-help-page.php:282
+msgid "I fixed a product, but it still shows the old finding."
+msgstr "我已经修复了产品，但它仍然显示旧的发现。"
+
+#: includes/admin/class-help-page.php:283
+msgid "Saving a product checks it again. Changes made elsewhere, for example alt text in the media library, an import, or a bulk edit, are not always noticed: click “Check again” next to the product, or scan again."
+msgstr "保存产品会重新检查它。在别处做的更改，例如在媒体库中修改替代文本、导入或批量编辑，并不总能被察觉：请点击产品旁边的“重新检查”，或者重新扫描。"
+
+#: includes/admin/class-help-page.php:286
+msgid "Where do I enter a GTIN?"
+msgstr "在哪里填写 GTIN？"
+
+#: includes/admin/class-help-page.php:287
+msgid "On the product screen under Product data › Inventory, field “GTIN, UPC, EAN or ISBN” (WooCommerce 9.2 and newer). For variations, open the variation: each size or colour usually has its own number. If you keep GTINs in another plugin’s field, enter its name in Settings."
+msgstr "在产品页面的“产品数据 › 库存”中，字段“GTIN、UPC、EAN 或 ISBN”（WooCommerce 9.2 及以上版本）。对于变体，请打开该变体：每个尺码或颜色通常都有自己的编号。如果您把 GTIN 存在其他插件的字段中，请在设置中填写该字段的名称。"
+
+#: includes/admin/class-help-page.php:290
+msgid "My products have no GTIN. Do I need one?"
+msgstr "我的产品没有 GTIN。需要吗？"
+
+#: includes/admin/class-help-page.php:291
+msgid "Only for products made by a brand that gave them one, which you find as the barcode number on the packaging. Handmade goods, your own products and many food items have none. Then switch the GTIN check off in Settings."
+msgstr "只有品牌方为产品分配了编号时才需要，也就是包装上条形码的编号。手工制品、您自己的产品和许多食品都没有。此时请在设置中关闭 GTIN 检查项。"
+
+#: includes/admin/class-help-page.php:294
+msgid "Why does a variation have no weight when I entered the weight on the product?"
+msgstr "我在产品上填写了重量，为什么变体还是没有重量？"
+
+#: includes/admin/class-help-page.php:295
+msgid "It does not: variations without their own weight use the product’s weight, and the check knows that. If a variation is listed without weight, neither the variation nor the product has one."
+msgstr "其实是有的：没有自己重量的变体会使用产品的重量，检查项也知道这一点。如果某个变体显示为没有重量，说明变体和产品都没有重量。"
+
+#: includes/admin/class-help-page.php:298
+msgid "Which products are checked?"
+msgstr "会检查哪些产品？"
+
+#: includes/admin/class-help-page.php:299
+msgid "All published products of every type, with their variations. Private products and drafts can be included in Settings. Grouped products are checked for pictures, texts and categories; their price, weight and codes come from the products in the group."
+msgstr "所有类型的已发布产品及其变体。私密产品和草稿可以在设置中加入。组合产品会检查图片、文字和分类；它们的价格、重量和编码来自组内的产品。"
+
+#: includes/admin/class-help-page.php:302
+msgid "Does it change my products?"
+msgstr "它会更改我的产品吗？"
+
+#: includes/admin/class-help-page.php:303
+msgid "No. The free plugin does not change your product data. It only remembers the checks you ignored, in a hidden field of the product. Product Data Health Check Pro adds bulk fixes (alt text, short descriptions, weights, SKUs, GTIN import) that change products only after you saw a preview and clicked to apply them, and each change can be undone."
+msgstr "不会。免费插件不会更改您的产品数据，只会把已忽略的检查项记在产品的一个隐藏字段中。Product Data Health Check Pro 增加了批量修复（替代文本、简短描述、重量、SKU、GTIN 导入），只有在您看过预览并点击应用后才会更改产品，而且每项更改都可以撤销。"
+
+#: includes/admin/class-help-page.php:306
+msgid "Who can use it?"
+msgstr "谁可以使用？"
+
+#: includes/admin/class-help-page.php:307
+msgid "Everyone who may manage WooCommerce (shop managers and administrators)."
+msgstr "所有可以管理 WooCommerce 的人（店铺经理和管理员）。"
+
+#: includes/admin/class-help-page.php:328
+msgid "Topics"
+msgstr "主题"
+
+#: includes/admin/class-help-page.php:328
+msgid "Topics:"
+msgstr "主题："
+
+#: includes/admin/class-help-page.php:332
+#: includes/admin/class-help-page.php:397
+msgid "All checks"
+msgstr "所有检查项"
+
+#: includes/admin/class-help-page.php:333
+#: includes/admin/class-help-page.php:382
+msgid "Questions and answers"
+msgstr "问题与解答"
+
+#: includes/admin/class-help-page.php:340
+msgid "Show the “How to use” box again"
+msgstr "再次显示“如何使用”框"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:187
+#: includes/admin/class-products-page.php:265
+msgid "Check"
+msgstr "检查项"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:188
+msgid "Level"
+msgstr "级别"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:190
+msgid "How to fix it"
+msgstr "修复方法"
+
+#: includes/admin/class-help-page.php:405
+msgid "AI"
+msgstr "AI"
+
+#: includes/admin/class-help-page.php:408
+msgid "Checks marked AI count for “Ready for AI shopping”."
+msgstr "标有 AI 的检查项计入“适合 AI 购物”。"
+
+#: includes/admin/class-overview-page.php:67
+msgid "Check your product data"
+msgstr "检查您的产品数据"
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:69
+#, php-format
+msgid "The scan reads your %s product and its variations, and lists what is missing or broken: pictures, descriptions, prices, weights, SKUs, GTINs and variations."
+msgid_plural "The scan reads your %s products and their variations, and lists what is missing or broken: pictures, descriptions, prices, weights, SKUs, GTINs and variations."
+msgstr[0] "扫描会读取您的 %s 个产品及其变体，并列出缺失或有问题的内容：图片、描述、价格、重量、SKU、GTIN 和变体。"
+
+#: includes/admin/class-overview-page.php:70
+msgid "The scan does not change your product data."
+msgstr "扫描不会更改您的产品数据。"
+
+#: includes/admin/class-overview-page.php:71
+msgid "Start the scan"
+msgstr "开始扫描"
+
+#. translators: 1: products checked, 2: all products.
+#: includes/admin/class-overview-page.php:74
+#, php-format
+msgid "A scan stopped after %1$s of %2$s products."
+msgstr "一次扫描在检查了 %1$s / %2$s 个产品后停止了。"
+
+#: includes/admin/class-overview-page.php:75
+msgid "Continue"
+msgstr "继续"
+
+#: includes/admin/class-overview-page.php:76
+msgid "Start again"
+msgstr "从头开始"
+
+#. translators: %s: date and time of the last scan.
+#: includes/admin/class-overview-page.php:81
+#, php-format
+msgid "Last scan: %s (scheduled)"
+msgstr "上次扫描：%s（定时）"
+
+#: includes/admin/class-overview-page.php:87
+msgid "Scan again"
+msgstr "全部重新扫描"
+
+#: includes/admin/class-overview-page.php:88
+msgid "Products you save are checked again right away. Scan again after imports, bulk edits or changes in Settings."
+msgstr "您保存的产品会立即重新检查。导入、批量编辑或更改设置后，请重新扫描。"
+
+#. translators: %s: share in percent.
+#: includes/admin/class-overview-page.php:106
+#, php-format
+msgid "%s%% of products"
+msgstr "占产品的 %s%%"
+
+#: includes/admin/class-overview-page.php:113
+msgid "Catalogue score"
+msgstr "目录得分"
+
+#. translators: %s: change of the score since the scan before, for example +4 or −2.
+#: includes/admin/class-overview-page.php:120
+#, php-format
+msgid "%s since the scan before"
+msgstr "与上次扫描相比 %s"
+
+#. translators: %s: number of variations.
+#: includes/admin/class-overview-page.php:128
+#, php-format
+msgid "and %s variation"
+msgid_plural "and %s variations"
+msgstr[0] "以及 %s 个变体"
+
+#: includes/admin/class-overview-page.php:129
+msgid "Products checked"
+msgstr "已检查的产品"
+
+#: includes/admin/class-overview-page.php:130
+#: includes/admin/class-products-page.php:35
+msgid "With problems"
+msgstr "有问题"
+
+#: includes/admin/class-overview-page.php:131
+#: includes/admin/class-products-page.php:36
+msgid "With warnings"
+msgstr "有警告"
+
+#: includes/admin/class-overview-page.php:132
+msgid "In good shape"
+msgstr "状态良好"
+
+#: includes/admin/class-overview-page.php:132
+msgid "score 90 or more"
+msgstr "得分 90 或以上"
+
+#: includes/admin/class-overview-page.php:133
+#: includes/admin/class-product-box.php:74
+#: includes/admin/class-products-page.php:39
+#: includes/admin/class-products-page.php:213
+msgid "Ready for AI shopping"
+msgstr "适合 AI 购物"
+
+#: includes/admin/class-overview-page.php:166
+msgid "What to fix first"
+msgstr "最先要修复的内容"
+
+#: includes/admin/class-overview-page.php:168
+msgid "Nothing to fix. Every product passed every check."
+msgstr "没有需要修复的内容。每个产品都通过了所有检查项。"
+
+#: includes/admin/class-overview-page.php:188
+msgid "Problem: shoppers or Google may skip the product. Warning: it works, but sells worse. Tip: a small improvement."
+msgstr "问题：顾客或 Google 可能会忽略该商品。警告：可以用，但卖得更差。提示：一个小改进。"
+
+#: includes/admin/class-overview-page.php:189
+msgid "Products"
+msgstr "产品"
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:212
+#, php-format
+msgid "%s product has checks you chose to ignore."
+msgid_plural "%s products have checks you chose to ignore."
+msgstr[0] "%s 个产品有您选择忽略的检查项。"
+
+#: includes/admin/class-overview-page.php:226
+msgid "Shoppers ask ChatGPT, Gemini, Perplexity or Copilot what to buy, and these assistants read shop pages, product feeds and llms.txt files. They can only recommend a product they understand: one with a picture, a real description, a price and a category."
+msgstr "顾客会问 ChatGPT、Gemini、Perplexity 或 Copilot 该买什么，这些助手会读取店铺页面、产品数据源和 llms.txt 文件。它们只能推荐自己看得懂的产品：有图片、有真正的描述、有价格、有分类。"
+
+#. translators: 1: products ready, 2: all products.
+#: includes/admin/class-overview-page.php:228
+#, php-format
+msgid "%1$s of %2$s products are ready."
+msgstr "%2$s 个产品中有 %1$s 个已适合。"
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:231
+#, php-format
+msgid "Show the %s product that is not ready"
+msgid_plural "Show the %s products that are not ready"
+msgstr[0] "显示 %s 个尚不适合的产品"
+
+#. translators: %s: list of checks.
+#: includes/admin/class-overview-page.php:241
+#, php-format
+msgid "A product is ready when none of these checks fail: %s."
+msgstr "当以下检查项全部通过时，产品即为适合：%s。"
+
+#: includes/admin/class-product-box.php:47
+msgid "Product health"
+msgstr "产品健康"
+
+#: includes/admin/class-product-box.php:62
+msgid "The product is checked when you publish it."
+msgstr "产品会在您发布时接受检查。"
+
+#: includes/admin/class-product-box.php:64
+msgid "Only published products are checked. You can include drafts and private products in the health check settings."
+msgstr "只检查已发布的产品。您可以在数据体检的设置中加入草稿和私密产品。"
+
+#: includes/admin/class-product-box.php:66
+msgid "Not checked yet."
+msgstr "尚未检查。"
+
+#: includes/admin/class-product-box.php:66
+msgid "Check now"
+msgstr "立即检查"
+
+#: includes/admin/class-product-box.php:74
+msgid "Not ready for AI shopping yet"
+msgstr "尚不适合 AI 购物"
+
+#. translators: %s: number of ignored checks.
+#: includes/admin/class-product-box.php:100
+#: includes/admin/class-products-page.php:235
+#, php-format
+msgid "%s ignored check"
+msgid_plural "%s ignored checks"
+msgstr[0] "%s 个已忽略的检查项"
+
+#. translators: %s: date and time.
+#: includes/admin/class-product-box.php:107
+#, php-format
+msgid "Checked %s. Saving the product checks it again."
+msgstr "检查于 %s。保存产品会重新检查它。"
+
+#: includes/admin/class-product-box.php:108
+msgid "Open the Fix list"
+msgstr "打开修复清单"
+
+#: includes/admin/class-product-box.php:125
+#: includes/admin/class-product-box.php:130
+msgid "Health"
+msgstr "健康"
+
+#: includes/admin/class-product-box.php:153
+msgid "Not checked"
+msgstr "未检查"
+
+#: includes/admin/class-products-page.php:34
+msgid "All products"
+msgstr "所有产品"
+
+#: includes/admin/class-products-page.php:37
+msgid "With tips"
+msgstr "有提示"
+
+#: includes/admin/class-products-page.php:38
+#: includes/admin/class-products-page.php:213
+msgid "Not ready for AI shopping"
+msgstr "不适合 AI 购物"
+
+#: includes/admin/class-products-page.php:40
+msgid "In good shape (90+)"
+msgstr "状态良好（90+）"
+
+#: includes/admin/class-products-page.php:41
+msgid "With ignored checks"
+msgstr "有已忽略的检查项"
+
+#. translators: %s: name of a check.
+#: includes/admin/class-products-page.php:120
+#, php-format
+msgid "Check: %s"
+msgstr "检查项：%s"
+
+#. translators: %s: category name.
+#: includes/admin/class-products-page.php:126
+#, php-format
+msgid "Category: %s"
+msgstr "分类：%s"
+
+#. translators: %s: product type, for example "Variable product".
+#: includes/admin/class-products-page.php:132
+#, php-format
+msgid "Type: %s"
+msgstr "类型：%s"
+
+#. translators: %s: search words.
+#: includes/admin/class-products-page.php:136
+#, php-format
+msgid "Search: %s"
+msgstr "搜索：%s"
+
+#: includes/admin/class-products-page.php:148
+msgid "No scan yet. Start the first scan on the Overview tab."
+msgstr "还没有扫描。请在“概览”选项卡中开始第一次扫描。"
+
+#: includes/admin/class-products-page.php:149
+msgid "Go to the Overview"
+msgstr "前往概览"
+
+#: includes/admin/class-products-page.php:182
+msgid "Starts at 100. Each problem takes off 25 points, each warning 10 and each tip 3. 90 and more is good, below 60 needs work. Checks you ignore do not count."
+msgstr "从 100 开始。每个问题扣 25 分，每个警告扣 10 分，每个提示扣 3 分。90 分及以上为良好，低于 60 分需要改进。已忽略的检查不计入。"
+
+#: includes/admin/class-products-page.php:183
+msgid "Yes when AI assistants such as ChatGPT have what they need to recommend the product: a picture, a real description, a price and a category."
+msgstr "当 ChatGPT 等 AI 助手拥有推荐该商品所需的一切时为“是”：一张图片、一段真正的描述、价格和分类。"
+
+#. translators: %s: SKU.
+#: includes/admin/class-products-page.php:197
+#, php-format
+msgid "SKU: %s"
+msgstr "SKU：%s"
+
+#. translators: %s: number of variations.
+#: includes/admin/class-products-page.php:202
+#, php-format
+msgid "%s variation"
+msgid_plural "%s variations"
+msgstr[0] "%s 个变体"
+
+#: includes/admin/class-products-page.php:208
+msgid "Edit"
+msgstr "编辑"
+
+#: includes/admin/class-products-page.php:209
+msgid "View"
+msgstr "查看"
+
+#: includes/admin/class-products-page.php:210
+msgid "Check again"
+msgstr "重新检查"
+
+#: includes/admin/class-products-page.php:259
+msgid "Show"
+msgstr "显示"
+
+#: includes/admin/class-products-page.php:266
+msgid "Any check"
+msgstr "任何检查项"
+
+#: includes/admin/class-products-page.php:285
+msgid "Category"
+msgstr "分类"
+
+#: includes/admin/class-products-page.php:291
+msgid "All categories"
+msgstr "所有分类"
+
+#: includes/admin/class-products-page.php:302
+msgid "Product type"
+msgstr "产品类型"
+
+#: includes/admin/class-products-page.php:302
+msgid "All types"
+msgstr "所有类型"
+
+#: includes/admin/class-products-page.php:308
+msgid "Search products"
+msgstr "搜索产品"
+
+#: includes/admin/class-products-page.php:309
+msgid "Name or SKU"
+msgstr "名称或 SKU"
+
+#: includes/admin/class-products-page.php:311
+msgid "Sort by"
+msgstr "排序方式"
+
+#: includes/admin/class-products-page.php:312
+msgid "Lowest score first"
+msgstr "得分从低到高"
+
+#: includes/admin/class-products-page.php:313
+msgid "Name A–Z"
+msgstr "名称 A–Z"
+
+#: includes/admin/class-products-page.php:316
+msgid "Filter"
+msgstr "筛选"
+
+#: includes/admin/class-products-page.php:318
+msgid "Show all"
+msgstr "全部显示"
+
+#: includes/admin/class-settings-page.php:79
+msgid "Checks"
+msgstr "检查项"
+
+#: includes/admin/class-settings-page.php:80
+msgid "Switch off what does not apply to your shop, for example GTINs when you make your products yourself. A problem takes 25 points off a product’s score, a warning 10 and a tip 3."
+msgstr "关闭不适用于您店铺的检查项，例如产品是您自己制作的，就关闭 GTIN。一个问题从产品得分中扣 25 分，一个警告扣 10 分，一个提示扣 3 分。"
+
+#: includes/admin/class-settings-page.php:105
+msgid "Limits"
+msgstr "界限"
+
+#: includes/admin/class-settings-page.php:107
+msgid "Shortest description"
+msgstr "最短描述"
+
+#: includes/admin/class-settings-page.php:107
+msgid "words"
+msgstr "个词"
+
+#: includes/admin/class-settings-page.php:107
+msgid "Descriptions with fewer words get “Description is very short”. 50 words are about three sentences. In Chinese and Japanese, two characters count as one word."
+msgstr "词数更少的描述会得到“描述很短”。50 个词大约是三句话。在中文和日文中，两个字算作一个词。"
+
+#: includes/admin/class-settings-page.php:108
+msgid "Smallest image"
+msgstr "最小图片"
+
+#: includes/admin/class-settings-page.php:108
+msgid "pixels"
+msgstr "像素"
+
+#: includes/admin/class-settings-page.php:108
+msgid "Main images whose shorter side is smaller get “Image is small”. 800 pixels let shoppers zoom in; Google Shopping needs at least 100 (250 for clothing)."
+msgstr "短边小于此值的主图会得到“图片太小”。800 像素可以让顾客放大查看；Google 购物至少需要 100 像素（服装为 250）。"
+
+#: includes/admin/class-settings-page.php:109
+msgid "Longest title"
+msgstr "最长标题"
+
+#: includes/admin/class-settings-page.php:109
+msgid "characters"
+msgstr "个字符"
+
+#: includes/admin/class-settings-page.php:109
+msgid "Longer titles get “Title is very long”. Google Shopping shows up to 150 characters."
+msgstr "更长的标题会得到“标题很长”。Google 购物最多显示 150 个字符。"
+
+#: includes/admin/class-settings-page.php:112
+msgid "GTIN, EAN and UPC"
+msgstr "GTIN、EAN 和 UPC"
+
+#: includes/admin/class-settings-page.php:113
+msgid "Field of another plugin"
+msgstr "其他插件的字段"
+
+#: includes/admin/class-settings-page.php:115
+msgid "The plugin reads WooCommerce’s own “GTIN, UPC, EAN or ISBN” field under Inventory first, then the fields of Germanized, EAN for WooCommerce, Product GTIN for WooCommerce, Product Feed PRO and Yoast WooCommerce SEO. If your GTINs are in another custom field, enter its name (meta key) here."
+msgstr "插件先读取 WooCommerce 自带的“库存”下的“GTIN、UPC、EAN 或 ISBN”字段，然后读取 Germanized、EAN for WooCommerce、Product GTIN for WooCommerce、Product Feed PRO 和 Yoast WooCommerce SEO 的字段。如果您的 GTIN 在其他自定义字段中，请在这里填写它的名称（meta key）。"
+
+#. translators: %s: list of meta keys.
+#: includes/admin/class-settings-page.php:117
+#, php-format
+msgid "Fields read now: %s"
+msgstr "当前读取的字段：%s"
+
+#: includes/admin/class-settings-page.php:120
+msgid "Products and display"
+msgstr "产品和显示"
+
+#: includes/admin/class-settings-page.php:122
+msgid "Which products"
+msgstr "哪些产品"
+
+#: includes/admin/class-settings-page.php:123
+msgid "Published products are always checked."
+msgstr "已发布的产品总是会被检查。"
+
+#: includes/admin/class-settings-page.php:124
+msgid "Also check private products"
+msgstr "也检查私密产品"
+
+#: includes/admin/class-settings-page.php:125
+msgid "Also check drafts, pending and scheduled products"
+msgstr "也检查草稿、待审和定时发布的产品"
+
+#: includes/admin/class-settings-page.php:127
+msgid "Product list"
+msgstr "产品列表"
+
+#: includes/admin/class-settings-page.php:128
+msgid "Show the health score as a column in Products › All Products"
+msgstr "在“产品 › 所有产品”中显示健康得分列"
+
+#: includes/admin/class-settings-page.php:130
+msgid "CSV separator"
+msgstr "CSV 分隔符"
+
+#: includes/admin/class-settings-page.php:133
+msgid "Semicolon ( ; ) for Excel in Europe"
+msgstr "分号 ( ; ) 适用于欧洲的 Excel"
+
+#: includes/admin/class-settings-page.php:134
+msgid "Comma ( , )"
+msgstr "逗号 ( , )"
+
+#: includes/admin/class-settings-page.php:140
+msgid "When deleting the plugin"
+msgstr "删除插件时"
+
+#: includes/admin/class-settings-page.php:141
+msgid "Delete the scan results and settings"
+msgstr "删除扫描结果和设置"
+
+#: includes/admin/class-settings-page.php:155
+msgid "Start over"
+msgstr "重新开始"
+
+#: includes/admin/class-settings-page.php:159
+msgid "Deletes all scan results. Your products and the checks you ignored stay as they are."
+msgstr "删除所有扫描结果。您的产品和已忽略的检查项保持不变。"
+
+#: includes/admin/class-settings-page.php:160
+msgid "Delete all results"
+msgstr "删除所有结果"
+
+#: includes/admin/class-tip.php:76
+msgid "More information"
+msgstr "更多信息"
+
+#: includes/class-checks.php:36
+msgid "Images"
+msgstr "图片"
+
+#: includes/class-checks.php:37
+msgid "Title and description"
+msgstr "标题和描述"
+
+#: includes/class-checks.php:38
+msgid "Price and stock"
+msgstr "价格和库存"
+
+#: includes/class-checks.php:39
+msgid "Weight and size"
+msgstr "重量和尺寸"
+
+#: includes/class-checks.php:40
+msgid "SKU and GTIN"
+msgstr "SKU 和 GTIN"
+
+#: includes/class-checks.php:41
+msgid "Variations"
+msgstr "变体"
+
+#: includes/class-checks.php:42
+msgid "Categories and brand"
+msgstr "分类和品牌"
+
+#: includes/class-checks.php:60
+msgid "Problem"
+msgstr "问题"
+
+#: includes/class-checks.php:61
+msgid "Warning"
+msgstr "警告"
+
+#: includes/class-checks.php:62
+msgid "Tip"
+msgstr "提示"
+
+#: includes/class-checks.php:94
+msgid "No product image"
+msgstr "没有产品图片"
+
+#: includes/class-checks.php:94
+msgid "Add a picture under “Product image” on the product page. Products without a picture sell less and look broken in Google Shopping and in AI answers."
+msgstr "在产品页面的“产品图片”中添加一张图片。没有图片的产品卖得更少，在 Google 购物和 AI 回答中看起来也像出了问题。"
+
+#: includes/class-checks.php:95
+msgid "Image file is missing"
+msgstr "图片文件缺失"
+
+#: includes/class-checks.php:95
+msgid "The product points to an image that was deleted from the media library or from the server. Remove it from the product and upload it again."
+msgstr "产品指向的图片已从媒体库或服务器中删除。请将它从产品中移除，然后重新上传。"
+
+#: includes/class-checks.php:96
+msgid "Image is small"
+msgstr "图片太小"
+
+#: includes/class-checks.php:96
+msgid "Upload a larger picture. Shops and Google zoom into product pictures, and small ones look blurry. You set the minimum size in Settings."
+msgstr "请上传更大的图片。店铺和 Google 会放大产品图片，小图片会显得模糊。最小尺寸可在设置中设定。"
+
+#: includes/class-checks.php:97
+msgid "Image without alt text"
+msgstr "图片没有替代文本"
+
+#: includes/class-checks.php:97
+msgid "Open the image in the media library and fill in “Alternative text”, for example the product name and colour. Screen readers, Google Images and AI assistants read it."
+msgstr "在媒体库中打开图片，填写“替代文本”，例如产品名称和颜色。屏幕阅读器、Google 图片和 AI 助手都会读取它。"
+
+#: includes/class-checks.php:98
+msgid "Only one image"
+msgstr "只有一张图片"
+
+#: includes/class-checks.php:98
+msgid "Add more pictures under “Product gallery”: other sides, details, the product in use."
+msgstr "在“产品相册”中添加更多图片：其他角度、细节、使用中的产品。"
+
+#: includes/class-checks.php:100
+msgid "No description"
+msgstr "没有描述"
+
+#: includes/class-checks.php:100
+msgid "Write a description in the big text box of the product. Say what it is, what it is made of, the sizes and who it is for. AI assistants and search engines can only recommend what they can read."
+msgstr "在产品的大文本框中写一段描述。说明它是什么、用什么做的、尺寸以及适合谁。AI 助手和搜索引擎只能推荐它们能读到的内容。"
+
+#: includes/class-checks.php:101
+msgid "Description is very short"
+msgstr "描述很短"
+
+#: includes/class-checks.php:101
+msgid "Add detail: material, size, use, care, what is in the box. You set the minimum number of words in Settings."
+msgstr "补充细节：材料、尺寸、用途、保养方法、包装内容。最少词数可在设置中设定。"
+
+#: includes/class-checks.php:102
+msgid "No short description"
+msgstr "没有简短描述"
+
+#: includes/class-checks.php:102
+msgid "Fill in “Product short description” below the big text box: one or two sentences that most themes show next to the price."
+msgstr "在大文本框下方填写“产品简短描述”：一两句话，大多数主题会显示在价格旁边。"
+
+#: includes/class-checks.php:103
+msgid "Placeholder text"
+msgstr "占位文字"
+
+#: includes/class-checks.php:103
+msgid "The product still has filler text such as “Lorem ipsum” or “TODO”. Replace it with the real text."
+msgstr "产品中还有“Lorem ipsum”或“TODO”之类的填充文字。请替换为真正的文字。"
+
+#: includes/class-checks.php:104
+msgid "Title in capital letters"
+msgstr "标题全为大写"
+
+#: includes/class-checks.php:104
+msgid "Write the title in normal upper and lower case. Titles in capitals look like shouting, and Google Shopping may reject them."
+msgstr "请用正常的大小写书写标题。全大写的标题看起来像在喊叫，Google 购物可能会拒绝它们。"
+
+#: includes/class-checks.php:105
+msgid "Title is very long"
+msgstr "标题很长"
+
+#: includes/class-checks.php:105
+msgid "Keep the title short and clear: brand, product, the most important detail. Google Shopping cuts titles after 150 characters."
+msgstr "让标题简短清楚：品牌、产品、最重要的细节。Google 购物会在 150 个字符后截断标题。"
+
+#: includes/class-checks.php:106
+msgid "Same title as another product"
+msgstr "与其他产品标题相同"
+
+#: includes/class-checks.php:106
+msgid "Give each product its own title, for example with the colour or size, so customers and search engines can tell them apart."
+msgstr "给每个产品一个独有的标题，例如加上颜色或尺码，让顾客和搜索引擎能区分它们。"
+
+#: includes/class-checks.php:107
+msgid "Same description as another product"
+msgstr "与其他产品描述相同"
+
+#: includes/class-checks.php:107
+msgid "Write a description of its own for each product. Copied text ranks worse in search engines."
+msgstr "为每个产品写独有的描述。复制的文字在搜索引擎中排名更差。"
+
+#: includes/class-checks.php:109
+msgid "No price"
+msgstr "没有价格"
+
+#: includes/class-checks.php:109
+msgid "Without a price, customers cannot add the product to the cart. Enter the regular price."
+msgstr "没有价格，顾客就无法把产品加入购物车。请填写常规价格。"
+
+#: includes/class-checks.php:110
+msgid "Price is 0"
+msgstr "价格为 0"
+
+#: includes/class-checks.php:110
+msgid "The product is free. If that is not on purpose, enter the right price."
+msgstr "该产品是免费的。如果不是有意为之，请填写正确的价格。"
+
+#: includes/class-checks.php:111
+msgid "Sale price not lower than regular price"
+msgstr "促销价格不低于常规价格"
+
+#: includes/class-checks.php:111
+msgid "The sale price must be lower than the regular price. Correct one of them or remove the sale price."
+msgstr "促销价格必须低于常规价格。请修改其中一个，或删除促销价格。"
+
+#: includes/class-checks.php:112
+msgid "Sale ended, sale price still set"
+msgstr "促销已结束，促销价格仍在"
+
+#: includes/class-checks.php:112
+msgid "The sale end date has passed, but the sale price is still there. Remove the sale price or set new sale dates."
+msgstr "促销结束日期已过，但促销价格仍然存在。请删除促销价格，或设置新的促销日期。"
+
+#: includes/class-checks.php:113
+msgid "Stock below zero"
+msgstr "库存低于零"
+
+#: includes/class-checks.php:113
+msgid "More was sold than you had in stock. Count the stock and correct the number."
+msgstr "卖出的数量超过了库存。请清点库存并修改数量。"
+
+#: includes/class-checks.php:114
+msgid "Stock tracking on, but no stock number"
+msgstr "已开启库存管理，但没有库存数量"
+
+#: includes/class-checks.php:114
+msgid "Under Inventory, stock management is switched on but the quantity is empty. Enter the quantity or switch stock management off."
+msgstr "在“库存”中已开启库存管理，但数量为空。请填写数量，或关闭库存管理。"
+
+#: includes/class-checks.php:116
+msgid "No weight"
+msgstr "无重量"
+
+#: includes/class-checks.php:116
+msgid "Enter the weight under Shipping. Shipping costs by weight, shipping labels and carrier plugins need it."
+msgstr "请在“配送”中填写重量。按重量计算的运费、运单标签和承运商插件都需要它。"
+
+#: includes/class-checks.php:117
+msgid "No dimensions"
+msgstr "没有尺寸"
+
+#: includes/class-checks.php:117
+msgid "Enter length, width and height under Shipping. Customers like to know the size, and some carriers charge by size."
+msgstr "请在“配送”中填写长、宽、高。顾客希望了解尺寸，有些承运商也按尺寸收费。"
+
+#: includes/class-checks.php:119
+msgid "No SKU"
+msgstr "没有 SKU"
+
+#: includes/class-checks.php:119
+msgid "Enter an SKU (your own article number) under Inventory. Stock lists, imports and product feeds need it, and so does each variation."
+msgstr "请在“库存”中填写 SKU（您自己的货号）。库存清单、导入和产品数据源都需要它，每个变体也需要。"
+
+#: includes/class-checks.php:120
+msgid "SKU used twice"
+msgstr "SKU 被重复使用"
+
+#: includes/class-checks.php:120
+msgid "Two products share one SKU, so imports and stock syncs can update the wrong one. Give each product its own SKU."
+msgstr "两个产品共用一个 SKU，导入和库存同步可能会更新错误的产品。请给每个产品一个独有的 SKU。"
+
+#: includes/class-checks.php:121
+msgid "No GTIN or EAN"
+msgstr "没有 GTIN 或 EAN"
+
+#: includes/class-checks.php:121
+msgid "Enter the barcode number (GTIN, EAN, UPC or ISBN) from the packaging under Inventory. Google Shopping and price comparison sites need it for branded products. Downloads and services are not checked. Products you make yourself have none: then switch this check off in Settings."
+msgstr "请在“库存”中填写包装上的条形码编号（GTIN、EAN、UPC 或 ISBN）。Google 购物和比价网站需要品牌产品的这个编号。下载产品和服务不做检查。自己制作的产品没有编号：此时请在设置中关闭这个检查项。"
+
+#: includes/class-checks.php:122
+msgid "GTIN is not valid"
+msgstr "GTIN 无效"
+
+#: includes/class-checks.php:122
+msgid "The barcode number has the wrong length or a wrong last digit, so it was probably mistyped. Copy it again from the packaging."
+msgstr "条形码编号的位数或最后一位不对，可能是输错了。请从包装上重新抄写。"
+
+#: includes/class-checks.php:123
+msgid "Same GTIN on two products"
+msgstr "两个产品的 GTIN 相同"
+
+#: includes/class-checks.php:123
+msgid "Each product and each variation needs its own barcode number. Check which of them has the wrong one."
+msgstr "每个产品和每个变体都需要独有的条形码编号。请检查是哪一个的编号错了。"
+
+#: includes/class-checks.php:125
+msgid "Variable product without variations"
+msgstr "可变产品没有变体"
+
+#: includes/class-checks.php:125
+msgid "Customers cannot buy a variable product that has no variations. Under Variations, click “Generate variations” or change the product type to simple."
+msgstr "没有变体的可变产品，顾客无法购买。请在“变体”中点击“生成变体”，或把产品类型改为简单产品。"
+
+#: includes/class-checks.php:126
+msgid "All variations are switched off"
+msgstr "所有变体都已关闭"
+
+#: includes/class-checks.php:126
+msgid "Every variation has “Enabled” unticked, so the product cannot be bought. Tick “Enabled” on the variations you sell."
+msgstr "每个变体都未勾选“已启用”，因此产品无法购买。请为您销售的变体勾选“已启用”。"
+
+#: includes/class-checks.php:127
+msgid "Variation accepts “Any” value"
+msgstr "变体接受“任何”值"
+
+#: includes/class-checks.php:127
+msgid "A variation set to “Any …” lets customers pick combinations you may not sell. Set the exact value, unless that is on purpose."
+msgstr "设为“任何…”的变体会让顾客选择您可能并不销售的组合。除非是有意为之，否则请设置确切的值。"
+
+#: includes/class-checks.php:128
+msgid "Variation uses a value the product no longer has"
+msgstr "变体使用了产品已不再有的值"
+
+#: includes/class-checks.php:128
+msgid "The variation uses an attribute value that was removed from the product, so customers cannot choose it. Pick a value that exists, or delete the variation."
+msgstr "该变体使用的属性值已从产品中移除，因此顾客无法选择它。请选择一个存在的值，或删除该变体。"
+
+#: includes/class-checks.php:129
+msgid "Two variations with the same options"
+msgstr "两个变体选项相同"
+
+#: includes/class-checks.php:129
+msgid "Two variations have exactly the same attribute values, so customers only ever get the first one. Change or delete the second."
+msgstr "两个变体的属性值完全相同，因此顾客总是只能拿到第一个。请修改或删除第二个。"
+
+#: includes/class-checks.php:130
+msgid "Variation without its own image"
+msgstr "变体没有自己的图片"
+
+#: includes/class-checks.php:130
+msgid "Other variations of this product have their own picture, these do not. Customers who pick them still see the main picture."
+msgstr "该产品的其他变体都有自己的图片，这些变体没有。选择它们的顾客仍然只看到主图。"
+
+#: includes/class-checks.php:132
+msgid "No real category"
+msgstr "没有真正的分类"
+
+#: includes/class-checks.php:132
+msgid "The product is only in the default category (usually “Uncategorized”). Put it into a real category so customers and AI assistants can find it."
+msgstr "该产品只在默认分类中（通常是“未分类”）。请把它放进一个真正的分类，方便顾客和 AI 助手找到它。"
+
+#: includes/class-checks.php:133
+msgid "No brand"
+msgstr "没有品牌"
+
+#: includes/class-checks.php:133
+msgid "Your shop uses brands, but this product has none. Choose one under Brands on the product page."
+msgstr "您的店铺使用品牌，但这个产品没有品牌。请在产品页面的“品牌”中选择一个。"
+
+#. translators: %s: media library ids, for example "123, 456".
+#: includes/class-findings.php:123
+#, php-format
+msgid "media ID %s"
+msgstr "媒体 ID %s"
+
+#. translators: 1: width in pixels, 2: height in pixels, 3: minimum size in pixels.
+#: includes/class-findings.php:127
+#, php-format
+msgid "%1$s × %2$s px, at least %3$s px"
+msgstr "%1$s × %2$s 像素，至少 %3$s 像素"
+
+#. translators: 1: images without alt text, 2: all images of the product.
+#: includes/class-findings.php:131
+#, php-format
+msgid "%1$s of %2$s images"
+msgstr "%2$s 张图片中有 %1$s 张"
+
+#. translators: 1: number of words, 2: minimum number of words.
+#: includes/class-findings.php:135
+#, php-format
+msgid "%1$s words, at least %2$s"
+msgstr "%1$s 个词，至少 %2$s 个"
+
+#: includes/class-findings.php:139
+msgid "in the title"
+msgstr "标题中"
+
+#: includes/class-findings.php:140
+msgid "in the description"
+msgstr "描述中"
+
+#: includes/class-findings.php:141
+msgid "in the short description"
+msgstr "简短描述中"
+
+#. translators: 1: the placeholder text found, 2: where, for example "in the description".
+#: includes/class-findings.php:145
+#, php-format
+msgid "“%1$s” %2$s"
+msgstr "%2$s有“%1$s”"
+
+#. translators: 1: characters of the title, 2: maximum.
+#: includes/class-findings.php:149
+#, php-format
+msgid "%1$s characters, at most %2$s"
+msgstr "%1$s 个字符，最多 %2$s 个"
+
+#. translators: 1: sale price, 2: regular price.
+#: includes/class-findings.php:153
+#, php-format
+msgid "sale %1$s, regular %2$s"
+msgstr "促销 %1$s，常规 %2$s"
+
+#. translators: %s: date the sale ended.
+#: includes/class-findings.php:158
+#, php-format
+msgid "ended %s"
+msgstr "已于 %s 结束"
+
+#. translators: %s: stock quantity, for example -3.
+#: includes/class-findings.php:162
+#, php-format
+msgid "stock %s"
+msgstr "库存 %s"
+
+#. translators: 1: the SKU or GTIN, 2: names of the other products.
+#: includes/class-findings.php:179
+#, php-format
+msgid "%1$s, also on %2$s"
+msgstr "%1$s，%2$s 也在使用"
+
+#. translators: %s: names of the other products.
+#: includes/class-findings.php:183
+#, php-format
+msgid "also on %s"
+msgstr "%s 也在使用"
+
+#. translators: %s: number of variations.
+#: includes/class-findings.php:188
+#, php-format
+msgid "%s variation, switched off"
+msgid_plural "%s variations, all switched off"
+msgstr[0] "%s 个变体，全部已关闭"
+
+#. translators: %s: attribute names, for example "Size, Colour".
+#: includes/class-findings.php:192
+#, php-format
+msgid "any %s"
+msgstr "任何：%s"
+
+#. translators: %s: attribute name, for example Colour.
+#: includes/class-findings.php:197
+#, php-format
+msgid "%s is no longer used for variations"
+msgstr "%s 已不再用于变体"
+
+#. translators: 1: value, for example Red, 2: attribute name, for example Colour.
+#: includes/class-findings.php:200
+#, php-format
+msgid "“%1$s” is no longer a choice for %2$s"
+msgstr "“%1$s”已不再是 %2$s 的选项"
+
+#. translators: %s: SKU of the other variation.
+#: includes/class-findings.php:208
+#, php-format
+msgid "same options as the variation with SKU %s"
+msgstr "与 SKU 为 %s 的变体选项相同"
+
+#. translators: %d: ID of the other variation.
+#: includes/class-findings.php:212
+#, php-format
+msgid "same options as variation ID %d"
+msgstr "与 ID 为 %d 的变体选项相同"
+
+#. translators: 1: the GTIN, 2: the last digit it should have.
+#: includes/class-findings.php:238
+#, php-format
+msgid "%1$s: the last digit should be %2$s"
+msgstr "%1$s：最后一位应为 %2$s"
+
+#. translators: 1: the GTIN, 2: its number of digits.
+#: includes/class-findings.php:241
+#, php-format
+msgid "%1$s has %2$s digits; GTINs have 8, 12, 13 or 14"
+msgstr "%1$s 有 %2$s 位；GTIN 为 8、12、13 或 14 位"
+
+#. translators: %s: the GTIN.
+#: includes/class-findings.php:244
+#, php-format
+msgid "%s contains letters or symbols"
+msgstr "%s 含有字母或符号"
+
+#. translators: %s: the GTIN.
+#: includes/class-findings.php:247
+#, php-format
+msgid "%s is only zeros"
+msgstr "%s 全是 0"
+
+#. translators: %s: id of a deleted product or variation.
+#: includes/class-findings.php:278
+#, php-format
+msgid "#%s (deleted)"
+msgstr "#%s（已删除）"
+
+#. translators: Short date format for table cells, see https://www.php.net/manual/datetime.format.php.
+#: includes/class-format.php:89
+msgctxt "short date"
+msgid "Y-m-d"
+msgstr "Y-m-d"
+
+#. translators: %s: weight in kilograms.
+#: includes/class-format.php:133
+#, php-format
+msgid "%s kg"
+msgstr "%s kg"
+
+#. translators: 1: page number, 2: number of pages.
+#: includes/class-pdf-writer.php:777
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr "第 %1$d 页，共 %2$d 页"

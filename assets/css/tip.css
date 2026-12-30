@@ -1,0 +1,103 @@
+/* "?" help icons (includes/admin/class-tip.php). The text shows on hover, keyboard focus and tap. */
+.sws-pdh-tip {
+	position: relative;
+	display: inline-block;
+	margin: 0 0 0 4px;
+	vertical-align: middle;
+	line-height: 1;
+	font-weight: 400;
+	text-transform: none;
+	letter-spacing: normal;
+}
+.sws-pdh-tip-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	width: 16px;
+	height: 16px;
+	min-height: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #8c8f94;
+	box-shadow: none;
+	color: #fff;
+	font: 600 11px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	vertical-align: middle;
+	cursor: help;
+}
+.sws-pdh-tip-btn:hover,
+.sws-pdh-tip.is-open .sws-pdh-tip-btn {
+	background: #2271b1;
+}
+.sws-pdh-tip-btn:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+	box-shadow: none;
+}
+/* Bigger tap target on touch screens, same look. */
+.sws-pdh-tip-btn::after {
+	content: "";
+	position: absolute;
+	inset: -8px;
+}
+.sws-pdh-tip-text,
+.sws-pdh-tip-text[hidden] {
+	display: none;
+	position: absolute;
+	z-index: 100000;
+	top: calc(100% + 8px);
+	left: 50%;
+	box-sizing: border-box;
+	width: max-content;
+	max-width: min(280px, 80vw);
+	padding: 8px 10px;
+	transform: translateX(-50%);
+	border-radius: 4px;
+	background: #1d2327;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+	color: #fff;
+	font-size: 12px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 1.5;
+	text-align: left;
+	white-space: normal;
+	overflow-wrap: break-word;
+	cursor: auto;
+}
+/* Keeps the text open while the mouse moves from the icon to the text. */
+.sws-pdh-tip-text::before {
+	content: "";
+	position: absolute;
+	top: -10px;
+	right: 0;
+	left: 0;
+	height: 10px;
+}
+.sws-pdh-tip:hover .sws-pdh-tip-text,
+.sws-pdh-tip-btn:focus + .sws-pdh-tip-text,
+.sws-pdh-tip.is-open .sws-pdh-tip-text {
+	display: block;
+}
+.sws-pdh-tip.is-closed .sws-pdh-tip-text {
+	display: none;
+}
+.sws-pdh-tip.is-fixed .sws-pdh-tip-text {
+	/* Placed by tip.js next to the icon, so that a scrolling table or a card does not cut it off. */
+	position: fixed;
+	right: auto;
+	bottom: auto;
+	transform: none;
+}
+.sws-pdh-tip.is-above .sws-pdh-tip-text::before {
+	top: auto;
+	bottom: -10px;
+}
+@media print {
+	.sws-pdh-tip {
+		display: none !important;
+	}
+}

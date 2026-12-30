@@ -1,0 +1,1515 @@
+# Dutch translation of SwiftSwoop Product Data Health Check for WooCommerce.
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: SwiftSwoop Product Data Health Check for WooCommerce 1.0.3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27T21:58:05+00:00\n"
+"PO-Revision-Date: 2026-12-23 08:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: swiftswoop-product-data-health-check\n"
+
+#. Plugin Name of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "SwiftSwoop Product Data Health Check for WooCommerce"
+msgstr "SwiftSwoop Product Data Health Check for WooCommerce"
+
+#. Description of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "Scans your WooCommerce catalogue for missing images, thin descriptions, missing prices, weights, SKUs and GTINs, and broken variations. Gives every product a score and a fix list, and shows which products are ready for AI shopping assistants and llms.txt."
+msgstr "Controleert je WooCommerce-assortiment op ontbrekende afbeeldingen, magere beschrijvingen, ontbrekende prijzen, gewichten, SKU’s en GTIN’s en kapotte variaties. Geeft elk product een score en een verbeterlijst, en laat zien welke producten klaar zijn voor AI-winkelassistenten en llms.txt."
+
+#. Author of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "SwiftSwoop"
+msgstr "SwiftSwoop"
+
+#. Author URI of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "https://swiftswoop.net/"
+msgstr "https://swiftswoop.net/"
+
+#: swiftswoop-product-data-health-check.php:28
+msgid "Two copies of Product Data Health Check are active. Please deactivate the older one on the Plugins screen. Your scan results and settings are kept."
+msgstr "Er zijn twee kopieën van Product Data Health Check actief. Deactiveer de oudste op het scherm Plugins. Je scanresultaten en instellingen blijven bewaard."
+
+#: swiftswoop-product-data-health-check.php:95
+msgid "Product Data Health Check needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "Product Data Health Check heeft WooCommerce nodig. Installeer en activeer eerst WooCommerce."
+
+#: includes/admin/class-actions.php:43
+#: includes/admin/class-admin.php:190
+#: includes/admin/class-help-page.php:119
+msgid "Sorry, you are not allowed to do that."
+msgstr "Je mag dit niet doen."
+
+#: includes/admin/class-actions.php:183
+msgid "Count again"
+msgstr "Weer meetellen"
+
+#: includes/admin/class-actions.php:183
+msgid "Ignore"
+msgstr "Negeren"
+
+#: includes/admin/class-admin.php:47
+#: includes/admin/class-admin.php:149
+#: includes/admin/class-exports.php:248
+msgid "Product health check"
+msgstr "Productdatacheck"
+
+#: includes/admin/class-admin.php:47
+msgid "Health check"
+msgstr "Datacheck"
+
+#: includes/admin/class-admin.php:95
+msgid "Overview"
+msgstr "Overzicht"
+
+#: includes/admin/class-admin.php:99
+#: includes/admin/class-exports.php:250
+msgid "Fix list"
+msgstr "Verbeterlijst"
+
+#: includes/admin/class-admin.php:104
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/admin/class-admin.php:119
+msgid "Help & FAQ"
+msgstr "Hulp & FAQ"
+
+#: includes/admin/class-admin.php:152
+msgid "Health check sections"
+msgstr "Onderdelen van de datacheck"
+
+#: includes/admin/class-admin.php:201
+msgid "The scan is finished."
+msgstr "De scan is klaar."
+
+#: includes/admin/class-admin.php:202
+msgid "This check is ignored for the product now. You find it under “Ignored” in the Fix list."
+msgstr "Deze controle wordt nu genegeerd voor het product. Je vindt hem onder ‘Genegeerd’ in de verbeterlijst."
+
+#: includes/admin/class-admin.php:203
+msgid "The check counts for this product again."
+msgstr "De controle telt weer mee voor dit product."
+
+#: includes/admin/class-admin.php:204
+msgid "The product was checked again."
+msgstr "Het product is opnieuw gecontroleerd."
+
+#: includes/admin/class-admin.php:205
+msgid "All results were deleted. Start a new scan to check your products again."
+msgstr "Alle resultaten zijn verwijderd. Start een nieuwe scan om je producten opnieuw te controleren."
+
+#: includes/admin/class-admin.php:233
+msgid "You changed the settings. Scan again so that every product is checked with them."
+msgstr "Je hebt de instellingen gewijzigd. Scan opnieuw zodat elk product ermee wordt gecontroleerd."
+
+#: includes/admin/class-admin.php:235
+msgid "The checks changed since the last scan, for example because the Pro add-on was switched on or off. Scan again so that every product is checked with them."
+msgstr "De controles zijn gewijzigd sinds de laatste scan, bijvoorbeeld omdat de Pro-add-on is in- of uitgeschakeld. Scan opnieuw zodat elk product ermee wordt gecontroleerd."
+
+#: includes/admin/class-admin.php:244
+msgid "Scan now"
+msgstr "Nu scannen"
+
+#. translators: 1: products checked so far, 2: all products.
+#: includes/admin/class-admin.php:274
+#, php-format
+msgid "Checked %1$s of %2$s products …"
+msgstr "%1$s van %2$s producten gecontroleerd …"
+
+#: includes/admin/class-admin.php:275
+msgid "Starting the scan …"
+msgstr "Scan wordt gestart …"
+
+#: includes/admin/class-admin.php:276
+msgid "Almost done: looking for copied descriptions …"
+msgstr "Bijna klaar: zoeken naar gekopieerde beschrijvingen …"
+
+#: includes/admin/class-admin.php:277
+msgid "The scan stopped because of an error. Click “Continue” to go on where it stopped."
+msgstr "De scan is gestopt door een fout. Klik op ‘Doorgaan’ om verder te gaan waar hij stopte."
+
+#: includes/admin/class-admin.php:278
+msgid "Delete all results and scan every product from the start?"
+msgstr "Alle resultaten verwijderen en elk product vanaf het begin controleren?"
+
+#: includes/admin/class-admin.php:291
+msgctxt "link to open the plugin"
+msgid "Open"
+msgstr "Openen"
+
+#: includes/admin/class-admin.php:340
+msgid "Good"
+msgstr "Goed"
+
+#: includes/admin/class-admin.php:341
+msgid "Needs some work"
+msgstr "Kan beter"
+
+#: includes/admin/class-admin.php:342
+msgid "Needs work"
+msgstr "Werk nodig"
+
+#: includes/admin/class-exports.php:38
+#: includes/admin/class-exports.php:413
+msgid "Print"
+msgstr "Afdrukken"
+
+#: includes/admin/class-exports.php:39
+msgid "Download CSV"
+msgstr "CSV downloaden"
+
+#: includes/admin/class-exports.php:40
+msgid "Download PDF"
+msgstr "PDF downloaden"
+
+#: includes/admin/class-exports.php:41
+msgid "Download Word (.doc)"
+msgstr "Word (.doc) downloaden"
+
+#. translators: %s: date and time.
+#: includes/admin/class-exports.php:111
+#, php-format
+msgid "Printed %s"
+msgstr "Afgedrukt op %s"
+
+#: includes/admin/class-exports.php:133
+#: includes/admin/class-products-page.php:213
+msgid "Yes"
+msgstr "Ja"
+
+#: includes/admin/class-exports.php:134
+#: includes/admin/class-products-page.php:213
+msgid "No"
+msgstr "Nee"
+
+#. translators: Part of a file name: lowercase, no spaces, ideally plain letters.
+#: includes/admin/class-exports.php:136
+msgid "product-health"
+msgstr "productgezondheid"
+
+#: includes/admin/class-exports.php:143
+msgid "ID"
+msgstr "ID"
+
+#: includes/admin/class-exports.php:144
+#: includes/admin/class-exports.php:192
+#: includes/admin/class-products-page.php:181
+msgid "Product"
+msgstr "Product"
+
+#: includes/admin/class-exports.php:145
+#: includes/admin/class-exports.php:197
+msgid "SKU"
+msgstr "SKU"
+
+#: includes/admin/class-exports.php:146
+msgid "Type"
+msgstr "Type"
+
+#: includes/admin/class-exports.php:147
+#: includes/admin/class-exports.php:202
+#: includes/admin/class-products-page.php:182
+msgid "Score"
+msgstr "Score"
+
+#: includes/admin/class-exports.php:148
+#: includes/admin/class-exports.php:207
+#: includes/admin/class-products-page.php:183
+msgid "AI ready"
+msgstr "AI-klaar"
+
+#: includes/admin/class-exports.php:149
+msgid "Problems"
+msgstr "Problemen"
+
+#: includes/admin/class-exports.php:150
+msgid "Warnings"
+msgstr "Waarschuwingen"
+
+#: includes/admin/class-exports.php:151
+msgid "Tips"
+msgstr "Tips"
+
+#: includes/admin/class-exports.php:152
+msgid "Edit link"
+msgstr "Bewerkingslink"
+
+#: includes/admin/class-exports.php:212
+#: includes/admin/class-products-page.php:184
+msgid "What to fix"
+msgstr "Wat te verbeteren"
+
+#: includes/admin/class-exports.php:234
+#: includes/admin/class-product-box.php:96
+#: includes/admin/class-products-page.php:231
+msgid "Nothing to fix."
+msgstr "Niets te verbeteren."
+
+#. translators: %s: number of products.
+#: includes/admin/class-exports.php:240
+#: includes/admin/class-products-page.php:161
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s product"
+msgstr[1] "%s producten"
+
+#. translators: %s: date and time.
+#. translators: %s: date and time of the last scan.
+#: includes/admin/class-exports.php:245
+#: includes/admin/class-overview-page.php:84
+#, php-format
+msgid "Last scan: %s"
+msgstr "Laatste scan: %s"
+
+#: includes/admin/class-exports.php:255
+#: includes/admin/class-products-page.php:170
+msgid "No products match these filters."
+msgstr "Geen producten passen bij deze filters."
+
+#: includes/admin/class-help-page.php:62
+msgid "Scan your products."
+msgstr "Scan je producten."
+
+#: includes/admin/class-help-page.php:63
+msgid "On the Overview, click “Start the scan”. It reads every published product and variation and changes nothing."
+msgstr "Klik in het Overzicht op ‘Scan starten’. Hij leest elk gepubliceerd product en elke variatie en wijzigt niets."
+
+#: includes/admin/class-help-page.php:66
+msgid "Work through the Fix list."
+msgstr "Werk de verbeterlijst af."
+
+#: includes/admin/class-help-page.php:67
+msgid "Problems first: products that cannot be bought or look broken. Open a product, fix it, save it: it is checked again right away."
+msgstr "Problemen eerst: producten die niet te koop zijn of kapot lijken. Open een product, verbeter het, sla het op: het wordt meteen opnieuw gecontroleerd."
+
+#: includes/admin/class-help-page.php:70
+msgid "Switch off what does not apply."
+msgstr "Zet uit wat niet van toepassing is."
+
+#: includes/admin/class-help-page.php:71
+msgid "In Settings, turn off checks your shop does not need (for example GTINs for handmade goods), or ignore a check for a single product."
+msgstr "Zet in de Instellingen controles uit die je winkel niet nodig heeft (bijvoorbeeld GTIN’s bij handgemaakte producten), of negeer een controle voor één product."
+
+#: includes/admin/class-help-page.php:149
+msgid "Close this box"
+msgstr "Dit vak sluiten"
+
+#: includes/admin/class-help-page.php:151
+msgid "How to use the product health check"
+msgstr "Zo gebruik je de productdatacheck"
+
+#: includes/admin/class-help-page.php:152
+msgid "Missing pictures, thin descriptions, prices of 0, missing weights and broken variations cost sales, and they keep your products out of Google Shopping and AI answers. This check finds them all in one list."
+msgstr "Ontbrekende afbeeldingen, magere beschrijvingen, prijzen van 0, ontbrekende gewichten en kapotte variaties kosten verkopen en houden je producten buiten Google Shopping en AI-antwoorden. Deze check vindt ze allemaal in één lijst."
+
+#: includes/admin/class-help-page.php:161
+msgid "More help, screenshots and examples: Help & FAQ"
+msgstr "Meer hulp, schermafbeeldingen en voorbeelden: Hulp & FAQ"
+
+#: includes/admin/class-help-page.php:178
+msgid "The idea in one minute"
+msgstr "Het idee in één minuut"
+
+#: includes/admin/class-help-page.php:180
+msgid "Shops grow product by product: imported from a supplier list, copied from an older product, added in a hurry before a market. Over the years, gaps pile up: a product without a picture, a description of one line, a variation without a price, a weight nobody entered. Each gap is small, but together they cost sales, break shipping rates and keep products out of Google Shopping, price comparison sites and AI shopping assistants."
+msgstr "Winkels groeien product voor product: geïmporteerd uit een leverancierslijst, gekopieerd van een ouder product, snel toegevoegd voor een markt. In de loop der jaren stapelen de gaten zich op: een product zonder afbeelding, een beschrijving van één regel, een variatie zonder prijs, een gewicht dat niemand invulde. Elk gat is klein, maar samen kosten ze verkopen, maken ze verzendkosten verkeerd en houden ze producten buiten Google Shopping, prijsvergelijkers en AI-winkelassistenten."
+
+#: includes/admin/class-help-page.php:181
+msgid "The health check reads every product and variation, runs 34 checks and gives each product a score from 0 to 100. The Fix list shows the products with the lowest score first, with exactly what is missing."
+msgstr "De check leest elk product en elke variatie, voert 34 controles uit en geeft elk product een score van 0 tot 100. De verbeterlijst toont eerst de producten met de laagste score, met precies wat er ontbreekt."
+
+#: includes/admin/class-help-page.php:184
+msgid "Example: a shop with 240 products"
+msgstr "Voorbeeld: een winkel met 240 producten"
+
+#: includes/admin/class-help-page.php:186
+msgid "The first scan takes under a minute. Catalogue score: 71."
+msgstr "De eerste scan duurt minder dan een minuut. Assortimentsscore: 71."
+
+#: includes/admin/class-help-page.php:187
+msgid "9 products have problems: 3 without a picture, 2 variable products whose variations were all switched off, 4 variations without a price."
+msgstr "9 producten hebben problemen: 3 zonder afbeelding, 2 variabele producten waarvan alle variaties waren uitgeschakeld, 4 variaties zonder prijs."
+
+#: includes/admin/class-help-page.php:188
+msgid "58 products have no weight, so the shipping rates by weight charge too little for them."
+msgstr "58 producten hebben geen gewicht, dus de verzendkosten op gewicht rekenen er te weinig voor."
+
+#: includes/admin/class-help-page.php:189
+msgid "After an afternoon with the Fix list, the score is 88 and 210 products are ready for AI shopping."
+msgstr "Na een middag met de verbeterlijst is de score 88 en zijn 210 producten klaar voor AI-shopping."
+
+#: includes/admin/class-help-page.php:194
+msgid "The Overview with the catalogue score, number cards and the checks that fail most"
+msgstr "Het Overzicht met de assortimentsscore, cijferkaarten en de controles die het vaakst falen"
+
+#: includes/admin/class-help-page.php:195
+msgid "Overview: the score of the whole catalogue and what to fix first."
+msgstr "Overzicht: de score van het hele assortiment en wat je eerst verbetert."
+
+#: includes/admin/class-help-page.php:200
+msgid "Step 1: Scan"
+msgstr "Stap 1: Scannen"
+
+#: includes/admin/class-help-page.php:202
+msgid "Click “Start the scan” on the Overview. The scan runs in small steps while the page is open, so even shops with tens of thousands of products never hit a time limit. If you close the page, the scan waits; click “Continue” to go on."
+msgstr "Klik in het Overzicht op ‘Scan starten’. De scan loopt in kleine stappen zolang de pagina open is, zodat zelfs winkels met tienduizenden producten nooit een tijdslimiet raken. Sluit je de pagina, dan wacht de scan; klik op ‘Doorgaan’ om verder te gaan."
+
+#: includes/admin/class-help-page.php:203
+msgid "After the first scan you rarely need to scan again: every product you save is checked again right away, and so are the products that share its SKU, GTIN or title. Scan again after a big import, a bulk edit, or a change in Settings."
+msgstr "Na de eerste scan hoef je zelden opnieuw te scannen: elk product dat je opslaat, wordt meteen opnieuw gecontroleerd, net als de producten met dezelfde SKU, GTIN of titel. Scan opnieuw na een grote import, een bulkbewerking of een wijziging in de Instellingen."
+
+#: includes/admin/class-help-page.php:208
+msgid "Step 2: Work through the Fix list"
+msgstr "Stap 2: De verbeterlijst afwerken"
+
+#: includes/admin/class-help-page.php:210
+msgid "The Fix list starts with the lowest scores. Each line names the check, the detail (which variation, how many words, which other product has the same SKU) and, when you point at it, how to fix it. Filter by problems, by one check, by category or by product type, and print or download the list for whoever does the work."
+msgstr "De verbeterlijst begint bij de laagste scores. Elke regel noemt de controle, het detail (welke variatie, hoeveel woorden, welk ander product dezelfde SKU heeft) en, als je erop wijst, hoe je het verbetert. Filter op problemen, op één controle, op categorie of op producttype, en print of download de lijst voor wie het werk doet."
+
+#: includes/admin/class-help-page.php:211
+msgid "Open a product with its name, fix it and save it. The Product health box on the right of the product screen shows the same findings, so you do not need to switch pages."
+msgstr "Open een product via de naam, verbeter het en sla het op. Het vak ‘Productgezondheid’ rechts op het productscherm toont dezelfde bevindingen, dus je hoeft niet van pagina te wisselen."
+
+#: includes/admin/class-help-page.php:214
+msgid "How the score works"
+msgstr "Zo werkt de score"
+
+#: includes/admin/class-help-page.php:216
+msgid "Every product starts at 100. A problem takes off 25 points, a warning 10 and a tip 3."
+msgstr "Elk product begint op 100. Een probleem kost 25 punten, een waarschuwing 10 en een tip 3."
+
+#: includes/admin/class-help-page.php:217
+msgid "A check counts once per product, however many variations fail it."
+msgstr "Een controle telt één keer per product, hoeveel variaties er ook niet aan voldoen."
+
+#: includes/admin/class-help-page.php:218
+msgid "From 90 a product is in good shape; below 60 it needs work. The catalogue score is the average of all products."
+msgstr "Vanaf 90 is een product in goede staat; onder 60 is er werk nodig. De assortimentsscore is het gemiddelde van alle producten."
+
+#: includes/admin/class-help-page.php:223
+msgid "The Fix list with scores and findings per product"
+msgstr "De verbeterlijst met scores en bevindingen per product"
+
+#: includes/admin/class-help-page.php:224
+msgid "Fix list: the products with the lowest score first, with what to fix."
+msgstr "Verbeterlijst: de producten met de laagste score eerst, met wat er te verbeteren is."
+
+#: includes/admin/class-help-page.php:229
+msgid "What the checks look at"
+msgstr "Waar de controles naar kijken"
+
+#: includes/admin/class-help-page.php:231
+msgid "Images: a main picture, pictures whose file was deleted, small pictures, alt text, a gallery. Title and description: a description at all, a real length, a short description, placeholder text such as “Lorem ipsum”, titles in capitals or too long, titles and descriptions copied from another product."
+msgstr "Afbeeldingen: een hoofdafbeelding, afbeeldingen waarvan het bestand is verwijderd, kleine afbeeldingen, alt-tekst, een galerij. Titel en beschrijving: überhaupt een beschrijving, een echte lengte, een korte beschrijving, opvultekst zoals ‘Lorem ipsum’, titels in hoofdletters of te lang, titels en beschrijvingen die van een ander product zijn gekopieerd."
+
+#: includes/admin/class-help-page.php:232
+msgid "Price and stock: no price, a price of 0, a sale price that is not lower, a sale that ended, stock below zero, stock tracking without a number. Weight and size: weight and dimensions of everything that is shipped (virtual products are skipped). SKU and GTIN: missing, used twice, and GTINs with a wrong length or check digit (services and downloads are not asked for a GTIN)."
+msgstr "Prijs en voorraad: geen prijs, een prijs van 0, een actieprijs die niet lager is, een afgelopen actie, voorraad onder nul, voorraadbeheer zonder aantal. Gewicht en afmetingen: gewicht en afmetingen van alles wat wordt verzonden (virtuele producten worden overgeslagen). SKU en GTIN: ontbrekend, dubbel gebruikt, en GTIN’s met een verkeerde lengte of controlecijfer (diensten en downloads hoeven geen GTIN)."
+
+#: includes/admin/class-help-page.php:233
+msgid "Variations: variable products without variations or with all variations switched off, variations set to “Any”, variations using a value the product no longer has, two variations with the same options, and variations without their own picture while others have one. Categories and brand: products only in “Uncategorized”, and products without a brand when your shop uses brands."
+msgstr "Variaties: variabele producten zonder variaties of met alle variaties uitgeschakeld, variaties op ‘Elke’, variaties met een waarde die het product niet meer heeft, twee variaties met dezelfde opties en variaties zonder eigen afbeelding terwijl andere er wel een hebben. Categorieën en merk: producten alleen in ‘Ongecategoriseerd’ en producten zonder merk als je winkel merken gebruikt."
+
+#: includes/admin/class-help-page.php:238
+#: includes/admin/class-overview-page.php:225
+msgid "Ready for AI shopping and llms.txt"
+msgstr "Klaar voor AI-shopping en llms.txt"
+
+#: includes/admin/class-help-page.php:240
+msgid "More and more shoppers ask an AI assistant such as ChatGPT, Gemini, Perplexity or Copilot what to buy. These assistants read your product pages, your product feed and files such as llms.txt, a plain list of your most important pages and products for AI tools. They can only recommend what they understand."
+msgstr "Steeds meer klanten vragen een AI-assistent zoals ChatGPT, Gemini, Perplexity of Copilot wat ze moeten kopen. Die assistenten lezen je productpagina’s, je productfeed en bestanden zoals llms.txt, een eenvoudige lijst van je belangrijkste pagina’s en producten voor AI-tools. Ze kunnen alleen aanraden wat ze begrijpen."
+
+#: includes/admin/class-help-page.php:241
+msgid "A product counts as ready when it has a picture that exists, a description of at least the minimum length without placeholder text, a price, a real category and, for variable products, working variations. The Overview shows how many of your products are ready; the Fix list filters the others."
+msgstr "Een product telt als klaar als het een bestaande afbeelding heeft, een beschrijving van minstens de minimale lengte zonder opvultekst, een prijs, een echte categorie en, bij variabele producten, werkende variaties. Het Overzicht toont hoeveel van je producten klaar zijn; de verbeterlijst filtert de rest."
+
+#: includes/admin/class-help-page.php:242
+msgid "Other plugins can ask for this: an llms.txt generator, for example, can leave out products that are not ready (functions sws_pdh_product_health() and sws_pdh_ai_ready_ids())."
+msgstr "Andere plugins kunnen dit opvragen: een llms.txt-generator kan bijvoorbeeld producten weglaten die niet klaar zijn (functies sws_pdh_product_health() en sws_pdh_ai_ready_ids())."
+
+#: includes/admin/class-help-page.php:247
+msgid "Fit the checks to your shop"
+msgstr "Pas de controles aan je winkel aan"
+
+#: includes/admin/class-help-page.php:249
+msgid "Not every check fits every shop. Products you make yourself have no GTIN; a shop of digital downloads needs no weights (virtual products are skipped anyway); some shops never use the short description. Switch such checks off in Settings, and set the limits for description length, image size and title length."
+msgstr "Niet elke controle past bij elke winkel. Producten die je zelf maakt hebben geen GTIN; een winkel met digitale downloads heeft geen gewichten nodig (virtuele producten worden sowieso overgeslagen); sommige winkels gebruiken de korte beschrijving nooit. Zet zulke controles uit in de Instellingen en stel de grenzen in voor beschrijvingslengte, afbeeldingsgrootte en titellengte."
+
+#: includes/admin/class-help-page.php:250
+msgid "If a check is right in general but not for one product, click “Ignore” next to it in the Fix list or the product box. The product no longer loses points for it, and you find it again under “With ignored checks”."
+msgstr "Klopt een controle in het algemeen maar niet voor één product, klik dan ernaast in de verbeterlijst of het productvak op ‘Negeren’. Het product verliest er geen punten meer door, en je vindt het terug onder ‘Met genegeerde controles’."
+
+#: includes/admin/class-help-page.php:255
+msgid "What the plugin changes and stores"
+msgstr "Wat de plugin wijzigt en opslaat"
+
+#: includes/admin/class-help-page.php:257
+msgid "The free plugin does not change your product data. It keeps its results in two tables of its own (one row per product, one row per finding) and remembers the checks you ignored in a hidden field of the product (_sws_pdh_ignored). Nothing is sent anywhere."
+msgstr "De gratis plugin wijzigt je productgegevens niet. Hij bewaart zijn resultaten in twee eigen tabellen (één rij per product, één rij per bevinding) en onthoudt de genegeerde controles in een verborgen veld van het product (_sws_pdh_ignored). Er wordt niets verstuurd."
+
+#: includes/admin/class-help-page.php:278
+msgid "Does the scan slow down my shop?"
+msgstr "Maakt de scan mijn winkel trager?"
+
+#: includes/admin/class-help-page.php:279
+msgid "No. It runs only in your admin, in small steps of a few seconds, and only while you have the page open. Customers never wait for it. Checking a product after saving it takes a fraction of a second."
+msgstr "Nee. Hij draait alleen in je beheer, in kleine stappen van een paar seconden, en alleen zolang je de pagina open hebt. Klanten wachten er nooit op. Een product controleren na het opslaan duurt een fractie van een seconde."
+
+#: includes/admin/class-help-page.php:282
+msgid "I fixed a product, but it still shows the old finding."
+msgstr "Ik heb een product verbeterd, maar het toont nog de oude bevinding."
+
+#: includes/admin/class-help-page.php:283
+msgid "Saving a product checks it again. Changes made elsewhere, for example alt text in the media library, an import, or a bulk edit, are not always noticed: click “Check again” next to the product, or scan again."
+msgstr "Opslaan controleert een product opnieuw. Wijzigingen elders, bijvoorbeeld een alt-tekst in de mediabibliotheek, een import of een bulkbewerking, worden niet altijd opgemerkt: klik naast het product op ‘Opnieuw controleren’, of scan opnieuw."
+
+#: includes/admin/class-help-page.php:286
+msgid "Where do I enter a GTIN?"
+msgstr "Waar vul ik een GTIN in?"
+
+#: includes/admin/class-help-page.php:287
+msgid "On the product screen under Product data › Inventory, field “GTIN, UPC, EAN or ISBN” (WooCommerce 9.2 and newer). For variations, open the variation: each size or colour usually has its own number. If you keep GTINs in another plugin’s field, enter its name in Settings."
+msgstr "Op het productscherm onder Productgegevens › Voorraad, veld ‘GTIN, UPC, EAN of ISBN’ (WooCommerce 9.2 en nieuwer). Open bij variaties de variatie: elke maat of kleur heeft meestal een eigen nummer. Bewaar je GTIN’s in het veld van een andere plugin, vul dan de naam daarvan in bij de Instellingen."
+
+#: includes/admin/class-help-page.php:290
+msgid "My products have no GTIN. Do I need one?"
+msgstr "Mijn producten hebben geen GTIN. Heb ik er een nodig?"
+
+#: includes/admin/class-help-page.php:291
+msgid "Only for products made by a brand that gave them one, which you find as the barcode number on the packaging. Handmade goods, your own products and many food items have none. Then switch the GTIN check off in Settings."
+msgstr "Alleen voor producten van een merk dat ze er een heeft gegeven: dat is het barcodenummer op de verpakking. Handgemaakte producten, je eigen producten en veel levensmiddelen hebben er geen. Zet dan de GTIN-controle uit in de Instellingen."
+
+#: includes/admin/class-help-page.php:294
+msgid "Why does a variation have no weight when I entered the weight on the product?"
+msgstr "Waarom heeft een variatie geen gewicht als ik het gewicht bij het product heb ingevuld?"
+
+#: includes/admin/class-help-page.php:295
+msgid "It does not: variations without their own weight use the product’s weight, and the check knows that. If a variation is listed without weight, neither the variation nor the product has one."
+msgstr "Die heeft ze wel: variaties zonder eigen gewicht gebruiken het gewicht van het product, en de controle weet dat. Staat een variatie zonder gewicht in de lijst, dan hebben de variatie en het product er allebei geen."
+
+#: includes/admin/class-help-page.php:298
+msgid "Which products are checked?"
+msgstr "Welke producten worden gecontroleerd?"
+
+#: includes/admin/class-help-page.php:299
+msgid "All published products of every type, with their variations. Private products and drafts can be included in Settings. Grouped products are checked for pictures, texts and categories; their price, weight and codes come from the products in the group."
+msgstr "Alle gepubliceerde producten van elk type, met hun variaties. Privéproducten en concepten kun je in de Instellingen meenemen. Gegroepeerde producten worden gecontroleerd op afbeeldingen, teksten en categorieën; hun prijs, gewicht en codes komen van de producten in de groep."
+
+#: includes/admin/class-help-page.php:302
+msgid "Does it change my products?"
+msgstr "Wijzigt het mijn producten?"
+
+#: includes/admin/class-help-page.php:303
+msgid "No. The free plugin does not change your product data. It only remembers the checks you ignored, in a hidden field of the product. Product Data Health Check Pro adds bulk fixes (alt text, short descriptions, weights, SKUs, GTIN import) that change products only after you saw a preview and clicked to apply them, and each change can be undone."
+msgstr "Nee. De gratis plugin wijzigt je productgegevens niet. Hij onthoudt alleen de genegeerde controles in een verborgen veld van het product. Product Data Health Check Pro voegt bulkcorrecties toe (alt-tekst, korte beschrijvingen, gewichten, SKU’s, GTIN-import) die producten pas wijzigen nadat je een voorbeeld hebt gezien en op toepassen hebt geklikt, en elke wijziging kan ongedaan worden gemaakt."
+
+#: includes/admin/class-help-page.php:306
+msgid "Who can use it?"
+msgstr "Wie kan het gebruiken?"
+
+#: includes/admin/class-help-page.php:307
+msgid "Everyone who may manage WooCommerce (shop managers and administrators)."
+msgstr "Iedereen die WooCommerce mag beheren (winkelmanagers en beheerders)."
+
+#: includes/admin/class-help-page.php:328
+msgid "Topics"
+msgstr "Onderwerpen"
+
+#: includes/admin/class-help-page.php:328
+msgid "Topics:"
+msgstr "Onderwerpen:"
+
+#: includes/admin/class-help-page.php:332
+#: includes/admin/class-help-page.php:397
+msgid "All checks"
+msgstr "Alle controles"
+
+#: includes/admin/class-help-page.php:333
+#: includes/admin/class-help-page.php:382
+msgid "Questions and answers"
+msgstr "Vragen en antwoorden"
+
+#: includes/admin/class-help-page.php:340
+msgid "Show the “How to use” box again"
+msgstr "Het vak ‘Zo gebruik je’ opnieuw tonen"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:187
+#: includes/admin/class-products-page.php:265
+msgid "Check"
+msgstr "Controle"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:188
+msgid "Level"
+msgstr "Niveau"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:190
+msgid "How to fix it"
+msgstr "Zo verbeter je het"
+
+#: includes/admin/class-help-page.php:405
+msgid "AI"
+msgstr "AI"
+
+#: includes/admin/class-help-page.php:408
+msgid "Checks marked AI count for “Ready for AI shopping”."
+msgstr "Controles met AI tellen mee voor ‘Klaar voor AI-shopping’."
+
+#: includes/admin/class-overview-page.php:67
+msgid "Check your product data"
+msgstr "Controleer je productgegevens"
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:69
+#, php-format
+msgid "The scan reads your %s product and its variations, and lists what is missing or broken: pictures, descriptions, prices, weights, SKUs, GTINs and variations."
+msgid_plural "The scan reads your %s products and their variations, and lists what is missing or broken: pictures, descriptions, prices, weights, SKUs, GTINs and variations."
+msgstr[0] "De scan leest je %s product en de variaties ervan, en somt op wat ontbreekt of kapot is: afbeeldingen, beschrijvingen, prijzen, gewichten, SKU’s, GTIN’s en variaties."
+msgstr[1] "De scan leest je %s producten en hun variaties, en somt op wat ontbreekt of kapot is: afbeeldingen, beschrijvingen, prijzen, gewichten, SKU’s, GTIN’s en variaties."
+
+#: includes/admin/class-overview-page.php:70
+msgid "The scan does not change your product data."
+msgstr "De scan wijzigt je productgegevens niet."
+
+#: includes/admin/class-overview-page.php:71
+msgid "Start the scan"
+msgstr "Scan starten"
+
+#. translators: 1: products checked, 2: all products.
+#: includes/admin/class-overview-page.php:74
+#, php-format
+msgid "A scan stopped after %1$s of %2$s products."
+msgstr "Een scan stopte na %1$s van %2$s producten."
+
+#: includes/admin/class-overview-page.php:75
+msgid "Continue"
+msgstr "Doorgaan"
+
+#: includes/admin/class-overview-page.php:76
+msgid "Start again"
+msgstr "Opnieuw beginnen"
+
+#. translators: %s: date and time of the last scan.
+#: includes/admin/class-overview-page.php:81
+#, php-format
+msgid "Last scan: %s (scheduled)"
+msgstr "Laatste scan: %s (gepland)"
+
+#: includes/admin/class-overview-page.php:87
+msgid "Scan again"
+msgstr "Alles opnieuw scannen"
+
+#: includes/admin/class-overview-page.php:88
+msgid "Products you save are checked again right away. Scan again after imports, bulk edits or changes in Settings."
+msgstr "Producten die je opslaat, worden meteen opnieuw gecontroleerd. Scan opnieuw na imports, bulkbewerkingen of wijzigingen in de Instellingen."
+
+#. translators: %s: share in percent.
+#: includes/admin/class-overview-page.php:106
+#, php-format
+msgid "%s%% of products"
+msgstr "%s%% van de producten"
+
+#: includes/admin/class-overview-page.php:113
+msgid "Catalogue score"
+msgstr "Assortimentsscore"
+
+#. translators: %s: change of the score since the scan before, for example +4 or −2.
+#: includes/admin/class-overview-page.php:120
+#, php-format
+msgid "%s since the scan before"
+msgstr "%s sinds de vorige scan"
+
+#. translators: %s: number of variations.
+#: includes/admin/class-overview-page.php:128
+#, php-format
+msgid "and %s variation"
+msgid_plural "and %s variations"
+msgstr[0] "en %s variatie"
+msgstr[1] "en %s variaties"
+
+#: includes/admin/class-overview-page.php:129
+msgid "Products checked"
+msgstr "Gecontroleerde producten"
+
+#: includes/admin/class-overview-page.php:130
+#: includes/admin/class-products-page.php:35
+msgid "With problems"
+msgstr "Met problemen"
+
+#: includes/admin/class-overview-page.php:131
+#: includes/admin/class-products-page.php:36
+msgid "With warnings"
+msgstr "Met waarschuwingen"
+
+#: includes/admin/class-overview-page.php:132
+msgid "In good shape"
+msgstr "In goede staat"
+
+#: includes/admin/class-overview-page.php:132
+msgid "score 90 or more"
+msgstr "score 90 of hoger"
+
+#: includes/admin/class-overview-page.php:133
+#: includes/admin/class-product-box.php:74
+#: includes/admin/class-products-page.php:39
+#: includes/admin/class-products-page.php:213
+msgid "Ready for AI shopping"
+msgstr "Klaar voor AI-shopping"
+
+#: includes/admin/class-overview-page.php:166
+msgid "What to fix first"
+msgstr "Wat je eerst verbetert"
+
+#: includes/admin/class-overview-page.php:168
+msgid "Nothing to fix. Every product passed every check."
+msgstr "Niets te verbeteren. Elk product doorstond elke controle."
+
+#: includes/admin/class-overview-page.php:188
+msgid "Problem: shoppers or Google may skip the product. Warning: it works, but sells worse. Tip: a small improvement."
+msgstr "Probleem: klanten of Google slaan het product misschien over. Waarschuwing: het werkt, maar verkoopt slechter. Tip: een kleine verbetering."
+
+#: includes/admin/class-overview-page.php:189
+msgid "Products"
+msgstr "Producten"
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:212
+#, php-format
+msgid "%s product has checks you chose to ignore."
+msgid_plural "%s products have checks you chose to ignore."
+msgstr[0] "%s product heeft controles die je negeert."
+msgstr[1] "%s producten hebben controles die je negeert."
+
+#: includes/admin/class-overview-page.php:226
+msgid "Shoppers ask ChatGPT, Gemini, Perplexity or Copilot what to buy, and these assistants read shop pages, product feeds and llms.txt files. They can only recommend a product they understand: one with a picture, a real description, a price and a category."
+msgstr "Klanten vragen ChatGPT, Gemini, Perplexity of Copilot wat ze moeten kopen, en die assistenten lezen winkelpagina’s, productfeeds en llms.txt-bestanden. Ze kunnen alleen een product aanraden dat ze begrijpen: met een afbeelding, een echte beschrijving, een prijs en een categorie."
+
+#. translators: 1: products ready, 2: all products.
+#: includes/admin/class-overview-page.php:228
+#, php-format
+msgid "%1$s of %2$s products are ready."
+msgstr "%1$s van %2$s producten zijn klaar."
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:231
+#, php-format
+msgid "Show the %s product that is not ready"
+msgid_plural "Show the %s products that are not ready"
+msgstr[0] "Het %s product tonen dat niet klaar is"
+msgstr[1] "De %s producten tonen die niet klaar zijn"
+
+#. translators: %s: list of checks.
+#: includes/admin/class-overview-page.php:241
+#, php-format
+msgid "A product is ready when none of these checks fail: %s."
+msgstr "Een product is klaar als geen van deze controles faalt: %s."
+
+#: includes/admin/class-product-box.php:47
+msgid "Product health"
+msgstr "Productgezondheid"
+
+#: includes/admin/class-product-box.php:62
+msgid "The product is checked when you publish it."
+msgstr "Het product wordt gecontroleerd als je het publiceert."
+
+#: includes/admin/class-product-box.php:64
+msgid "Only published products are checked. You can include drafts and private products in the health check settings."
+msgstr "Alleen gepubliceerde producten worden gecontroleerd. Concepten en privéproducten kun je meenemen in de instellingen van de datacheck."
+
+#: includes/admin/class-product-box.php:66
+msgid "Not checked yet."
+msgstr "Nog niet gecontroleerd."
+
+#: includes/admin/class-product-box.php:66
+msgid "Check now"
+msgstr "Nu controleren"
+
+#: includes/admin/class-product-box.php:74
+msgid "Not ready for AI shopping yet"
+msgstr "Nog niet klaar voor AI-shopping"
+
+#. translators: %s: number of ignored checks.
+#: includes/admin/class-product-box.php:100
+#: includes/admin/class-products-page.php:235
+#, php-format
+msgid "%s ignored check"
+msgid_plural "%s ignored checks"
+msgstr[0] "%s genegeerde controle"
+msgstr[1] "%s genegeerde controles"
+
+#. translators: %s: date and time.
+#: includes/admin/class-product-box.php:107
+#, php-format
+msgid "Checked %s. Saving the product checks it again."
+msgstr "Gecontroleerd %s. Opslaan controleert het product opnieuw."
+
+#: includes/admin/class-product-box.php:108
+msgid "Open the Fix list"
+msgstr "Verbeterlijst openen"
+
+#: includes/admin/class-product-box.php:125
+#: includes/admin/class-product-box.php:130
+msgid "Health"
+msgstr "Gezondheid"
+
+#: includes/admin/class-product-box.php:153
+msgid "Not checked"
+msgstr "Niet gecontroleerd"
+
+#: includes/admin/class-products-page.php:34
+msgid "All products"
+msgstr "Alle producten"
+
+#: includes/admin/class-products-page.php:37
+msgid "With tips"
+msgstr "Met tips"
+
+#: includes/admin/class-products-page.php:38
+#: includes/admin/class-products-page.php:213
+msgid "Not ready for AI shopping"
+msgstr "Niet klaar voor AI-shopping"
+
+#: includes/admin/class-products-page.php:40
+msgid "In good shape (90+)"
+msgstr "In goede staat (90+)"
+
+#: includes/admin/class-products-page.php:41
+msgid "With ignored checks"
+msgstr "Met genegeerde controles"
+
+#. translators: %s: name of a check.
+#: includes/admin/class-products-page.php:120
+#, php-format
+msgid "Check: %s"
+msgstr "Controle: %s"
+
+#. translators: %s: category name.
+#: includes/admin/class-products-page.php:126
+#, php-format
+msgid "Category: %s"
+msgstr "Categorie: %s"
+
+#. translators: %s: product type, for example "Variable product".
+#: includes/admin/class-products-page.php:132
+#, php-format
+msgid "Type: %s"
+msgstr "Type: %s"
+
+#. translators: %s: search words.
+#: includes/admin/class-products-page.php:136
+#, php-format
+msgid "Search: %s"
+msgstr "Zoeken: %s"
+
+#: includes/admin/class-products-page.php:148
+msgid "No scan yet. Start the first scan on the Overview tab."
+msgstr "Nog geen scan. Start de eerste scan op het tabblad Overzicht."
+
+#: includes/admin/class-products-page.php:149
+msgid "Go to the Overview"
+msgstr "Naar het Overzicht"
+
+#: includes/admin/class-products-page.php:182
+msgid "Starts at 100. Each problem takes off 25 points, each warning 10 and each tip 3. 90 and more is good, below 60 needs work. Checks you ignore do not count."
+msgstr "Begint bij 100. Elk probleem kost 25 punten, elke waarschuwing 10 en elke tip 3. Vanaf 90 is goed, onder 60 vraagt werk. Genegeerde controles tellen niet mee."
+
+#: includes/admin/class-products-page.php:183
+msgid "Yes when AI assistants such as ChatGPT have what they need to recommend the product: a picture, a real description, a price and a category."
+msgstr "Ja als AI-assistenten zoals ChatGPT alles hebben om het product aan te raden: een afbeelding, een echte beschrijving, een prijs en een categorie."
+
+#. translators: %s: SKU.
+#: includes/admin/class-products-page.php:197
+#, php-format
+msgid "SKU: %s"
+msgstr "SKU: %s"
+
+#. translators: %s: number of variations.
+#: includes/admin/class-products-page.php:202
+#, php-format
+msgid "%s variation"
+msgid_plural "%s variations"
+msgstr[0] "%s variatie"
+msgstr[1] "%s variaties"
+
+#: includes/admin/class-products-page.php:208
+msgid "Edit"
+msgstr "Bewerken"
+
+#: includes/admin/class-products-page.php:209
+msgid "View"
+msgstr "Bekijken"
+
+#: includes/admin/class-products-page.php:210
+msgid "Check again"
+msgstr "Opnieuw controleren"
+
+#: includes/admin/class-products-page.php:259
+msgid "Show"
+msgstr "Tonen"
+
+#: includes/admin/class-products-page.php:266
+msgid "Any check"
+msgstr "Elke controle"
+
+#: includes/admin/class-products-page.php:285
+msgid "Category"
+msgstr "Categorie"
+
+#: includes/admin/class-products-page.php:291
+msgid "All categories"
+msgstr "Alle categorieën"
+
+#: includes/admin/class-products-page.php:302
+msgid "Product type"
+msgstr "Producttype"
+
+#: includes/admin/class-products-page.php:302
+msgid "All types"
+msgstr "Alle types"
+
+#: includes/admin/class-products-page.php:308
+msgid "Search products"
+msgstr "Producten zoeken"
+
+#: includes/admin/class-products-page.php:309
+msgid "Name or SKU"
+msgstr "Naam of SKU"
+
+#: includes/admin/class-products-page.php:311
+msgid "Sort by"
+msgstr "Sorteren op"
+
+#: includes/admin/class-products-page.php:312
+msgid "Lowest score first"
+msgstr "Laagste score eerst"
+
+#: includes/admin/class-products-page.php:313
+msgid "Name A–Z"
+msgstr "Naam A–Z"
+
+#: includes/admin/class-products-page.php:316
+msgid "Filter"
+msgstr "Filteren"
+
+#: includes/admin/class-products-page.php:318
+msgid "Show all"
+msgstr "Alles tonen"
+
+#: includes/admin/class-settings-page.php:79
+msgid "Checks"
+msgstr "Controles"
+
+#: includes/admin/class-settings-page.php:80
+msgid "Switch off what does not apply to your shop, for example GTINs when you make your products yourself. A problem takes 25 points off a product’s score, a warning 10 and a tip 3."
+msgstr "Zet uit wat niet voor je winkel geldt, bijvoorbeeld GTIN’s als je je producten zelf maakt. Een probleem trekt 25 punten af van de score van een product, een waarschuwing 10 en een tip 3."
+
+#: includes/admin/class-settings-page.php:105
+msgid "Limits"
+msgstr "Grenzen"
+
+#: includes/admin/class-settings-page.php:107
+msgid "Shortest description"
+msgstr "Kortste beschrijving"
+
+#: includes/admin/class-settings-page.php:107
+msgid "words"
+msgstr "woorden"
+
+#: includes/admin/class-settings-page.php:107
+msgid "Descriptions with fewer words get “Description is very short”. 50 words are about three sentences. In Chinese and Japanese, two characters count as one word."
+msgstr "Beschrijvingen met minder woorden krijgen ‘Beschrijving is erg kort’. 50 woorden zijn ongeveer drie zinnen. In het Chinees en Japans tellen twee tekens als één woord."
+
+#: includes/admin/class-settings-page.php:108
+msgid "Smallest image"
+msgstr "Kleinste afbeelding"
+
+#: includes/admin/class-settings-page.php:108
+msgid "pixels"
+msgstr "pixels"
+
+#: includes/admin/class-settings-page.php:108
+msgid "Main images whose shorter side is smaller get “Image is small”. 800 pixels let shoppers zoom in; Google Shopping needs at least 100 (250 for clothing)."
+msgstr "Hoofdafbeeldingen waarvan de kortste zijde kleiner is, krijgen ‘Afbeelding is klein’. Met 800 pixels kunnen klanten inzoomen; Google Shopping heeft er minstens 100 nodig (250 voor kleding)."
+
+#: includes/admin/class-settings-page.php:109
+msgid "Longest title"
+msgstr "Langste titel"
+
+#: includes/admin/class-settings-page.php:109
+msgid "characters"
+msgstr "tekens"
+
+#: includes/admin/class-settings-page.php:109
+msgid "Longer titles get “Title is very long”. Google Shopping shows up to 150 characters."
+msgstr "Langere titels krijgen ‘Titel is erg lang’. Google Shopping toont tot 150 tekens."
+
+#: includes/admin/class-settings-page.php:112
+msgid "GTIN, EAN and UPC"
+msgstr "GTIN, EAN en UPC"
+
+#: includes/admin/class-settings-page.php:113
+msgid "Field of another plugin"
+msgstr "Veld van een andere plugin"
+
+#: includes/admin/class-settings-page.php:115
+msgid "The plugin reads WooCommerce’s own “GTIN, UPC, EAN or ISBN” field under Inventory first, then the fields of Germanized, EAN for WooCommerce, Product GTIN for WooCommerce, Product Feed PRO and Yoast WooCommerce SEO. If your GTINs are in another custom field, enter its name (meta key) here."
+msgstr "De plugin leest eerst het eigen WooCommerce-veld ‘GTIN, UPC, EAN of ISBN’ onder Voorraad, daarna de velden van Germanized, EAN for WooCommerce, Product GTIN for WooCommerce, Product Feed PRO en Yoast WooCommerce SEO. Staan je GTIN’s in een ander aangepast veld, vul dan hier de naam (meta key) in."
+
+#. translators: %s: list of meta keys.
+#: includes/admin/class-settings-page.php:117
+#, php-format
+msgid "Fields read now: %s"
+msgstr "Velden die nu worden gelezen: %s"
+
+#: includes/admin/class-settings-page.php:120
+msgid "Products and display"
+msgstr "Producten en weergave"
+
+#: includes/admin/class-settings-page.php:122
+msgid "Which products"
+msgstr "Welke producten"
+
+#: includes/admin/class-settings-page.php:123
+msgid "Published products are always checked."
+msgstr "Gepubliceerde producten worden altijd gecontroleerd."
+
+#: includes/admin/class-settings-page.php:124
+msgid "Also check private products"
+msgstr "Ook privéproducten controleren"
+
+#: includes/admin/class-settings-page.php:125
+msgid "Also check drafts, pending and scheduled products"
+msgstr "Ook concepten en producten in afwachting en gepland controleren"
+
+#: includes/admin/class-settings-page.php:127
+msgid "Product list"
+msgstr "Productlijst"
+
+#: includes/admin/class-settings-page.php:128
+msgid "Show the health score as a column in Products › All Products"
+msgstr "De gezondheidsscore als kolom tonen onder Producten › Alle producten"
+
+#: includes/admin/class-settings-page.php:130
+msgid "CSV separator"
+msgstr "Csv-scheidingsteken"
+
+#: includes/admin/class-settings-page.php:133
+msgid "Semicolon ( ; ) for Excel in Europe"
+msgstr "Puntkomma ( ; ) voor Excel in Europa"
+
+#: includes/admin/class-settings-page.php:134
+msgid "Comma ( , )"
+msgstr "Komma ( , )"
+
+#: includes/admin/class-settings-page.php:140
+msgid "When deleting the plugin"
+msgstr "Bij het verwijderen van de plugin"
+
+#: includes/admin/class-settings-page.php:141
+msgid "Delete the scan results and settings"
+msgstr "Scanresultaten en instellingen verwijderen"
+
+#: includes/admin/class-settings-page.php:155
+msgid "Start over"
+msgstr "Opnieuw beginnen"
+
+#: includes/admin/class-settings-page.php:159
+msgid "Deletes all scan results. Your products and the checks you ignored stay as they are."
+msgstr "Verwijdert alle scanresultaten. Je producten en de genegeerde controles blijven zoals ze zijn."
+
+#: includes/admin/class-settings-page.php:160
+msgid "Delete all results"
+msgstr "Alle resultaten verwijderen"
+
+#: includes/admin/class-tip.php:76
+msgid "More information"
+msgstr "Meer informatie"
+
+#: includes/class-checks.php:36
+msgid "Images"
+msgstr "Afbeeldingen"
+
+#: includes/class-checks.php:37
+msgid "Title and description"
+msgstr "Titel en beschrijving"
+
+#: includes/class-checks.php:38
+msgid "Price and stock"
+msgstr "Prijs en voorraad"
+
+#: includes/class-checks.php:39
+msgid "Weight and size"
+msgstr "Gewicht en afmetingen"
+
+#: includes/class-checks.php:40
+msgid "SKU and GTIN"
+msgstr "SKU en GTIN"
+
+#: includes/class-checks.php:41
+msgid "Variations"
+msgstr "Variaties"
+
+#: includes/class-checks.php:42
+msgid "Categories and brand"
+msgstr "Categorieën en merk"
+
+#: includes/class-checks.php:60
+msgid "Problem"
+msgstr "Probleem"
+
+#: includes/class-checks.php:61
+msgid "Warning"
+msgstr "Waarschuwing"
+
+#: includes/class-checks.php:62
+msgid "Tip"
+msgstr "Tip"
+
+#: includes/class-checks.php:94
+msgid "No product image"
+msgstr "Geen productafbeelding"
+
+#: includes/class-checks.php:94
+msgid "Add a picture under “Product image” on the product page. Products without a picture sell less and look broken in Google Shopping and in AI answers."
+msgstr "Voeg op de productpagina een afbeelding toe onder ‘Productafbeelding’. Producten zonder afbeelding verkopen minder en zien er kapot uit in Google Shopping en AI-antwoorden."
+
+#: includes/class-checks.php:95
+msgid "Image file is missing"
+msgstr "Afbeeldingsbestand ontbreekt"
+
+#: includes/class-checks.php:95
+msgid "The product points to an image that was deleted from the media library or from the server. Remove it from the product and upload it again."
+msgstr "Het product verwijst naar een afbeelding die uit de mediabibliotheek of van de server is verwijderd. Haal haar van het product en upload haar opnieuw."
+
+#: includes/class-checks.php:96
+msgid "Image is small"
+msgstr "Afbeelding is klein"
+
+#: includes/class-checks.php:96
+msgid "Upload a larger picture. Shops and Google zoom into product pictures, and small ones look blurry. You set the minimum size in Settings."
+msgstr "Upload een grotere afbeelding. Winkels en Google zoomen in op productafbeeldingen, en kleine zien er wazig uit. De minimale grootte stel je in bij de Instellingen."
+
+#: includes/class-checks.php:97
+msgid "Image without alt text"
+msgstr "Afbeelding zonder alt-tekst"
+
+#: includes/class-checks.php:97
+msgid "Open the image in the media library and fill in “Alternative text”, for example the product name and colour. Screen readers, Google Images and AI assistants read it."
+msgstr "Open de afbeelding in de mediabibliotheek en vul ‘Alternatieve tekst’ in, bijvoorbeeld met de productnaam en kleur. Schermlezers, Google Afbeeldingen en AI-assistenten lezen hem."
+
+#: includes/class-checks.php:98
+msgid "Only one image"
+msgstr "Maar één afbeelding"
+
+#: includes/class-checks.php:98
+msgid "Add more pictures under “Product gallery”: other sides, details, the product in use."
+msgstr "Voeg meer afbeeldingen toe onder ‘Productgalerij’: andere kanten, details, het product in gebruik."
+
+#: includes/class-checks.php:100
+msgid "No description"
+msgstr "Geen beschrijving"
+
+#: includes/class-checks.php:100
+msgid "Write a description in the big text box of the product. Say what it is, what it is made of, the sizes and who it is for. AI assistants and search engines can only recommend what they can read."
+msgstr "Schrijf een beschrijving in het grote tekstvak van het product. Vertel wat het is, waarvan het is gemaakt, de maten en voor wie het is. AI-assistenten en zoekmachines kunnen alleen aanraden wat ze kunnen lezen."
+
+#: includes/class-checks.php:101
+msgid "Description is very short"
+msgstr "Beschrijving is erg kort"
+
+#: includes/class-checks.php:101
+msgid "Add detail: material, size, use, care, what is in the box. You set the minimum number of words in Settings."
+msgstr "Voeg details toe: materiaal, maat, gebruik, onderhoud, wat er in de doos zit. Het minimale aantal woorden stel je in bij de Instellingen."
+
+#: includes/class-checks.php:102
+msgid "No short description"
+msgstr "Geen korte beschrijving"
+
+#: includes/class-checks.php:102
+msgid "Fill in “Product short description” below the big text box: one or two sentences that most themes show next to the price."
+msgstr "Vul ‘Korte productbeschrijving’ in onder het grote tekstvak: een of twee zinnen die de meeste thema’s naast de prijs tonen."
+
+#: includes/class-checks.php:103
+msgid "Placeholder text"
+msgstr "Opvultekst"
+
+#: includes/class-checks.php:103
+msgid "The product still has filler text such as “Lorem ipsum” or “TODO”. Replace it with the real text."
+msgstr "Het product heeft nog opvultekst zoals ‘Lorem ipsum’ of ‘TODO’. Vervang die door de echte tekst."
+
+#: includes/class-checks.php:104
+msgid "Title in capital letters"
+msgstr "Titel in hoofdletters"
+
+#: includes/class-checks.php:104
+msgid "Write the title in normal upper and lower case. Titles in capitals look like shouting, and Google Shopping may reject them."
+msgstr "Schrijf de titel met normale hoofd- en kleine letters. Titels in hoofdletters lijken te schreeuwen, en Google Shopping kan ze afwijzen."
+
+#: includes/class-checks.php:105
+msgid "Title is very long"
+msgstr "Titel is erg lang"
+
+#: includes/class-checks.php:105
+msgid "Keep the title short and clear: brand, product, the most important detail. Google Shopping cuts titles after 150 characters."
+msgstr "Houd de titel kort en duidelijk: merk, product, het belangrijkste detail. Google Shopping kapt titels af na 150 tekens."
+
+#: includes/class-checks.php:106
+msgid "Same title as another product"
+msgstr "Zelfde titel als een ander product"
+
+#: includes/class-checks.php:106
+msgid "Give each product its own title, for example with the colour or size, so customers and search engines can tell them apart."
+msgstr "Geef elk product een eigen titel, bijvoorbeeld met de kleur of maat, zodat klanten en zoekmachines ze uit elkaar kunnen houden."
+
+#: includes/class-checks.php:107
+msgid "Same description as another product"
+msgstr "Zelfde beschrijving als een ander product"
+
+#: includes/class-checks.php:107
+msgid "Write a description of its own for each product. Copied text ranks worse in search engines."
+msgstr "Schrijf voor elk product een eigen beschrijving. Gekopieerde tekst scoort slechter in zoekmachines."
+
+#: includes/class-checks.php:109
+msgid "No price"
+msgstr "Geen prijs"
+
+#: includes/class-checks.php:109
+msgid "Without a price, customers cannot add the product to the cart. Enter the regular price."
+msgstr "Zonder prijs kunnen klanten het product niet in de winkelwagen leggen. Vul de reguliere prijs in."
+
+#: includes/class-checks.php:110
+msgid "Price is 0"
+msgstr "Prijs is 0"
+
+#: includes/class-checks.php:110
+msgid "The product is free. If that is not on purpose, enter the right price."
+msgstr "Het product is gratis. Is dat niet de bedoeling, vul dan de juiste prijs in."
+
+#: includes/class-checks.php:111
+msgid "Sale price not lower than regular price"
+msgstr "Actieprijs niet lager dan reguliere prijs"
+
+#: includes/class-checks.php:111
+msgid "The sale price must be lower than the regular price. Correct one of them or remove the sale price."
+msgstr "De actieprijs moet lager zijn dan de reguliere prijs. Verbeter een van beide of verwijder de actieprijs."
+
+#: includes/class-checks.php:112
+msgid "Sale ended, sale price still set"
+msgstr "Actie afgelopen, actieprijs nog ingesteld"
+
+#: includes/class-checks.php:112
+msgid "The sale end date has passed, but the sale price is still there. Remove the sale price or set new sale dates."
+msgstr "De einddatum van de actie is voorbij, maar de actieprijs staat er nog. Verwijder de actieprijs of stel nieuwe actiedatums in."
+
+#: includes/class-checks.php:113
+msgid "Stock below zero"
+msgstr "Voorraad onder nul"
+
+#: includes/class-checks.php:113
+msgid "More was sold than you had in stock. Count the stock and correct the number."
+msgstr "Er is meer verkocht dan je op voorraad had. Tel de voorraad en verbeter het aantal."
+
+#: includes/class-checks.php:114
+msgid "Stock tracking on, but no stock number"
+msgstr "Voorraadbeheer aan, maar geen aantal"
+
+#: includes/class-checks.php:114
+msgid "Under Inventory, stock management is switched on but the quantity is empty. Enter the quantity or switch stock management off."
+msgstr "Onder Voorraad staat voorraadbeheer aan, maar het aantal is leeg. Vul het aantal in of zet voorraadbeheer uit."
+
+#: includes/class-checks.php:116
+msgid "No weight"
+msgstr "Geen gewicht"
+
+#: includes/class-checks.php:116
+msgid "Enter the weight under Shipping. Shipping costs by weight, shipping labels and carrier plugins need it."
+msgstr "Vul het gewicht in onder Verzending. Verzendkosten op gewicht, verzendlabels en vervoerdersplugins hebben het nodig."
+
+#: includes/class-checks.php:117
+msgid "No dimensions"
+msgstr "Geen afmetingen"
+
+#: includes/class-checks.php:117
+msgid "Enter length, width and height under Shipping. Customers like to know the size, and some carriers charge by size."
+msgstr "Vul lengte, breedte en hoogte in onder Verzending. Klanten willen graag de maat weten, en sommige vervoerders rekenen op afmeting."
+
+#: includes/class-checks.php:119
+msgid "No SKU"
+msgstr "Geen SKU"
+
+#: includes/class-checks.php:119
+msgid "Enter an SKU (your own article number) under Inventory. Stock lists, imports and product feeds need it, and so does each variation."
+msgstr "Vul onder Voorraad een SKU (je eigen artikelnummer) in. Voorraadlijsten, imports en productfeeds hebben het nodig, en elke variatie ook."
+
+#: includes/class-checks.php:120
+msgid "SKU used twice"
+msgstr "SKU dubbel gebruikt"
+
+#: includes/class-checks.php:120
+msgid "Two products share one SKU, so imports and stock syncs can update the wrong one. Give each product its own SKU."
+msgstr "Twee producten delen één SKU, zodat imports en voorraadsynchronisaties het verkeerde kunnen bijwerken. Geef elk product een eigen SKU."
+
+#: includes/class-checks.php:121
+msgid "No GTIN or EAN"
+msgstr "Geen GTIN of EAN"
+
+#: includes/class-checks.php:121
+msgid "Enter the barcode number (GTIN, EAN, UPC or ISBN) from the packaging under Inventory. Google Shopping and price comparison sites need it for branded products. Downloads and services are not checked. Products you make yourself have none: then switch this check off in Settings."
+msgstr "Vul onder Voorraad het barcodenummer (GTIN, EAN, UPC of ISBN) van de verpakking in. Google Shopping en prijsvergelijkers hebben het nodig voor merkproducten. Downloads en diensten worden niet gecontroleerd. Producten die je zelf maakt hebben er geen: zet deze controle dan uit in de Instellingen."
+
+#: includes/class-checks.php:122
+msgid "GTIN is not valid"
+msgstr "GTIN is ongeldig"
+
+#: includes/class-checks.php:122
+msgid "The barcode number has the wrong length or a wrong last digit, so it was probably mistyped. Copy it again from the packaging."
+msgstr "Het barcodenummer heeft de verkeerde lengte of een verkeerd laatste cijfer, dus het is waarschijnlijk verkeerd ingetypt. Neem het opnieuw over van de verpakking."
+
+#: includes/class-checks.php:123
+msgid "Same GTIN on two products"
+msgstr "Zelfde GTIN bij twee producten"
+
+#: includes/class-checks.php:123
+msgid "Each product and each variation needs its own barcode number. Check which of them has the wrong one."
+msgstr "Elk product en elke variatie heeft een eigen barcodenummer nodig. Controleer welke het verkeerde heeft."
+
+#: includes/class-checks.php:125
+msgid "Variable product without variations"
+msgstr "Variabel product zonder variaties"
+
+#: includes/class-checks.php:125
+msgid "Customers cannot buy a variable product that has no variations. Under Variations, click “Generate variations” or change the product type to simple."
+msgstr "Klanten kunnen een variabel product zonder variaties niet kopen. Klik onder Variaties op ‘Variaties genereren’ of verander het producttype in simpel."
+
+#: includes/class-checks.php:126
+msgid "All variations are switched off"
+msgstr "Alle variaties zijn uitgeschakeld"
+
+#: includes/class-checks.php:126
+msgid "Every variation has “Enabled” unticked, so the product cannot be bought. Tick “Enabled” on the variations you sell."
+msgstr "Bij elke variatie is ‘Ingeschakeld’ niet aangevinkt, dus het product kan niet worden gekocht. Vink ‘Ingeschakeld’ aan bij de variaties die je verkoopt."
+
+#: includes/class-checks.php:127
+msgid "Variation accepts “Any” value"
+msgstr "Variatie accepteert ‘Elke’ waarde"
+
+#: includes/class-checks.php:127
+msgid "A variation set to “Any …” lets customers pick combinations you may not sell. Set the exact value, unless that is on purpose."
+msgstr "Een variatie op ‘Elke …’ laat klanten combinaties kiezen die je misschien niet verkoopt. Stel de exacte waarde in, tenzij het de bedoeling is."
+
+#: includes/class-checks.php:128
+msgid "Variation uses a value the product no longer has"
+msgstr "Variatie gebruikt een waarde die het product niet meer heeft"
+
+#: includes/class-checks.php:128
+msgid "The variation uses an attribute value that was removed from the product, so customers cannot choose it. Pick a value that exists, or delete the variation."
+msgstr "De variatie gebruikt een attribuutwaarde die van het product is verwijderd, dus klanten kunnen haar niet kiezen. Kies een bestaande waarde of verwijder de variatie."
+
+#: includes/class-checks.php:129
+msgid "Two variations with the same options"
+msgstr "Twee variaties met dezelfde opties"
+
+#: includes/class-checks.php:129
+msgid "Two variations have exactly the same attribute values, so customers only ever get the first one. Change or delete the second."
+msgstr "Twee variaties hebben precies dezelfde attribuutwaarden, dus klanten krijgen altijd alleen de eerste. Wijzig of verwijder de tweede."
+
+#: includes/class-checks.php:130
+msgid "Variation without its own image"
+msgstr "Variatie zonder eigen afbeelding"
+
+#: includes/class-checks.php:130
+msgid "Other variations of this product have their own picture, these do not. Customers who pick them still see the main picture."
+msgstr "Andere variaties van dit product hebben een eigen afbeelding, deze niet. Klanten die ze kiezen, zien nog steeds de hoofdafbeelding."
+
+#: includes/class-checks.php:132
+msgid "No real category"
+msgstr "Geen echte categorie"
+
+#: includes/class-checks.php:132
+msgid "The product is only in the default category (usually “Uncategorized”). Put it into a real category so customers and AI assistants can find it."
+msgstr "Het product staat alleen in de standaardcategorie (meestal ‘Ongecategoriseerd’). Zet het in een echte categorie zodat klanten en AI-assistenten het kunnen vinden."
+
+#: includes/class-checks.php:133
+msgid "No brand"
+msgstr "Geen merk"
+
+#: includes/class-checks.php:133
+msgid "Your shop uses brands, but this product has none. Choose one under Brands on the product page."
+msgstr "Je winkel gebruikt merken, maar dit product heeft er geen. Kies er een onder Merken op de productpagina."
+
+#. translators: %s: media library ids, for example "123, 456".
+#: includes/class-findings.php:123
+#, php-format
+msgid "media ID %s"
+msgstr "media-ID %s"
+
+#. translators: 1: width in pixels, 2: height in pixels, 3: minimum size in pixels.
+#: includes/class-findings.php:127
+#, php-format
+msgid "%1$s × %2$s px, at least %3$s px"
+msgstr "%1$s × %2$s px, minstens %3$s px"
+
+#. translators: 1: images without alt text, 2: all images of the product.
+#: includes/class-findings.php:131
+#, php-format
+msgid "%1$s of %2$s images"
+msgstr "%1$s van %2$s afbeeldingen"
+
+#. translators: 1: number of words, 2: minimum number of words.
+#: includes/class-findings.php:135
+#, php-format
+msgid "%1$s words, at least %2$s"
+msgstr "%1$s woorden, minstens %2$s"
+
+#: includes/class-findings.php:139
+msgid "in the title"
+msgstr "in de titel"
+
+#: includes/class-findings.php:140
+msgid "in the description"
+msgstr "in de beschrijving"
+
+#: includes/class-findings.php:141
+msgid "in the short description"
+msgstr "in de korte beschrijving"
+
+#. translators: 1: the placeholder text found, 2: where, for example "in the description".
+#: includes/class-findings.php:145
+#, php-format
+msgid "“%1$s” %2$s"
+msgstr "‘%1$s’ %2$s"
+
+#. translators: 1: characters of the title, 2: maximum.
+#: includes/class-findings.php:149
+#, php-format
+msgid "%1$s characters, at most %2$s"
+msgstr "%1$s tekens, hoogstens %2$s"
+
+#. translators: 1: sale price, 2: regular price.
+#: includes/class-findings.php:153
+#, php-format
+msgid "sale %1$s, regular %2$s"
+msgstr "actie %1$s, regulier %2$s"
+
+#. translators: %s: date the sale ended.
+#: includes/class-findings.php:158
+#, php-format
+msgid "ended %s"
+msgstr "afgelopen op %s"
+
+#. translators: %s: stock quantity, for example -3.
+#: includes/class-findings.php:162
+#, php-format
+msgid "stock %s"
+msgstr "voorraad %s"
+
+#. translators: 1: the SKU or GTIN, 2: names of the other products.
+#: includes/class-findings.php:179
+#, php-format
+msgid "%1$s, also on %2$s"
+msgstr "%1$s, ook bij %2$s"
+
+#. translators: %s: names of the other products.
+#: includes/class-findings.php:183
+#, php-format
+msgid "also on %s"
+msgstr "ook bij %s"
+
+#. translators: %s: number of variations.
+#: includes/class-findings.php:188
+#, php-format
+msgid "%s variation, switched off"
+msgid_plural "%s variations, all switched off"
+msgstr[0] "%s variatie, uitgeschakeld"
+msgstr[1] "%s variaties, alle uitgeschakeld"
+
+#. translators: %s: attribute names, for example "Size, Colour".
+#: includes/class-findings.php:192
+#, php-format
+msgid "any %s"
+msgstr "elke: %s"
+
+#. translators: %s: attribute name, for example Colour.
+#: includes/class-findings.php:197
+#, php-format
+msgid "%s is no longer used for variations"
+msgstr "%s wordt niet meer gebruikt voor variaties"
+
+#. translators: 1: value, for example Red, 2: attribute name, for example Colour.
+#: includes/class-findings.php:200
+#, php-format
+msgid "“%1$s” is no longer a choice for %2$s"
+msgstr "‘%1$s’ is geen keuze meer voor %2$s"
+
+#. translators: %s: SKU of the other variation.
+#: includes/class-findings.php:208
+#, php-format
+msgid "same options as the variation with SKU %s"
+msgstr "dezelfde opties als de variatie met SKU %s"
+
+#. translators: %d: ID of the other variation.
+#: includes/class-findings.php:212
+#, php-format
+msgid "same options as variation ID %d"
+msgstr "dezelfde opties als variatie-ID %d"
+
+#. translators: 1: the GTIN, 2: the last digit it should have.
+#: includes/class-findings.php:238
+#, php-format
+msgid "%1$s: the last digit should be %2$s"
+msgstr "%1$s: het laatste cijfer zou %2$s moeten zijn"
+
+#. translators: 1: the GTIN, 2: its number of digits.
+#: includes/class-findings.php:241
+#, php-format
+msgid "%1$s has %2$s digits; GTINs have 8, 12, 13 or 14"
+msgstr "%1$s heeft %2$s cijfers; GTIN’s hebben er 8, 12, 13 of 14"
+
+#. translators: %s: the GTIN.
+#: includes/class-findings.php:244
+#, php-format
+msgid "%s contains letters or symbols"
+msgstr "%s bevat letters of tekens"
+
+#. translators: %s: the GTIN.
+#: includes/class-findings.php:247
+#, php-format
+msgid "%s is only zeros"
+msgstr "%s bestaat alleen uit nullen"
+
+#. translators: %s: id of a deleted product or variation.
+#: includes/class-findings.php:278
+#, php-format
+msgid "#%s (deleted)"
+msgstr "#%s (verwijderd)"
+
+#. translators: Short date format for table cells, see https://www.php.net/manual/datetime.format.php.
+#: includes/class-format.php:89
+msgctxt "short date"
+msgid "Y-m-d"
+msgstr "d-m-Y"
+
+#. translators: %s: weight in kilograms.
+#: includes/class-format.php:133
+#, php-format
+msgid "%s kg"
+msgstr "%s kg"
+
+#. translators: 1: page number, 2: number of pages.
+#: includes/class-pdf-writer.php:777
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr "Pagina %1$d van %2$d"

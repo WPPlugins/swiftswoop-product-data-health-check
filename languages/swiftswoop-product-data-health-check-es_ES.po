@@ -1,0 +1,1515 @@
+# Spanish translation of SwiftSwoop Product Data Health Check for WooCommerce.
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: SwiftSwoop Product Data Health Check for WooCommerce 1.0.3\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27T21:58:05+00:00\n"
+"PO-Revision-Date: 2026-12-23 08:16+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: swiftswoop-product-data-health-check\n"
+
+#. Plugin Name of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "SwiftSwoop Product Data Health Check for WooCommerce"
+msgstr "SwiftSwoop Product Data Health Check for WooCommerce"
+
+#. Description of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "Scans your WooCommerce catalogue for missing images, thin descriptions, missing prices, weights, SKUs and GTINs, and broken variations. Gives every product a score and a fix list, and shows which products are ready for AI shopping assistants and llms.txt."
+msgstr "Revisa tu catálogo de WooCommerce en busca de imágenes que faltan, descripciones pobres, precios, pesos, SKU y GTIN que faltan y variaciones rotas. Da a cada producto una puntuación y una lista de correcciones, y muestra qué productos están listos para asistentes de compra con IA y llms.txt."
+
+#. Author of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "SwiftSwoop"
+msgstr "SwiftSwoop"
+
+#. Author URI of the plugin
+#: swiftswoop-product-data-health-check.php
+msgid "https://swiftswoop.net/"
+msgstr "https://swiftswoop.net/"
+
+#: swiftswoop-product-data-health-check.php:28
+msgid "Two copies of Product Data Health Check are active. Please deactivate the older one on the Plugins screen. Your scan results and settings are kept."
+msgstr "Hay dos copias de Product Data Health Check activas. Desactiva la más antigua en la pantalla Plugins. Se conservan los resultados del análisis y los ajustes."
+
+#: swiftswoop-product-data-health-check.php:95
+msgid "Product Data Health Check needs WooCommerce. Please install and activate WooCommerce first."
+msgstr "Product Data Health Check necesita WooCommerce. Instala y activa primero WooCommerce."
+
+#: includes/admin/class-actions.php:43
+#: includes/admin/class-admin.php:190
+#: includes/admin/class-help-page.php:119
+msgid "Sorry, you are not allowed to do that."
+msgstr "Lo siento, no tienes permiso para hacer eso."
+
+#: includes/admin/class-actions.php:183
+msgid "Count again"
+msgstr "Volver a contar"
+
+#: includes/admin/class-actions.php:183
+msgid "Ignore"
+msgstr "Ignorar"
+
+#: includes/admin/class-admin.php:47
+#: includes/admin/class-admin.php:149
+#: includes/admin/class-exports.php:248
+msgid "Product health check"
+msgstr "Revisión de datos de producto"
+
+#: includes/admin/class-admin.php:47
+msgid "Health check"
+msgstr "Revisión de datos"
+
+#: includes/admin/class-admin.php:95
+msgid "Overview"
+msgstr "Resumen"
+
+#: includes/admin/class-admin.php:99
+#: includes/admin/class-exports.php:250
+msgid "Fix list"
+msgstr "Lista de correcciones"
+
+#: includes/admin/class-admin.php:104
+msgid "Settings"
+msgstr "Ajustes"
+
+#: includes/admin/class-admin.php:119
+msgid "Help & FAQ"
+msgstr "Ayuda y preguntas frecuentes"
+
+#: includes/admin/class-admin.php:152
+msgid "Health check sections"
+msgstr "Secciones de la revisión de datos"
+
+#: includes/admin/class-admin.php:201
+msgid "The scan is finished."
+msgstr "El análisis ha terminado."
+
+#: includes/admin/class-admin.php:202
+msgid "This check is ignored for the product now. You find it under “Ignored” in the Fix list."
+msgstr "Esta comprobación se ignora ahora para el producto. La encontrarás en «Ignoradas» en la lista de correcciones."
+
+#: includes/admin/class-admin.php:203
+msgid "The check counts for this product again."
+msgstr "La comprobación vuelve a contar para este producto."
+
+#: includes/admin/class-admin.php:204
+msgid "The product was checked again."
+msgstr "El producto se ha vuelto a comprobar."
+
+#: includes/admin/class-admin.php:205
+msgid "All results were deleted. Start a new scan to check your products again."
+msgstr "Se han borrado todos los resultados. Inicia un nuevo análisis para volver a comprobar tus productos."
+
+#: includes/admin/class-admin.php:233
+msgid "You changed the settings. Scan again so that every product is checked with them."
+msgstr "Has cambiado los ajustes. Vuelve a analizar para que cada producto se compruebe con ellos."
+
+#: includes/admin/class-admin.php:235
+msgid "The checks changed since the last scan, for example because the Pro add-on was switched on or off. Scan again so that every product is checked with them."
+msgstr "Las comprobaciones han cambiado desde el último análisis, por ejemplo porque el complemento Pro se activó o desactivó. Vuelve a analizar para que cada producto se compruebe con ellas."
+
+#: includes/admin/class-admin.php:244
+msgid "Scan now"
+msgstr "Analizar ahora"
+
+#. translators: 1: products checked so far, 2: all products.
+#: includes/admin/class-admin.php:274
+#, php-format
+msgid "Checked %1$s of %2$s products …"
+msgstr "%1$s de %2$s productos comprobados …"
+
+#: includes/admin/class-admin.php:275
+msgid "Starting the scan …"
+msgstr "Iniciando el análisis …"
+
+#: includes/admin/class-admin.php:276
+msgid "Almost done: looking for copied descriptions …"
+msgstr "Casi listo: buscando descripciones copiadas …"
+
+#: includes/admin/class-admin.php:277
+msgid "The scan stopped because of an error. Click “Continue” to go on where it stopped."
+msgstr "El análisis se detuvo por un error. Haz clic en «Continuar» para seguir donde se detuvo."
+
+#: includes/admin/class-admin.php:278
+msgid "Delete all results and scan every product from the start?"
+msgstr "¿Borrar todos los resultados y comprobar cada producto desde el principio?"
+
+#: includes/admin/class-admin.php:291
+msgctxt "link to open the plugin"
+msgid "Open"
+msgstr "Abrir"
+
+#: includes/admin/class-admin.php:340
+msgid "Good"
+msgstr "Bien"
+
+#: includes/admin/class-admin.php:341
+msgid "Needs some work"
+msgstr "Necesita algo de trabajo"
+
+#: includes/admin/class-admin.php:342
+msgid "Needs work"
+msgstr "Necesita trabajo"
+
+#: includes/admin/class-exports.php:38
+#: includes/admin/class-exports.php:413
+msgid "Print"
+msgstr "Imprimir"
+
+#: includes/admin/class-exports.php:39
+msgid "Download CSV"
+msgstr "Descargar CSV"
+
+#: includes/admin/class-exports.php:40
+msgid "Download PDF"
+msgstr "Descargar PDF"
+
+#: includes/admin/class-exports.php:41
+msgid "Download Word (.doc)"
+msgstr "Descargar Word (.doc)"
+
+#. translators: %s: date and time.
+#: includes/admin/class-exports.php:111
+#, php-format
+msgid "Printed %s"
+msgstr "Impreso el %s"
+
+#: includes/admin/class-exports.php:133
+#: includes/admin/class-products-page.php:213
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/admin/class-exports.php:134
+#: includes/admin/class-products-page.php:213
+msgid "No"
+msgstr "No"
+
+#. translators: Part of a file name: lowercase, no spaces, ideally plain letters.
+#: includes/admin/class-exports.php:136
+msgid "product-health"
+msgstr "salud-productos"
+
+#: includes/admin/class-exports.php:143
+msgid "ID"
+msgstr "ID"
+
+#: includes/admin/class-exports.php:144
+#: includes/admin/class-exports.php:192
+#: includes/admin/class-products-page.php:181
+msgid "Product"
+msgstr "Producto"
+
+#: includes/admin/class-exports.php:145
+#: includes/admin/class-exports.php:197
+msgid "SKU"
+msgstr "SKU"
+
+#: includes/admin/class-exports.php:146
+msgid "Type"
+msgstr "Tipo"
+
+#: includes/admin/class-exports.php:147
+#: includes/admin/class-exports.php:202
+#: includes/admin/class-products-page.php:182
+msgid "Score"
+msgstr "Puntuación"
+
+#: includes/admin/class-exports.php:148
+#: includes/admin/class-exports.php:207
+#: includes/admin/class-products-page.php:183
+msgid "AI ready"
+msgstr "Listo para IA"
+
+#: includes/admin/class-exports.php:149
+msgid "Problems"
+msgstr "Problemas"
+
+#: includes/admin/class-exports.php:150
+msgid "Warnings"
+msgstr "Advertencias"
+
+#: includes/admin/class-exports.php:151
+msgid "Tips"
+msgstr "Consejos"
+
+#: includes/admin/class-exports.php:152
+msgid "Edit link"
+msgstr "Enlace de edición"
+
+#: includes/admin/class-exports.php:212
+#: includes/admin/class-products-page.php:184
+msgid "What to fix"
+msgstr "Qué corregir"
+
+#: includes/admin/class-exports.php:234
+#: includes/admin/class-product-box.php:96
+#: includes/admin/class-products-page.php:231
+msgid "Nothing to fix."
+msgstr "Nada que corregir."
+
+#. translators: %s: number of products.
+#: includes/admin/class-exports.php:240
+#: includes/admin/class-products-page.php:161
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] "%s producto"
+msgstr[1] "%s productos"
+
+#. translators: %s: date and time.
+#. translators: %s: date and time of the last scan.
+#: includes/admin/class-exports.php:245
+#: includes/admin/class-overview-page.php:84
+#, php-format
+msgid "Last scan: %s"
+msgstr "Último análisis: %s"
+
+#: includes/admin/class-exports.php:255
+#: includes/admin/class-products-page.php:170
+msgid "No products match these filters."
+msgstr "Ningún producto coincide con estos filtros."
+
+#: includes/admin/class-help-page.php:62
+msgid "Scan your products."
+msgstr "Analiza tus productos."
+
+#: includes/admin/class-help-page.php:63
+msgid "On the Overview, click “Start the scan”. It reads every published product and variation and changes nothing."
+msgstr "En el Resumen, haz clic en «Iniciar el análisis». Lee cada producto y variación publicados y no cambia nada."
+
+#: includes/admin/class-help-page.php:66
+msgid "Work through the Fix list."
+msgstr "Trabaja la lista de correcciones."
+
+#: includes/admin/class-help-page.php:67
+msgid "Problems first: products that cannot be bought or look broken. Open a product, fix it, save it: it is checked again right away."
+msgstr "Primero los problemas: productos que no se pueden comprar o que parecen rotos. Abre un producto, corrígelo, guárdalo: se vuelve a comprobar al instante."
+
+#: includes/admin/class-help-page.php:70
+msgid "Switch off what does not apply."
+msgstr "Desactiva lo que no aplique."
+
+#: includes/admin/class-help-page.php:71
+msgid "In Settings, turn off checks your shop does not need (for example GTINs for handmade goods), or ignore a check for a single product."
+msgstr "En Ajustes, desactiva las comprobaciones que tu tienda no necesita (por ejemplo, GTIN para artículos hechos a mano) o ignora una comprobación para un solo producto."
+
+#: includes/admin/class-help-page.php:149
+msgid "Close this box"
+msgstr "Cerrar este cuadro"
+
+#: includes/admin/class-help-page.php:151
+msgid "How to use the product health check"
+msgstr "Cómo usar la revisión de datos de producto"
+
+#: includes/admin/class-help-page.php:152
+msgid "Missing pictures, thin descriptions, prices of 0, missing weights and broken variations cost sales, and they keep your products out of Google Shopping and AI answers. This check finds them all in one list."
+msgstr "Imágenes que faltan, descripciones pobres, precios de 0, pesos que faltan y variaciones rotas cuestan ventas y dejan tus productos fuera de Google Shopping y de las respuestas de la IA. Esta revisión los encuentra todos en una sola lista."
+
+#: includes/admin/class-help-page.php:161
+msgid "More help, screenshots and examples: Help & FAQ"
+msgstr "Más ayuda, capturas y ejemplos: Ayuda y preguntas frecuentes"
+
+#: includes/admin/class-help-page.php:178
+msgid "The idea in one minute"
+msgstr "La idea en un minuto"
+
+#: includes/admin/class-help-page.php:180
+msgid "Shops grow product by product: imported from a supplier list, copied from an older product, added in a hurry before a market. Over the years, gaps pile up: a product without a picture, a description of one line, a variation without a price, a weight nobody entered. Each gap is small, but together they cost sales, break shipping rates and keep products out of Google Shopping, price comparison sites and AI shopping assistants."
+msgstr "Las tiendas crecen producto a producto: importado de una lista del proveedor, copiado de un producto anterior, añadido con prisas antes de un mercado. Con los años se acumulan huecos: un producto sin imagen, una descripción de una línea, una variación sin precio, un peso que nadie introdujo. Cada hueco es pequeño, pero juntos cuestan ventas, falsean los gastos de envío y dejan los productos fuera de Google Shopping, de los comparadores de precios y de los asistentes de compra con IA."
+
+#: includes/admin/class-help-page.php:181
+msgid "The health check reads every product and variation, runs 34 checks and gives each product a score from 0 to 100. The Fix list shows the products with the lowest score first, with exactly what is missing."
+msgstr "La revisión lee cada producto y variación, hace 34 comprobaciones y da a cada producto una puntuación de 0 a 100. La lista de correcciones muestra primero los productos con la puntuación más baja, con exactamente lo que falta."
+
+#: includes/admin/class-help-page.php:184
+msgid "Example: a shop with 240 products"
+msgstr "Ejemplo: una tienda con 240 productos"
+
+#: includes/admin/class-help-page.php:186
+msgid "The first scan takes under a minute. Catalogue score: 71."
+msgstr "El primer análisis tarda menos de un minuto. Puntuación del catálogo: 71."
+
+#: includes/admin/class-help-page.php:187
+msgid "9 products have problems: 3 without a picture, 2 variable products whose variations were all switched off, 4 variations without a price."
+msgstr "9 productos tienen problemas: 3 sin imagen, 2 productos variables con todas sus variaciones desactivadas, 4 variaciones sin precio."
+
+#: includes/admin/class-help-page.php:188
+msgid "58 products have no weight, so the shipping rates by weight charge too little for them."
+msgstr "58 productos no tienen peso, así que las tarifas de envío por peso les cobran de menos."
+
+#: includes/admin/class-help-page.php:189
+msgid "After an afternoon with the Fix list, the score is 88 and 210 products are ready for AI shopping."
+msgstr "Tras una tarde con la lista de correcciones, la puntuación es 88 y 210 productos están listos para compras con IA."
+
+#: includes/admin/class-help-page.php:194
+msgid "The Overview with the catalogue score, number cards and the checks that fail most"
+msgstr "El Resumen con la puntuación del catálogo, las tarjetas de cifras y las comprobaciones que más fallan"
+
+#: includes/admin/class-help-page.php:195
+msgid "Overview: the score of the whole catalogue and what to fix first."
+msgstr "Resumen: la puntuación de todo el catálogo y qué corregir primero."
+
+#: includes/admin/class-help-page.php:200
+msgid "Step 1: Scan"
+msgstr "Paso 1: Analizar"
+
+#: includes/admin/class-help-page.php:202
+msgid "Click “Start the scan” on the Overview. The scan runs in small steps while the page is open, so even shops with tens of thousands of products never hit a time limit. If you close the page, the scan waits; click “Continue” to go on."
+msgstr "Haz clic en «Iniciar el análisis» en el Resumen. El análisis avanza en pequeños pasos mientras la página está abierta, así que incluso tiendas con decenas de miles de productos nunca chocan con un límite de tiempo. Si cierras la página, el análisis espera; haz clic en «Continuar» para seguir."
+
+#: includes/admin/class-help-page.php:203
+msgid "After the first scan you rarely need to scan again: every product you save is checked again right away, and so are the products that share its SKU, GTIN or title. Scan again after a big import, a bulk edit, or a change in Settings."
+msgstr "Después del primer análisis rara vez hace falta analizar de nuevo: cada producto que guardas se vuelve a comprobar al instante, y también los productos que comparten su SKU, GTIN o título. Vuelve a analizar después de una gran importación, una edición masiva o un cambio en Ajustes."
+
+#: includes/admin/class-help-page.php:208
+msgid "Step 2: Work through the Fix list"
+msgstr "Paso 2: Trabajar la lista de correcciones"
+
+#: includes/admin/class-help-page.php:210
+msgid "The Fix list starts with the lowest scores. Each line names the check, the detail (which variation, how many words, which other product has the same SKU) and, when you point at it, how to fix it. Filter by problems, by one check, by category or by product type, and print or download the list for whoever does the work."
+msgstr "La lista de correcciones empieza por las puntuaciones más bajas. Cada línea nombra la comprobación, el detalle (qué variación, cuántas palabras, qué otro producto tiene el mismo SKU) y, al pasar el ratón, cómo corregirlo. Filtra por problemas, por una comprobación, por categoría o por tipo de producto, e imprime o descarga la lista para quien haga el trabajo."
+
+#: includes/admin/class-help-page.php:211
+msgid "Open a product with its name, fix it and save it. The Product health box on the right of the product screen shows the same findings, so you do not need to switch pages."
+msgstr "Abre un producto por su nombre, corrígelo y guárdalo. La caja «Salud del producto» a la derecha de la pantalla del producto muestra los mismos hallazgos, así que no necesitas cambiar de página."
+
+#: includes/admin/class-help-page.php:214
+msgid "How the score works"
+msgstr "Cómo funciona la puntuación"
+
+#: includes/admin/class-help-page.php:216
+msgid "Every product starts at 100. A problem takes off 25 points, a warning 10 and a tip 3."
+msgstr "Cada producto empieza con 100. Un problema resta 25 puntos, una advertencia 10 y un consejo 3."
+
+#: includes/admin/class-help-page.php:217
+msgid "A check counts once per product, however many variations fail it."
+msgstr "Una comprobación cuenta una vez por producto, sin importar cuántas variaciones la fallen."
+
+#: includes/admin/class-help-page.php:218
+msgid "From 90 a product is in good shape; below 60 it needs work. The catalogue score is the average of all products."
+msgstr "Desde 90 un producto está en buen estado; por debajo de 60 necesita trabajo. La puntuación del catálogo es la media de todos los productos."
+
+#: includes/admin/class-help-page.php:223
+msgid "The Fix list with scores and findings per product"
+msgstr "La lista de correcciones con puntuaciones y hallazgos por producto"
+
+#: includes/admin/class-help-page.php:224
+msgid "Fix list: the products with the lowest score first, with what to fix."
+msgstr "Lista de correcciones: los productos con la puntuación más baja primero, con lo que hay que corregir."
+
+#: includes/admin/class-help-page.php:229
+msgid "What the checks look at"
+msgstr "Qué miran las comprobaciones"
+
+#: includes/admin/class-help-page.php:231
+msgid "Images: a main picture, pictures whose file was deleted, small pictures, alt text, a gallery. Title and description: a description at all, a real length, a short description, placeholder text such as “Lorem ipsum”, titles in capitals or too long, titles and descriptions copied from another product."
+msgstr "Imágenes: una imagen principal, imágenes cuyo archivo se borró, imágenes pequeñas, texto alternativo, una galería. Título y descripción: que haya descripción, una longitud real, una descripción corta, texto de relleno como «Lorem ipsum», títulos en mayúsculas o demasiado largos, títulos y descripciones copiados de otro producto."
+
+#: includes/admin/class-help-page.php:232
+msgid "Price and stock: no price, a price of 0, a sale price that is not lower, a sale that ended, stock below zero, stock tracking without a number. Weight and size: weight and dimensions of everything that is shipped (virtual products are skipped). SKU and GTIN: missing, used twice, and GTINs with a wrong length or check digit (services and downloads are not asked for a GTIN)."
+msgstr "Precio y stock: sin precio, un precio de 0, un precio rebajado que no es más bajo, una oferta terminada, stock bajo cero, gestión de stock sin cantidad. Peso y tamaño: peso y dimensiones de todo lo que se envía (los productos virtuales se omiten). SKU y GTIN: que falten, usados dos veces, y GTIN con longitud o dígito de control incorrectos (a los servicios y descargas no se les pide GTIN)."
+
+#: includes/admin/class-help-page.php:233
+msgid "Variations: variable products without variations or with all variations switched off, variations set to “Any”, variations using a value the product no longer has, two variations with the same options, and variations without their own picture while others have one. Categories and brand: products only in “Uncategorized”, and products without a brand when your shop uses brands."
+msgstr "Variaciones: productos variables sin variaciones o con todas las variaciones desactivadas, variaciones con «Cualquier», variaciones que usan un valor que el producto ya no tiene, dos variaciones con las mismas opciones y variaciones sin imagen propia cuando otras la tienen. Categorías y marca: productos solo en «Sin categorizar» y productos sin marca cuando tu tienda usa marcas."
+
+#: includes/admin/class-help-page.php:238
+#: includes/admin/class-overview-page.php:225
+msgid "Ready for AI shopping and llms.txt"
+msgstr "Listo para compras con IA y llms.txt"
+
+#: includes/admin/class-help-page.php:240
+msgid "More and more shoppers ask an AI assistant such as ChatGPT, Gemini, Perplexity or Copilot what to buy. These assistants read your product pages, your product feed and files such as llms.txt, a plain list of your most important pages and products for AI tools. They can only recommend what they understand."
+msgstr "Cada vez más compradores preguntan a un asistente de IA como ChatGPT, Gemini, Perplexity o Copilot qué comprar. Estos asistentes leen tus páginas de producto, tu feed de productos y archivos como llms.txt, una lista sencilla de tus páginas y productos más importantes para herramientas de IA. Solo pueden recomendar lo que entienden."
+
+#: includes/admin/class-help-page.php:241
+msgid "A product counts as ready when it has a picture that exists, a description of at least the minimum length without placeholder text, a price, a real category and, for variable products, working variations. The Overview shows how many of your products are ready; the Fix list filters the others."
+msgstr "Un producto cuenta como listo cuando tiene una imagen que existe, una descripción de al menos la longitud mínima sin texto de relleno, un precio, una categoría real y, en productos variables, variaciones que funcionan. El Resumen muestra cuántos de tus productos están listos; la lista de correcciones filtra los demás."
+
+#: includes/admin/class-help-page.php:242
+msgid "Other plugins can ask for this: an llms.txt generator, for example, can leave out products that are not ready (functions sws_pdh_product_health() and sws_pdh_ai_ready_ids())."
+msgstr "Otros plugins pueden consultarlo: un generador de llms.txt, por ejemplo, puede dejar fuera los productos que no están listos (funciones sws_pdh_product_health() y sws_pdh_ai_ready_ids())."
+
+#: includes/admin/class-help-page.php:247
+msgid "Fit the checks to your shop"
+msgstr "Ajusta las comprobaciones a tu tienda"
+
+#: includes/admin/class-help-page.php:249
+msgid "Not every check fits every shop. Products you make yourself have no GTIN; a shop of digital downloads needs no weights (virtual products are skipped anyway); some shops never use the short description. Switch such checks off in Settings, and set the limits for description length, image size and title length."
+msgstr "No todas las comprobaciones encajan en todas las tiendas. Los productos que fabricas tú no tienen GTIN; una tienda de descargas digitales no necesita pesos (los productos virtuales se omiten de todos modos); algunas tiendas nunca usan la descripción corta. Desactiva esas comprobaciones en Ajustes y fija los límites de longitud de la descripción, tamaño de imagen y longitud del título."
+
+#: includes/admin/class-help-page.php:250
+msgid "If a check is right in general but not for one product, click “Ignore” next to it in the Fix list or the product box. The product no longer loses points for it, and you find it again under “With ignored checks”."
+msgstr "Si una comprobación es correcta en general pero no para un producto, haz clic en «Ignorar» junto a ella en la lista de correcciones o en la caja del producto. El producto ya no pierde puntos por ella, y lo encuentras de nuevo en «Con comprobaciones ignoradas»."
+
+#: includes/admin/class-help-page.php:255
+msgid "What the plugin changes and stores"
+msgstr "Qué cambia y guarda el plugin"
+
+#: includes/admin/class-help-page.php:257
+msgid "The free plugin does not change your product data. It keeps its results in two tables of its own (one row per product, one row per finding) and remembers the checks you ignored in a hidden field of the product (_sws_pdh_ignored). Nothing is sent anywhere."
+msgstr "El plugin gratuito no cambia los datos de tus productos. Guarda sus resultados en dos tablas propias (una fila por producto, una fila por hallazgo) y recuerda las comprobaciones ignoradas en un campo oculto del producto (_sws_pdh_ignored). No se envía nada a ningún sitio."
+
+#: includes/admin/class-help-page.php:278
+msgid "Does the scan slow down my shop?"
+msgstr "¿El análisis ralentiza mi tienda?"
+
+#: includes/admin/class-help-page.php:279
+msgid "No. It runs only in your admin, in small steps of a few seconds, and only while you have the page open. Customers never wait for it. Checking a product after saving it takes a fraction of a second."
+msgstr "No. Solo se ejecuta en tu administración, en pequeños pasos de unos segundos, y solo mientras tienes la página abierta. Los clientes nunca lo esperan. Comprobar un producto después de guardarlo lleva una fracción de segundo."
+
+#: includes/admin/class-help-page.php:282
+msgid "I fixed a product, but it still shows the old finding."
+msgstr "He corregido un producto, pero sigue mostrando el hallazgo antiguo."
+
+#: includes/admin/class-help-page.php:283
+msgid "Saving a product checks it again. Changes made elsewhere, for example alt text in the media library, an import, or a bulk edit, are not always noticed: click “Check again” next to the product, or scan again."
+msgstr "Guardar un producto lo vuelve a comprobar. Los cambios hechos en otro lugar, por ejemplo el texto alternativo en la biblioteca de medios, una importación o una edición masiva, no siempre se detectan: haz clic en «Volver a comprobar» junto al producto o vuelve a analizar."
+
+#: includes/admin/class-help-page.php:286
+msgid "Where do I enter a GTIN?"
+msgstr "¿Dónde introduzco un GTIN?"
+
+#: includes/admin/class-help-page.php:287
+msgid "On the product screen under Product data › Inventory, field “GTIN, UPC, EAN or ISBN” (WooCommerce 9.2 and newer). For variations, open the variation: each size or colour usually has its own number. If you keep GTINs in another plugin’s field, enter its name in Settings."
+msgstr "En la pantalla del producto, en Datos del producto › Inventario, campo «GTIN, UPC, EAN o ISBN» (WooCommerce 9.2 y posterior). Para variaciones, abre la variación: cada talla o color suele tener su propio número. Si guardas los GTIN en el campo de otro plugin, introduce su nombre en Ajustes."
+
+#: includes/admin/class-help-page.php:290
+msgid "My products have no GTIN. Do I need one?"
+msgstr "Mis productos no tienen GTIN. ¿Necesito uno?"
+
+#: includes/admin/class-help-page.php:291
+msgid "Only for products made by a brand that gave them one, which you find as the barcode number on the packaging. Handmade goods, your own products and many food items have none. Then switch the GTIN check off in Settings."
+msgstr "Solo para productos de una marca que les haya asignado uno: es el número del código de barras del embalaje. Los artículos hechos a mano, tus propios productos y muchos alimentos no tienen. En ese caso, desactiva la comprobación de GTIN en Ajustes."
+
+#: includes/admin/class-help-page.php:294
+msgid "Why does a variation have no weight when I entered the weight on the product?"
+msgstr "¿Por qué una variación no tiene peso si introduje el peso en el producto?"
+
+#: includes/admin/class-help-page.php:295
+msgid "It does not: variations without their own weight use the product’s weight, and the check knows that. If a variation is listed without weight, neither the variation nor the product has one."
+msgstr "Sí lo tiene: las variaciones sin peso propio usan el peso del producto, y la comprobación lo sabe. Si una variación aparece sin peso, ni la variación ni el producto lo tienen."
+
+#: includes/admin/class-help-page.php:298
+msgid "Which products are checked?"
+msgstr "¿Qué productos se comprueban?"
+
+#: includes/admin/class-help-page.php:299
+msgid "All published products of every type, with their variations. Private products and drafts can be included in Settings. Grouped products are checked for pictures, texts and categories; their price, weight and codes come from the products in the group."
+msgstr "Todos los productos publicados de cualquier tipo, con sus variaciones. Los productos privados y los borradores se pueden incluir en Ajustes. Los productos agrupados se comprueban en imágenes, textos y categorías; su precio, peso y códigos vienen de los productos del grupo."
+
+#: includes/admin/class-help-page.php:302
+msgid "Does it change my products?"
+msgstr "¿Cambia mis productos?"
+
+#: includes/admin/class-help-page.php:303
+msgid "No. The free plugin does not change your product data. It only remembers the checks you ignored, in a hidden field of the product. Product Data Health Check Pro adds bulk fixes (alt text, short descriptions, weights, SKUs, GTIN import) that change products only after you saw a preview and clicked to apply them, and each change can be undone."
+msgstr "No. El plugin gratuito no cambia los datos de tus productos. Solo recuerda las comprobaciones ignoradas en un campo oculto del producto. Product Data Health Check Pro añade correcciones masivas (texto alternativo, descripciones cortas, pesos, SKU, importación de GTIN) que solo cambian productos después de que hayas visto una vista previa y hecho clic para aplicarlas, y cada cambio se puede deshacer."
+
+#: includes/admin/class-help-page.php:306
+msgid "Who can use it?"
+msgstr "¿Quién puede usarlo?"
+
+#: includes/admin/class-help-page.php:307
+msgid "Everyone who may manage WooCommerce (shop managers and administrators)."
+msgstr "Todas las personas que pueden gestionar WooCommerce (gestores de la tienda y administradores)."
+
+#: includes/admin/class-help-page.php:328
+msgid "Topics"
+msgstr "Temas"
+
+#: includes/admin/class-help-page.php:328
+msgid "Topics:"
+msgstr "Temas:"
+
+#: includes/admin/class-help-page.php:332
+#: includes/admin/class-help-page.php:397
+msgid "All checks"
+msgstr "Todas las comprobaciones"
+
+#: includes/admin/class-help-page.php:333
+#: includes/admin/class-help-page.php:382
+msgid "Questions and answers"
+msgstr "Preguntas y respuestas"
+
+#: includes/admin/class-help-page.php:340
+msgid "Show the “How to use” box again"
+msgstr "Volver a mostrar el cuadro «Cómo usar»"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:187
+#: includes/admin/class-products-page.php:265
+msgid "Check"
+msgstr "Comprobación"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:188
+msgid "Level"
+msgstr "Nivel"
+
+#: includes/admin/class-help-page.php:398
+#: includes/admin/class-overview-page.php:190
+msgid "How to fix it"
+msgstr "Cómo corregirlo"
+
+#: includes/admin/class-help-page.php:405
+msgid "AI"
+msgstr "IA"
+
+#: includes/admin/class-help-page.php:408
+msgid "Checks marked AI count for “Ready for AI shopping”."
+msgstr "Las comprobaciones marcadas con IA cuentan para «Listo para compras con IA»."
+
+#: includes/admin/class-overview-page.php:67
+msgid "Check your product data"
+msgstr "Comprueba los datos de tus productos"
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:69
+#, php-format
+msgid "The scan reads your %s product and its variations, and lists what is missing or broken: pictures, descriptions, prices, weights, SKUs, GTINs and variations."
+msgid_plural "The scan reads your %s products and their variations, and lists what is missing or broken: pictures, descriptions, prices, weights, SKUs, GTINs and variations."
+msgstr[0] "El análisis lee tu %s producto y sus variaciones, y lista lo que falta o está roto: imágenes, descripciones, precios, pesos, SKU, GTIN y variaciones."
+msgstr[1] "El análisis lee tus %s productos y sus variaciones, y lista lo que falta o está roto: imágenes, descripciones, precios, pesos, SKU, GTIN y variaciones."
+
+#: includes/admin/class-overview-page.php:70
+msgid "The scan does not change your product data."
+msgstr "El análisis no cambia los datos de tus productos."
+
+#: includes/admin/class-overview-page.php:71
+msgid "Start the scan"
+msgstr "Iniciar el análisis"
+
+#. translators: 1: products checked, 2: all products.
+#: includes/admin/class-overview-page.php:74
+#, php-format
+msgid "A scan stopped after %1$s of %2$s products."
+msgstr "Un análisis se detuvo tras %1$s de %2$s productos."
+
+#: includes/admin/class-overview-page.php:75
+msgid "Continue"
+msgstr "Continuar"
+
+#: includes/admin/class-overview-page.php:76
+msgid "Start again"
+msgstr "Empezar de nuevo"
+
+#. translators: %s: date and time of the last scan.
+#: includes/admin/class-overview-page.php:81
+#, php-format
+msgid "Last scan: %s (scheduled)"
+msgstr "Último análisis: %s (programado)"
+
+#: includes/admin/class-overview-page.php:87
+msgid "Scan again"
+msgstr "Analizar todo de nuevo"
+
+#: includes/admin/class-overview-page.php:88
+msgid "Products you save are checked again right away. Scan again after imports, bulk edits or changes in Settings."
+msgstr "Los productos que guardas se vuelven a comprobar al instante. Vuelve a analizar después de importaciones, ediciones masivas o cambios en Ajustes."
+
+#. translators: %s: share in percent.
+#: includes/admin/class-overview-page.php:106
+#, php-format
+msgid "%s%% of products"
+msgstr "%s %% de los productos"
+
+#: includes/admin/class-overview-page.php:113
+msgid "Catalogue score"
+msgstr "Puntuación del catálogo"
+
+#. translators: %s: change of the score since the scan before, for example +4 or −2.
+#: includes/admin/class-overview-page.php:120
+#, php-format
+msgid "%s since the scan before"
+msgstr "%s desde el análisis anterior"
+
+#. translators: %s: number of variations.
+#: includes/admin/class-overview-page.php:128
+#, php-format
+msgid "and %s variation"
+msgid_plural "and %s variations"
+msgstr[0] "y %s variación"
+msgstr[1] "y %s variaciones"
+
+#: includes/admin/class-overview-page.php:129
+msgid "Products checked"
+msgstr "Productos comprobados"
+
+#: includes/admin/class-overview-page.php:130
+#: includes/admin/class-products-page.php:35
+msgid "With problems"
+msgstr "Con problemas"
+
+#: includes/admin/class-overview-page.php:131
+#: includes/admin/class-products-page.php:36
+msgid "With warnings"
+msgstr "Con advertencias"
+
+#: includes/admin/class-overview-page.php:132
+msgid "In good shape"
+msgstr "En buen estado"
+
+#: includes/admin/class-overview-page.php:132
+msgid "score 90 or more"
+msgstr "puntuación de 90 o más"
+
+#: includes/admin/class-overview-page.php:133
+#: includes/admin/class-product-box.php:74
+#: includes/admin/class-products-page.php:39
+#: includes/admin/class-products-page.php:213
+msgid "Ready for AI shopping"
+msgstr "Listos para compras con IA"
+
+#: includes/admin/class-overview-page.php:166
+msgid "What to fix first"
+msgstr "Qué corregir primero"
+
+#: includes/admin/class-overview-page.php:168
+msgid "Nothing to fix. Every product passed every check."
+msgstr "Nada que corregir. Cada producto ha pasado cada comprobación."
+
+#: includes/admin/class-overview-page.php:188
+msgid "Problem: shoppers or Google may skip the product. Warning: it works, but sells worse. Tip: a small improvement."
+msgstr "Problema: los clientes o Google pueden pasar por alto el producto. Advertencia: funciona, pero vende peor. Consejo: una pequeña mejora."
+
+#: includes/admin/class-overview-page.php:189
+msgid "Products"
+msgstr "Productos"
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:212
+#, php-format
+msgid "%s product has checks you chose to ignore."
+msgid_plural "%s products have checks you chose to ignore."
+msgstr[0] "%s producto tiene comprobaciones que decidiste ignorar."
+msgstr[1] "%s productos tienen comprobaciones que decidiste ignorar."
+
+#: includes/admin/class-overview-page.php:226
+msgid "Shoppers ask ChatGPT, Gemini, Perplexity or Copilot what to buy, and these assistants read shop pages, product feeds and llms.txt files. They can only recommend a product they understand: one with a picture, a real description, a price and a category."
+msgstr "Los compradores preguntan a ChatGPT, Gemini, Perplexity o Copilot qué comprar, y estos asistentes leen páginas de tiendas, feeds de productos y archivos llms.txt. Solo pueden recomendar un producto que entienden: uno con imagen, una descripción real, un precio y una categoría."
+
+#. translators: 1: products ready, 2: all products.
+#: includes/admin/class-overview-page.php:228
+#, php-format
+msgid "%1$s of %2$s products are ready."
+msgstr "%1$s de %2$s productos están listos."
+
+#. translators: %s: number of products.
+#: includes/admin/class-overview-page.php:231
+#, php-format
+msgid "Show the %s product that is not ready"
+msgid_plural "Show the %s products that are not ready"
+msgstr[0] "Mostrar el %s producto que no está listo"
+msgstr[1] "Mostrar los %s productos que no están listos"
+
+#. translators: %s: list of checks.
+#: includes/admin/class-overview-page.php:241
+#, php-format
+msgid "A product is ready when none of these checks fail: %s."
+msgstr "Un producto está listo cuando no falla ninguna de estas comprobaciones: %s."
+
+#: includes/admin/class-product-box.php:47
+msgid "Product health"
+msgstr "Salud del producto"
+
+#: includes/admin/class-product-box.php:62
+msgid "The product is checked when you publish it."
+msgstr "El producto se comprueba cuando lo publicas."
+
+#: includes/admin/class-product-box.php:64
+msgid "Only published products are checked. You can include drafts and private products in the health check settings."
+msgstr "Solo se comprueban los productos publicados. Puedes incluir borradores y productos privados en los ajustes de la revisión de datos."
+
+#: includes/admin/class-product-box.php:66
+msgid "Not checked yet."
+msgstr "Aún no comprobado."
+
+#: includes/admin/class-product-box.php:66
+msgid "Check now"
+msgstr "Comprobar ahora"
+
+#: includes/admin/class-product-box.php:74
+msgid "Not ready for AI shopping yet"
+msgstr "Aún no está listo para compras con IA"
+
+#. translators: %s: number of ignored checks.
+#: includes/admin/class-product-box.php:100
+#: includes/admin/class-products-page.php:235
+#, php-format
+msgid "%s ignored check"
+msgid_plural "%s ignored checks"
+msgstr[0] "%s comprobación ignorada"
+msgstr[1] "%s comprobaciones ignoradas"
+
+#. translators: %s: date and time.
+#: includes/admin/class-product-box.php:107
+#, php-format
+msgid "Checked %s. Saving the product checks it again."
+msgstr "Comprobado %s. Guardar el producto lo vuelve a comprobar."
+
+#: includes/admin/class-product-box.php:108
+msgid "Open the Fix list"
+msgstr "Abrir la lista de correcciones"
+
+#: includes/admin/class-product-box.php:125
+#: includes/admin/class-product-box.php:130
+msgid "Health"
+msgstr "Salud"
+
+#: includes/admin/class-product-box.php:153
+msgid "Not checked"
+msgstr "Sin comprobar"
+
+#: includes/admin/class-products-page.php:34
+msgid "All products"
+msgstr "Todos los productos"
+
+#: includes/admin/class-products-page.php:37
+msgid "With tips"
+msgstr "Con consejos"
+
+#: includes/admin/class-products-page.php:38
+#: includes/admin/class-products-page.php:213
+msgid "Not ready for AI shopping"
+msgstr "No listos para compras con IA"
+
+#: includes/admin/class-products-page.php:40
+msgid "In good shape (90+)"
+msgstr "En buen estado (90+)"
+
+#: includes/admin/class-products-page.php:41
+msgid "With ignored checks"
+msgstr "Con comprobaciones ignoradas"
+
+#. translators: %s: name of a check.
+#: includes/admin/class-products-page.php:120
+#, php-format
+msgid "Check: %s"
+msgstr "Comprobación: %s"
+
+#. translators: %s: category name.
+#: includes/admin/class-products-page.php:126
+#, php-format
+msgid "Category: %s"
+msgstr "Categoría: %s"
+
+#. translators: %s: product type, for example "Variable product".
+#: includes/admin/class-products-page.php:132
+#, php-format
+msgid "Type: %s"
+msgstr "Tipo: %s"
+
+#. translators: %s: search words.
+#: includes/admin/class-products-page.php:136
+#, php-format
+msgid "Search: %s"
+msgstr "Búsqueda: %s"
+
+#: includes/admin/class-products-page.php:148
+msgid "No scan yet. Start the first scan on the Overview tab."
+msgstr "Aún no hay análisis. Inicia el primer análisis en la pestaña Resumen."
+
+#: includes/admin/class-products-page.php:149
+msgid "Go to the Overview"
+msgstr "Ir al Resumen"
+
+#: includes/admin/class-products-page.php:182
+msgid "Starts at 100. Each problem takes off 25 points, each warning 10 and each tip 3. 90 and more is good, below 60 needs work. Checks you ignore do not count."
+msgstr "Empieza en 100. Cada problema resta 25 puntos, cada advertencia 10 y cada consejo 3. Desde 90 está bien, por debajo de 60 necesita trabajo. Las comprobaciones ignoradas no cuentan."
+
+#: includes/admin/class-products-page.php:183
+msgid "Yes when AI assistants such as ChatGPT have what they need to recommend the product: a picture, a real description, a price and a category."
+msgstr "Sí cuando los asistentes de IA como ChatGPT tienen lo necesario para recomendar el producto: una imagen, una descripción real, un precio y una categoría."
+
+#. translators: %s: SKU.
+#: includes/admin/class-products-page.php:197
+#, php-format
+msgid "SKU: %s"
+msgstr "SKU: %s"
+
+#. translators: %s: number of variations.
+#: includes/admin/class-products-page.php:202
+#, php-format
+msgid "%s variation"
+msgid_plural "%s variations"
+msgstr[0] "%s variación"
+msgstr[1] "%s variaciones"
+
+#: includes/admin/class-products-page.php:208
+msgid "Edit"
+msgstr "Editar"
+
+#: includes/admin/class-products-page.php:209
+msgid "View"
+msgstr "Ver"
+
+#: includes/admin/class-products-page.php:210
+msgid "Check again"
+msgstr "Volver a comprobar"
+
+#: includes/admin/class-products-page.php:259
+msgid "Show"
+msgstr "Mostrar"
+
+#: includes/admin/class-products-page.php:266
+msgid "Any check"
+msgstr "Cualquier comprobación"
+
+#: includes/admin/class-products-page.php:285
+msgid "Category"
+msgstr "Categoría"
+
+#: includes/admin/class-products-page.php:291
+msgid "All categories"
+msgstr "Todas las categorías"
+
+#: includes/admin/class-products-page.php:302
+msgid "Product type"
+msgstr "Tipo de producto"
+
+#: includes/admin/class-products-page.php:302
+msgid "All types"
+msgstr "Todos los tipos"
+
+#: includes/admin/class-products-page.php:308
+msgid "Search products"
+msgstr "Buscar productos"
+
+#: includes/admin/class-products-page.php:309
+msgid "Name or SKU"
+msgstr "Nombre o SKU"
+
+#: includes/admin/class-products-page.php:311
+msgid "Sort by"
+msgstr "Ordenar por"
+
+#: includes/admin/class-products-page.php:312
+msgid "Lowest score first"
+msgstr "Puntuación más baja primero"
+
+#: includes/admin/class-products-page.php:313
+msgid "Name A–Z"
+msgstr "Nombre A–Z"
+
+#: includes/admin/class-products-page.php:316
+msgid "Filter"
+msgstr "Filtrar"
+
+#: includes/admin/class-products-page.php:318
+msgid "Show all"
+msgstr "Mostrar todo"
+
+#: includes/admin/class-settings-page.php:79
+msgid "Checks"
+msgstr "Comprobaciones"
+
+#: includes/admin/class-settings-page.php:80
+msgid "Switch off what does not apply to your shop, for example GTINs when you make your products yourself. A problem takes 25 points off a product’s score, a warning 10 and a tip 3."
+msgstr "Desactiva lo que no aplique a tu tienda, por ejemplo los GTIN si fabricas tus productos tú mismo. Un problema resta 25 puntos a la puntuación de un producto, una advertencia 10 y un consejo 3."
+
+#: includes/admin/class-settings-page.php:105
+msgid "Limits"
+msgstr "Límites"
+
+#: includes/admin/class-settings-page.php:107
+msgid "Shortest description"
+msgstr "Descripción más corta"
+
+#: includes/admin/class-settings-page.php:107
+msgid "words"
+msgstr "palabras"
+
+#: includes/admin/class-settings-page.php:107
+msgid "Descriptions with fewer words get “Description is very short”. 50 words are about three sentences. In Chinese and Japanese, two characters count as one word."
+msgstr "Las descripciones con menos palabras reciben «La descripción es muy corta». 50 palabras son unas tres frases. En chino y japonés, dos caracteres cuentan como una palabra."
+
+#: includes/admin/class-settings-page.php:108
+msgid "Smallest image"
+msgstr "Imagen más pequeña"
+
+#: includes/admin/class-settings-page.php:108
+msgid "pixels"
+msgstr "píxeles"
+
+#: includes/admin/class-settings-page.php:108
+msgid "Main images whose shorter side is smaller get “Image is small”. 800 pixels let shoppers zoom in; Google Shopping needs at least 100 (250 for clothing)."
+msgstr "Las imágenes principales cuyo lado más corto sea menor reciben «La imagen es pequeña». Con 800 píxeles los compradores pueden hacer zoom; Google Shopping necesita al menos 100 (250 para ropa)."
+
+#: includes/admin/class-settings-page.php:109
+msgid "Longest title"
+msgstr "Título más largo"
+
+#: includes/admin/class-settings-page.php:109
+msgid "characters"
+msgstr "caracteres"
+
+#: includes/admin/class-settings-page.php:109
+msgid "Longer titles get “Title is very long”. Google Shopping shows up to 150 characters."
+msgstr "Los títulos más largos reciben «El título es muy largo». Google Shopping muestra hasta 150 caracteres."
+
+#: includes/admin/class-settings-page.php:112
+msgid "GTIN, EAN and UPC"
+msgstr "GTIN, EAN y UPC"
+
+#: includes/admin/class-settings-page.php:113
+msgid "Field of another plugin"
+msgstr "Campo de otro plugin"
+
+#: includes/admin/class-settings-page.php:115
+msgid "The plugin reads WooCommerce’s own “GTIN, UPC, EAN or ISBN” field under Inventory first, then the fields of Germanized, EAN for WooCommerce, Product GTIN for WooCommerce, Product Feed PRO and Yoast WooCommerce SEO. If your GTINs are in another custom field, enter its name (meta key) here."
+msgstr "El plugin lee primero el campo propio de WooCommerce «GTIN, UPC, EAN o ISBN» en Inventario, y después los campos de Germanized, EAN for WooCommerce, Product GTIN for WooCommerce, Product Feed PRO y Yoast WooCommerce SEO. Si tus GTIN están en otro campo personalizado, introduce aquí su nombre (meta key)."
+
+#. translators: %s: list of meta keys.
+#: includes/admin/class-settings-page.php:117
+#, php-format
+msgid "Fields read now: %s"
+msgstr "Campos que se leen ahora: %s"
+
+#: includes/admin/class-settings-page.php:120
+msgid "Products and display"
+msgstr "Productos y visualización"
+
+#: includes/admin/class-settings-page.php:122
+msgid "Which products"
+msgstr "Qué productos"
+
+#: includes/admin/class-settings-page.php:123
+msgid "Published products are always checked."
+msgstr "Los productos publicados se comprueban siempre."
+
+#: includes/admin/class-settings-page.php:124
+msgid "Also check private products"
+msgstr "Comprobar también los productos privados"
+
+#: includes/admin/class-settings-page.php:125
+msgid "Also check drafts, pending and scheduled products"
+msgstr "Comprobar también borradores y productos pendientes y programados"
+
+#: includes/admin/class-settings-page.php:127
+msgid "Product list"
+msgstr "Lista de productos"
+
+#: includes/admin/class-settings-page.php:128
+msgid "Show the health score as a column in Products › All Products"
+msgstr "Mostrar la puntuación de salud como columna en Productos › Todos los productos"
+
+#: includes/admin/class-settings-page.php:130
+msgid "CSV separator"
+msgstr "Separador CSV"
+
+#: includes/admin/class-settings-page.php:133
+msgid "Semicolon ( ; ) for Excel in Europe"
+msgstr "Punto y coma ( ; ) para Excel en Europa"
+
+#: includes/admin/class-settings-page.php:134
+msgid "Comma ( , )"
+msgstr "Coma ( , )"
+
+#: includes/admin/class-settings-page.php:140
+msgid "When deleting the plugin"
+msgstr "Al eliminar el plugin"
+
+#: includes/admin/class-settings-page.php:141
+msgid "Delete the scan results and settings"
+msgstr "Borrar los resultados del análisis y los ajustes"
+
+#: includes/admin/class-settings-page.php:155
+msgid "Start over"
+msgstr "Empezar de cero"
+
+#: includes/admin/class-settings-page.php:159
+msgid "Deletes all scan results. Your products and the checks you ignored stay as they are."
+msgstr "Borra todos los resultados del análisis. Tus productos y las comprobaciones ignoradas quedan como están."
+
+#: includes/admin/class-settings-page.php:160
+msgid "Delete all results"
+msgstr "Borrar todos los resultados"
+
+#: includes/admin/class-tip.php:76
+msgid "More information"
+msgstr "Más información"
+
+#: includes/class-checks.php:36
+msgid "Images"
+msgstr "Imágenes"
+
+#: includes/class-checks.php:37
+msgid "Title and description"
+msgstr "Título y descripción"
+
+#: includes/class-checks.php:38
+msgid "Price and stock"
+msgstr "Precio y stock"
+
+#: includes/class-checks.php:39
+msgid "Weight and size"
+msgstr "Peso y tamaño"
+
+#: includes/class-checks.php:40
+msgid "SKU and GTIN"
+msgstr "SKU y GTIN"
+
+#: includes/class-checks.php:41
+msgid "Variations"
+msgstr "Variaciones"
+
+#: includes/class-checks.php:42
+msgid "Categories and brand"
+msgstr "Categorías y marca"
+
+#: includes/class-checks.php:60
+msgid "Problem"
+msgstr "Problema"
+
+#: includes/class-checks.php:61
+msgid "Warning"
+msgstr "Advertencia"
+
+#: includes/class-checks.php:62
+msgid "Tip"
+msgstr "Consejo"
+
+#: includes/class-checks.php:94
+msgid "No product image"
+msgstr "Sin imagen del producto"
+
+#: includes/class-checks.php:94
+msgid "Add a picture under “Product image” on the product page. Products without a picture sell less and look broken in Google Shopping and in AI answers."
+msgstr "Añade una imagen en «Imagen del producto» en la página del producto. Los productos sin imagen venden menos y parecen rotos en Google Shopping y en las respuestas de la IA."
+
+#: includes/class-checks.php:95
+msgid "Image file is missing"
+msgstr "Falta el archivo de imagen"
+
+#: includes/class-checks.php:95
+msgid "The product points to an image that was deleted from the media library or from the server. Remove it from the product and upload it again."
+msgstr "El producto apunta a una imagen que se borró de la biblioteca de medios o del servidor. Quítala del producto y vuelve a subirla."
+
+#: includes/class-checks.php:96
+msgid "Image is small"
+msgstr "La imagen es pequeña"
+
+#: includes/class-checks.php:96
+msgid "Upload a larger picture. Shops and Google zoom into product pictures, and small ones look blurry. You set the minimum size in Settings."
+msgstr "Sube una imagen más grande. Las tiendas y Google hacen zoom en las imágenes de producto, y las pequeñas se ven borrosas. El tamaño mínimo lo fijas en Ajustes."
+
+#: includes/class-checks.php:97
+msgid "Image without alt text"
+msgstr "Imagen sin texto alternativo"
+
+#: includes/class-checks.php:97
+msgid "Open the image in the media library and fill in “Alternative text”, for example the product name and colour. Screen readers, Google Images and AI assistants read it."
+msgstr "Abre la imagen en la biblioteca de medios y rellena «Texto alternativo», por ejemplo con el nombre y el color del producto. Lo leen los lectores de pantalla, Google Imágenes y los asistentes de IA."
+
+#: includes/class-checks.php:98
+msgid "Only one image"
+msgstr "Solo una imagen"
+
+#: includes/class-checks.php:98
+msgid "Add more pictures under “Product gallery”: other sides, details, the product in use."
+msgstr "Añade más imágenes en «Galería del producto»: otros lados, detalles, el producto en uso."
+
+#: includes/class-checks.php:100
+msgid "No description"
+msgstr "Sin descripción"
+
+#: includes/class-checks.php:100
+msgid "Write a description in the big text box of the product. Say what it is, what it is made of, the sizes and who it is for. AI assistants and search engines can only recommend what they can read."
+msgstr "Escribe una descripción en el cuadro de texto grande del producto. Di qué es, de qué está hecho, las tallas y para quién es. Los asistentes de IA y los buscadores solo pueden recomendar lo que pueden leer."
+
+#: includes/class-checks.php:101
+msgid "Description is very short"
+msgstr "La descripción es muy corta"
+
+#: includes/class-checks.php:101
+msgid "Add detail: material, size, use, care, what is in the box. You set the minimum number of words in Settings."
+msgstr "Añade detalles: material, tamaño, uso, cuidado, qué incluye la caja. El número mínimo de palabras lo fijas en Ajustes."
+
+#: includes/class-checks.php:102
+msgid "No short description"
+msgstr "Sin descripción corta"
+
+#: includes/class-checks.php:102
+msgid "Fill in “Product short description” below the big text box: one or two sentences that most themes show next to the price."
+msgstr "Rellena «Descripción corta del producto» debajo del cuadro de texto grande: una o dos frases que la mayoría de los temas muestran junto al precio."
+
+#: includes/class-checks.php:103
+msgid "Placeholder text"
+msgstr "Texto de relleno"
+
+#: includes/class-checks.php:103
+msgid "The product still has filler text such as “Lorem ipsum” or “TODO”. Replace it with the real text."
+msgstr "El producto aún tiene texto de relleno como «Lorem ipsum» o «TODO». Sustitúyelo por el texto real."
+
+#: includes/class-checks.php:104
+msgid "Title in capital letters"
+msgstr "Título en mayúsculas"
+
+#: includes/class-checks.php:104
+msgid "Write the title in normal upper and lower case. Titles in capitals look like shouting, and Google Shopping may reject them."
+msgstr "Escribe el título con mayúsculas y minúsculas normales. Los títulos en mayúsculas parecen gritos, y Google Shopping puede rechazarlos."
+
+#: includes/class-checks.php:105
+msgid "Title is very long"
+msgstr "El título es muy largo"
+
+#: includes/class-checks.php:105
+msgid "Keep the title short and clear: brand, product, the most important detail. Google Shopping cuts titles after 150 characters."
+msgstr "Mantén el título corto y claro: marca, producto, el detalle más importante. Google Shopping corta los títulos a partir de 150 caracteres."
+
+#: includes/class-checks.php:106
+msgid "Same title as another product"
+msgstr "Mismo título que otro producto"
+
+#: includes/class-checks.php:106
+msgid "Give each product its own title, for example with the colour or size, so customers and search engines can tell them apart."
+msgstr "Da a cada producto su propio título, por ejemplo con el color o la talla, para que clientes y buscadores puedan distinguirlos."
+
+#: includes/class-checks.php:107
+msgid "Same description as another product"
+msgstr "Misma descripción que otro producto"
+
+#: includes/class-checks.php:107
+msgid "Write a description of its own for each product. Copied text ranks worse in search engines."
+msgstr "Escribe una descripción propia para cada producto. El texto copiado posiciona peor en los buscadores."
+
+#: includes/class-checks.php:109
+msgid "No price"
+msgstr "Sin precio"
+
+#: includes/class-checks.php:109
+msgid "Without a price, customers cannot add the product to the cart. Enter the regular price."
+msgstr "Sin precio, los clientes no pueden añadir el producto al carrito. Introduce el precio normal."
+
+#: includes/class-checks.php:110
+msgid "Price is 0"
+msgstr "El precio es 0"
+
+#: includes/class-checks.php:110
+msgid "The product is free. If that is not on purpose, enter the right price."
+msgstr "El producto es gratis. Si no es intencionado, introduce el precio correcto."
+
+#: includes/class-checks.php:111
+msgid "Sale price not lower than regular price"
+msgstr "Precio rebajado no menor que el precio normal"
+
+#: includes/class-checks.php:111
+msgid "The sale price must be lower than the regular price. Correct one of them or remove the sale price."
+msgstr "El precio rebajado debe ser menor que el precio normal. Corrige uno de los dos o quita el precio rebajado."
+
+#: includes/class-checks.php:112
+msgid "Sale ended, sale price still set"
+msgstr "Oferta terminada, precio rebajado aún puesto"
+
+#: includes/class-checks.php:112
+msgid "The sale end date has passed, but the sale price is still there. Remove the sale price or set new sale dates."
+msgstr "La fecha de fin de la oferta ya pasó, pero el precio rebajado sigue ahí. Quita el precio rebajado o pon nuevas fechas de oferta."
+
+#: includes/class-checks.php:113
+msgid "Stock below zero"
+msgstr "Stock bajo cero"
+
+#: includes/class-checks.php:113
+msgid "More was sold than you had in stock. Count the stock and correct the number."
+msgstr "Se vendió más de lo que tenías en stock. Cuenta el stock y corrige la cantidad."
+
+#: includes/class-checks.php:114
+msgid "Stock tracking on, but no stock number"
+msgstr "Gestión de stock activada, pero sin cantidad"
+
+#: includes/class-checks.php:114
+msgid "Under Inventory, stock management is switched on but the quantity is empty. Enter the quantity or switch stock management off."
+msgstr "En Inventario, la gestión de stock está activada pero la cantidad está vacía. Introduce la cantidad o desactiva la gestión de stock."
+
+#: includes/class-checks.php:116
+msgid "No weight"
+msgstr "Sin peso"
+
+#: includes/class-checks.php:116
+msgid "Enter the weight under Shipping. Shipping costs by weight, shipping labels and carrier plugins need it."
+msgstr "Introduce el peso en Envío. Los gastos de envío por peso, las etiquetas de envío y los plugins de transportistas lo necesitan."
+
+#: includes/class-checks.php:117
+msgid "No dimensions"
+msgstr "Sin dimensiones"
+
+#: includes/class-checks.php:117
+msgid "Enter length, width and height under Shipping. Customers like to know the size, and some carriers charge by size."
+msgstr "Introduce longitud, anchura y altura en Envío. A los clientes les gusta conocer el tamaño, y algunos transportistas cobran por tamaño."
+
+#: includes/class-checks.php:119
+msgid "No SKU"
+msgstr "Sin SKU"
+
+#: includes/class-checks.php:119
+msgid "Enter an SKU (your own article number) under Inventory. Stock lists, imports and product feeds need it, and so does each variation."
+msgstr "Introduce un SKU (tu propio número de artículo) en Inventario. Las listas de stock, las importaciones y los feeds de productos lo necesitan, y también cada variación."
+
+#: includes/class-checks.php:120
+msgid "SKU used twice"
+msgstr "SKU usado dos veces"
+
+#: includes/class-checks.php:120
+msgid "Two products share one SKU, so imports and stock syncs can update the wrong one. Give each product its own SKU."
+msgstr "Dos productos comparten un SKU, así que las importaciones y sincronizaciones de stock pueden actualizar el equivocado. Da a cada producto su propio SKU."
+
+#: includes/class-checks.php:121
+msgid "No GTIN or EAN"
+msgstr "Sin GTIN ni EAN"
+
+#: includes/class-checks.php:121
+msgid "Enter the barcode number (GTIN, EAN, UPC or ISBN) from the packaging under Inventory. Google Shopping and price comparison sites need it for branded products. Downloads and services are not checked. Products you make yourself have none: then switch this check off in Settings."
+msgstr "Introduce en Inventario el número del código de barras (GTIN, EAN, UPC o ISBN) del embalaje. Google Shopping y los comparadores de precios lo necesitan para productos de marca. Las descargas y los servicios no se comprueban. Los productos que fabricas tú no tienen: en ese caso, desactiva esta comprobación en Ajustes."
+
+#: includes/class-checks.php:122
+msgid "GTIN is not valid"
+msgstr "El GTIN no es válido"
+
+#: includes/class-checks.php:122
+msgid "The barcode number has the wrong length or a wrong last digit, so it was probably mistyped. Copy it again from the packaging."
+msgstr "El número del código de barras tiene una longitud incorrecta o un último dígito erróneo, así que probablemente se tecleó mal. Cópialo de nuevo del embalaje."
+
+#: includes/class-checks.php:123
+msgid "Same GTIN on two products"
+msgstr "Mismo GTIN en dos productos"
+
+#: includes/class-checks.php:123
+msgid "Each product and each variation needs its own barcode number. Check which of them has the wrong one."
+msgstr "Cada producto y cada variación necesita su propio número de código de barras. Comprueba cuál tiene el equivocado."
+
+#: includes/class-checks.php:125
+msgid "Variable product without variations"
+msgstr "Producto variable sin variaciones"
+
+#: includes/class-checks.php:125
+msgid "Customers cannot buy a variable product that has no variations. Under Variations, click “Generate variations” or change the product type to simple."
+msgstr "Los clientes no pueden comprar un producto variable sin variaciones. En Variaciones, haz clic en «Generar variaciones» o cambia el tipo de producto a simple."
+
+#: includes/class-checks.php:126
+msgid "All variations are switched off"
+msgstr "Todas las variaciones están desactivadas"
+
+#: includes/class-checks.php:126
+msgid "Every variation has “Enabled” unticked, so the product cannot be bought. Tick “Enabled” on the variations you sell."
+msgstr "Todas las variaciones tienen «Activado» sin marcar, así que el producto no se puede comprar. Marca «Activado» en las variaciones que vendes."
+
+#: includes/class-checks.php:127
+msgid "Variation accepts “Any” value"
+msgstr "La variación acepta «Cualquier» valor"
+
+#: includes/class-checks.php:127
+msgid "A variation set to “Any …” lets customers pick combinations you may not sell. Set the exact value, unless that is on purpose."
+msgstr "Una variación con «Cualquier …» deja a los clientes elegir combinaciones que quizá no vendes. Pon el valor exacto, salvo que sea intencionado."
+
+#: includes/class-checks.php:128
+msgid "Variation uses a value the product no longer has"
+msgstr "La variación usa un valor que el producto ya no tiene"
+
+#: includes/class-checks.php:128
+msgid "The variation uses an attribute value that was removed from the product, so customers cannot choose it. Pick a value that exists, or delete the variation."
+msgstr "La variación usa un valor de atributo que se quitó del producto, así que los clientes no pueden elegirla. Elige un valor que exista o borra la variación."
+
+#: includes/class-checks.php:129
+msgid "Two variations with the same options"
+msgstr "Dos variaciones con las mismas opciones"
+
+#: includes/class-checks.php:129
+msgid "Two variations have exactly the same attribute values, so customers only ever get the first one. Change or delete the second."
+msgstr "Dos variaciones tienen exactamente los mismos valores de atributo, así que los clientes siempre reciben la primera. Cambia o borra la segunda."
+
+#: includes/class-checks.php:130
+msgid "Variation without its own image"
+msgstr "Variación sin imagen propia"
+
+#: includes/class-checks.php:130
+msgid "Other variations of this product have their own picture, these do not. Customers who pick them still see the main picture."
+msgstr "Otras variaciones de este producto tienen su propia imagen, estas no. Los clientes que las eligen siguen viendo la imagen principal."
+
+#: includes/class-checks.php:132
+msgid "No real category"
+msgstr "Sin categoría real"
+
+#: includes/class-checks.php:132
+msgid "The product is only in the default category (usually “Uncategorized”). Put it into a real category so customers and AI assistants can find it."
+msgstr "El producto solo está en la categoría por defecto (normalmente «Sin categorizar»). Ponlo en una categoría real para que clientes y asistentes de IA puedan encontrarlo."
+
+#: includes/class-checks.php:133
+msgid "No brand"
+msgstr "Sin marca"
+
+#: includes/class-checks.php:133
+msgid "Your shop uses brands, but this product has none. Choose one under Brands on the product page."
+msgstr "Tu tienda usa marcas, pero este producto no tiene ninguna. Elige una en Marcas en la página del producto."
+
+#. translators: %s: media library ids, for example "123, 456".
+#: includes/class-findings.php:123
+#, php-format
+msgid "media ID %s"
+msgstr "ID de medio %s"
+
+#. translators: 1: width in pixels, 2: height in pixels, 3: minimum size in pixels.
+#: includes/class-findings.php:127
+#, php-format
+msgid "%1$s × %2$s px, at least %3$s px"
+msgstr "%1$s × %2$s px, al menos %3$s px"
+
+#. translators: 1: images without alt text, 2: all images of the product.
+#: includes/class-findings.php:131
+#, php-format
+msgid "%1$s of %2$s images"
+msgstr "%1$s de %2$s imágenes"
+
+#. translators: 1: number of words, 2: minimum number of words.
+#: includes/class-findings.php:135
+#, php-format
+msgid "%1$s words, at least %2$s"
+msgstr "%1$s palabras, al menos %2$s"
+
+#: includes/class-findings.php:139
+msgid "in the title"
+msgstr "en el título"
+
+#: includes/class-findings.php:140
+msgid "in the description"
+msgstr "en la descripción"
+
+#: includes/class-findings.php:141
+msgid "in the short description"
+msgstr "en la descripción corta"
+
+#. translators: 1: the placeholder text found, 2: where, for example "in the description".
+#: includes/class-findings.php:145
+#, php-format
+msgid "“%1$s” %2$s"
+msgstr "«%1$s» %2$s"
+
+#. translators: 1: characters of the title, 2: maximum.
+#: includes/class-findings.php:149
+#, php-format
+msgid "%1$s characters, at most %2$s"
+msgstr "%1$s caracteres, como máximo %2$s"
+
+#. translators: 1: sale price, 2: regular price.
+#: includes/class-findings.php:153
+#, php-format
+msgid "sale %1$s, regular %2$s"
+msgstr "rebajado %1$s, normal %2$s"
+
+#. translators: %s: date the sale ended.
+#: includes/class-findings.php:158
+#, php-format
+msgid "ended %s"
+msgstr "terminó el %s"
+
+#. translators: %s: stock quantity, for example -3.
+#: includes/class-findings.php:162
+#, php-format
+msgid "stock %s"
+msgstr "stock %s"
+
+#. translators: 1: the SKU or GTIN, 2: names of the other products.
+#: includes/class-findings.php:179
+#, php-format
+msgid "%1$s, also on %2$s"
+msgstr "%1$s, también en %2$s"
+
+#. translators: %s: names of the other products.
+#: includes/class-findings.php:183
+#, php-format
+msgid "also on %s"
+msgstr "también en %s"
+
+#. translators: %s: number of variations.
+#: includes/class-findings.php:188
+#, php-format
+msgid "%s variation, switched off"
+msgid_plural "%s variations, all switched off"
+msgstr[0] "%s variación, desactivada"
+msgstr[1] "%s variaciones, todas desactivadas"
+
+#. translators: %s: attribute names, for example "Size, Colour".
+#: includes/class-findings.php:192
+#, php-format
+msgid "any %s"
+msgstr "cualquier: %s"
+
+#. translators: %s: attribute name, for example Colour.
+#: includes/class-findings.php:197
+#, php-format
+msgid "%s is no longer used for variations"
+msgstr "%s ya no se usa para variaciones"
+
+#. translators: 1: value, for example Red, 2: attribute name, for example Colour.
+#: includes/class-findings.php:200
+#, php-format
+msgid "“%1$s” is no longer a choice for %2$s"
+msgstr "«%1$s» ya no es una opción de %2$s"
+
+#. translators: %s: SKU of the other variation.
+#: includes/class-findings.php:208
+#, php-format
+msgid "same options as the variation with SKU %s"
+msgstr "mismas opciones que la variación con SKU %s"
+
+#. translators: %d: ID of the other variation.
+#: includes/class-findings.php:212
+#, php-format
+msgid "same options as variation ID %d"
+msgstr "mismas opciones que la variación ID %d"
+
+#. translators: 1: the GTIN, 2: the last digit it should have.
+#: includes/class-findings.php:238
+#, php-format
+msgid "%1$s: the last digit should be %2$s"
+msgstr "%1$s: el último dígito debería ser %2$s"
+
+#. translators: 1: the GTIN, 2: its number of digits.
+#: includes/class-findings.php:241
+#, php-format
+msgid "%1$s has %2$s digits; GTINs have 8, 12, 13 or 14"
+msgstr "%1$s tiene %2$s dígitos; los GTIN tienen 8, 12, 13 o 14"
+
+#. translators: %s: the GTIN.
+#: includes/class-findings.php:244
+#, php-format
+msgid "%s contains letters or symbols"
+msgstr "%s contiene letras o símbolos"
+
+#. translators: %s: the GTIN.
+#: includes/class-findings.php:247
+#, php-format
+msgid "%s is only zeros"
+msgstr "%s solo tiene ceros"
+
+#. translators: %s: id of a deleted product or variation.
+#: includes/class-findings.php:278
+#, php-format
+msgid "#%s (deleted)"
+msgstr "#%s (borrado)"
+
+#. translators: Short date format for table cells, see https://www.php.net/manual/datetime.format.php.
+#: includes/class-format.php:89
+msgctxt "short date"
+msgid "Y-m-d"
+msgstr "d/m/Y"
+
+#. translators: %s: weight in kilograms.
+#: includes/class-format.php:133
+#, php-format
+msgid "%s kg"
+msgstr "%s kg"
+
+#. translators: 1: page number, 2: number of pages.
+#: includes/class-pdf-writer.php:777
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr "Página %1$d de %2$d"

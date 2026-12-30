@@ -1,0 +1,143 @@
+/* Product Data Health Check admin styles. */
+.sws-pdh-tabs { margin-bottom: 16px; }
+.sws-pdh-muted { color: #646970; }
+.sws-pdh-hint { margin: 0 0 12px; color: #50575e; font-size: 14px; max-width: 90ch; }
+.sws-pdh-count { display: inline-block; min-width: 18px; padding: 0 7px; border-radius: 10px; background: #d63638; color: #fff; font-size: 12px; line-height: 20px; text-align: center; vertical-align: middle; }
+.sws-pdh-empty { padding: 20px 24px; background: #fff; border: 1px dashed #c3c4c7; color: #3c434a; max-width: 880px; margin: 12px 0; font-size: 14px; }
+
+/* Scan box. */
+.sws-pdh-scan { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 6px 18px 10px; margin: 0 0 16px; max-width: 1100px; }
+.sws-pdh-scan.is-first { text-align: center; padding: 24px 32px 20px; }
+.sws-pdh-scan.is-first h2 { font-size: 20px; }
+.sws-pdh-scan.is-first p { font-size: 14px; max-width: 64ch; margin-left: auto; margin-right: auto; }
+.sws-pdh-scan-line { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14px; margin: 10px 0 4px; }
+.sws-pdh-progress { margin: 10px 0 6px; }
+.sws-pdh-bar { height: 12px; border-radius: 6px; background: #f0f0f1; overflow: hidden; max-width: 640px; }
+.sws-pdh-scan.is-first .sws-pdh-bar { margin: 0 auto; }
+.sws-pdh-bar span { display: block; height: 100%; width: 0; background: #2271b1; transition: width .3s ease; }
+.sws-pdh-progress-text { margin: 6px 0 0; font-variant-numeric: tabular-nums; }
+.sws-pdh-progress-error { padding: 8px 12px; }
+
+/* Score badges and level badges. */
+.sws-pdh-score { display: inline-block; min-width: 2.4em; padding: 0 6px; border-radius: 12px; font-weight: 600; line-height: 22px; text-align: center; font-variant-numeric: tabular-nums; color: #fff; }
+.sws-pdh-score.is-good { background: #00733d; }
+.sws-pdh-score.is-fair { background: #996800; }
+.sws-pdh-score.is-poor { background: #b32d2e; }
+.sws-pdh-score.is-large { font-size: 40px; line-height: 1.15; padding: 6px 18px; border-radius: 10px; margin: 6px 0; }
+.sws-pdh-level { display: inline-block; padding: 0 6px; border-radius: 3px; font-size: 11px; line-height: 18px; font-weight: 600; text-transform: uppercase; letter-spacing: .02em; white-space: nowrap; }
+.sws-pdh-level.is-problem { background: #fcf0f1; color: #b32d2e; }
+.sws-pdh-level.is-warning { background: #fcf9e8; color: #8a6100; }
+.sws-pdh-level.is-tip { background: #f0f6fc; color: #135e96; }
+
+/* Overview. */
+.sws-pdh-summary { display: flex; flex-wrap: wrap; gap: 12px; max-width: 1300px; margin: 0 0 16px; }
+.sws-pdh-score-card { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 10px 18px; min-width: 180px; }
+.sws-pdh-cards { flex: 1 1 600px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.sws-pdh-card { display: flex; flex-direction: column; gap: 2px; background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 10px 14px; color: #1d2327; text-decoration: none; }
+a.sws-pdh-card:hover, a.sws-pdh-card:focus { border-color: #2271b1; color: #1d2327; }
+.sws-pdh-card-label { font-size: 12px; color: #50575e; }
+.sws-pdh-card-value { font-size: 22px; font-weight: 600; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.sws-pdh-card-note { font-size: 12px; color: #646970; }
+.sws-pdh-card-note.is-up { color: #00733d; font-weight: 600; }
+.sws-pdh-card-note.is-down { color: #b32d2e; font-weight: 600; }
+.sws-pdh-card.is-problem { border-left: 4px solid #d63638; }
+.sws-pdh-card.is-warning { border-left: 4px solid #dba617; }
+.sws-pdh-card.is-good { border-left: 4px solid #00a32a; }
+.sws-pdh-card.is-ai { border-left: 4px solid #2271b1; }
+.sws-pdh-top { max-width: 1300px; }
+.sws-pdh-top td, .sws-pdh-top th { vertical-align: top; }
+.sws-pdh-top .num { text-align: right; white-space: nowrap; }
+.sws-pdh-top td:first-child { width: 26%; }
+.sws-pdh-howto-cell { color: #3c434a; }
+.sws-pdh-ai { background: #fff; border: 1px solid #dcdcde; border-left: 4px solid #2271b1; padding: 4px 18px 8px; margin: 18px 0; max-width: 1100px; }
+.sws-pdh-ai p { font-size: 14px; max-width: 90ch; }
+
+/* Fix list. */
+.sws-pdh-filters { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 6px 0 10px; }
+.sws-pdh-filters select { max-width: 260px; }
+.sws-pdh-check-help { background: #f0f6fc; border-left: 4px solid #72aee6; padding: 8px 14px; max-width: 1100px; margin: 0 0 10px; }
+.sws-pdh-list-head { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; max-width: 1300px; }
+.sws-pdh-list-head h2 { margin: 8px 0; }
+.sws-pdh-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+.sws-pdh-table-wrap { overflow-x: auto; max-width: 1300px; }
+.sws-pdh-table { table-layout: fixed; }
+.sws-pdh-table td, .sws-pdh-table th { vertical-align: top; }
+.sws-pdh-table .sws-pdh-col-product { width: 32%; }
+/* The table has a fixed layout, so narrow columns need a real width: wide enough for "Punktzahl" in one piece. */
+.sws-pdh-table .sws-pdh-col-score,
+.sws-pdh-table .sws-pdh-col-ai { width: 96px; text-align: center; overflow-wrap: normal; word-break: normal; }
+.sws-pdh-table th.sws-pdh-col-score { white-space: nowrap; }
+.sws-pdh-product { display: flex; gap: 10px; align-items: flex-start; }
+.sws-pdh-product > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.sws-pdh-thumb img, .sws-pdh-no-thumb { display: block; width: 48px; height: 48px; object-fit: cover; border-radius: 3px; }
+.sws-pdh-no-thumb { background: repeating-linear-gradient(45deg, #f0f0f1, #f0f0f1 6px, #e0e0e0 6px, #e0e0e0 12px); }
+.sws-pdh-meta { display: block; color: #646970; font-size: 12px; margin-top: 2px; }
+.sws-pdh-table .row-actions { padding-top: 2px; }
+.sws-pdh-yes { color: #00733d; font-size: 18px; font-weight: 600; }
+.sws-pdh-no { color: #8c8f94; font-size: 18px; }
+.sws-pdh-findings { margin: 0; }
+.sws-pdh-finding { margin: 0 0 5px; line-height: 1.5; }
+.sws-pdh-finding strong { font-weight: 600; }
+.sws-pdh-detail { color: #3c434a; overflow-wrap: anywhere; }
+.sws-pdh-help { display: block; color: #50575e; font-size: 12px; margin: 2px 0 0; }
+.sws-pdh-ignore { font-size: 12px; color: #646970; margin-left: 4px; }
+.sws-pdh-ignore:hover, .sws-pdh-ignore:focus { color: #b32d2e; }
+.sws-pdh-finding.is-ignored { opacity: .75; }
+.sws-pdh-finding.is-ignored strong { text-decoration: line-through; }
+.sws-pdh-ignored { margin-top: 4px; }
+.sws-pdh-ignored summary { cursor: pointer; color: #646970; font-size: 12px; }
+.sws-pdh-all-good { color: #00733d; margin: 0; }
+.sws-pdh-pages { float: none; margin: 10px 0; }
+
+/* Product box. */
+#sws-pdh-health .sws-pdh-box-score { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+#sws-pdh-health .sws-pdh-box-ai { margin: 0 0 8px; }
+#sws-pdh-health .sws-pdh-finding { border-top: 1px solid #f0f0f1; padding-top: 5px; }
+.column-sws_pdh_health { width: 64px; text-align: center; }
+
+/* Settings. */
+.sws-pdh-check-groups { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; max-width: 1300px; }
+.sws-pdh-check-group { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 6px 14px 10px; margin: 0; }
+.sws-pdh-check-group legend { font-weight: 600; padding: 0 4px; }
+.sws-pdh-check-group label { display: flex; gap: 6px; align-items: center; line-height: 1.4; margin: 6px 0; }
+.sws-pdh-check-group .sws-pdh-level { margin-left: auto; }
+.sws-pdh-clear { max-width: 880px; }
+
+/* "How to use" box and Help & FAQ. */
+.sws-pdh-howto { position: relative; background: #fff; border: 1px solid #c3c4c7; border-left: 4px solid #2271b1; padding: 12px 44px 8px 16px; margin: 12px 0 16px; max-width: 960px; }
+.sws-pdh-howto h2 { margin: 0 0 6px; font-size: 15px; }
+.sws-pdh-howto p { margin: 0 0 8px; }
+.sws-pdh-howto-steps { margin: 0 0 8px 20px; }
+.sws-pdh-howto-steps li { margin-bottom: 4px; }
+.sws-pdh-howto-close { position: absolute; top: 6px; right: 8px; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; font-size: 22px; line-height: 1; color: #50575e; text-decoration: none; border-radius: 4px; }
+.sws-pdh-howto-close:hover, .sws-pdh-howto-close:focus { color: #d63638; background: #f6f7f7; }
+.sws-pdh-help { max-width: 1100px; }
+.sws-pdh-help-toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 4px 0 16px; padding: 10px 14px; background: #fff; border: 1px solid #dcdcde; }
+.sws-pdh-help-section { background: #fff; border: 1px solid #dcdcde; padding: 4px 18px 14px; margin-bottom: 16px; scroll-margin-top: 48px; }
+.sws-pdh-help-section h2 { font-size: 17px; margin: 14px 0 8px; }
+.sws-pdh-help-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.sws-pdh-help-text p, .sws-pdh-help-text li { font-size: 14px; line-height: 1.55; max-width: 70ch; }
+.sws-pdh-help-text ol { margin-left: 20px; }
+.sws-pdh-help-example { background: #f0f6fc; border-left: 4px solid #72aee6; padding: 8px 14px; margin: 10px 0; }
+.sws-pdh-help-example ul { margin: 6px 0 0 18px; list-style: disc; }
+.sws-pdh-help-code { background: #f6f7f7; border: 1px solid #dcdcde; padding: 8px 12px; overflow-x: auto; font-size: 13px; }
+.sws-pdh-help-shot { margin: 0; }
+.sws-pdh-help-shot img { display: block; max-width: 100%; height: auto; border: 1px solid #c3c4c7; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); }
+.sws-pdh-help-shot figcaption { color: #50575e; font-size: 13px; margin-top: 6px; }
+.sws-pdh-faq { border-top: 1px solid #f0f0f1; padding: 10px 0; }
+.sws-pdh-faq summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+.sws-pdh-faq p { margin: 8px 0 0 16px; font-size: 14px; max-width: 75ch; }
+.sws-pdh-checks-table td, .sws-pdh-checks-table th { vertical-align: top; }
+.sws-pdh-checks-table td:first-child { width: 30%; }
+.sws-pdh-group-row th { background: #f6f7f7; font-weight: 600; }
+.sws-pdh-ai-tag { display: inline-block; padding: 0 5px; border-radius: 3px; background: #f0f6fc; color: #135e96; font-size: 11px; line-height: 16px; font-weight: 600; }
+@media (min-width: 1200px) {
+	.sws-pdh-help-body:has(.sws-pdh-help-shot) { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: start; }
+}
+@media (max-width: 782px) {
+	.sws-pdh-table { table-layout: auto; }
+	.sws-pdh-table .sws-pdh-col-product { width: auto; }
+}
+@media print {
+	.sws-pdh-howto, .sws-pdh-tabs, .sws-pdh-filters, .sws-pdh-actions, .sws-pdh-scan { display: none; }
+}
